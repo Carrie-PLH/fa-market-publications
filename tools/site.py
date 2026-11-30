@@ -265,7 +265,6 @@ def shell(title, body, *, path, description, noindex=False, dateline=None,
   <div class="sf-bottom">
     <span>© 2026 Field Assembly LLC · Massachusetts · provisionrecord.com</span>
     <span>Corrections are made on the record.</span>
-    <span>Built by <a href="https://byreassembly.com/">Reassembly</a></span>
   </div>
 </footer>
 </body>
