@@ -1,0 +1,15 @@
+# https://lobsteranywhere.com/shop/live-lobster/
+HTTP 200
+Date: Tue, 01 Dec 2026 14:46:47 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Server: cloudflare
+vary: Accept-Encoding
+link: <https://lobsteranywhere.com/sitemaps.xml>; rel="sitemap"; type="application/xml", <https://lobsteranywhere.com/llms.txt>; rel="describedby"; type="text/plain"
+Cache-Control: public, max-age=0, s-maxage=2592000
+last-modified: Tue, 01 Dec 2026 14:46:47 GMT
+cf-cache-status: MISS
+Content-Encoding: gzip
+CF-RAY: a632e21c098c0c1e-BOS
+alt-svc: h3=":443"; ma=86400

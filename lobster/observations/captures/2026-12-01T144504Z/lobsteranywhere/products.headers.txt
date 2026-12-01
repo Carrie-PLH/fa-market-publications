@@ -1,0 +1,24 @@
+# https://lobsteranywhere.com/wp-json/wc/store/v1/products?search=live%20lobster&per_page=100
+HTTP 200
+Date: Tue, 01 Dec 2026 14:46:52 GMT
+Content-Type: application/json; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Server: cloudflare
+vary: Accept-Encoding
+x-robots-tag: noindex
+x-content-type-options: nosniff
+access-control-expose-headers: X-WP-Total, X-WP-TotalPages, Link, Cart-Token
+access-control-allow-headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type, Cart-Token, Nonce
+x-wp-total: 6
+x-wp-totalpages: 1
+allow: GET
+access-control-allow-methods: OPTIONS, GET, POST, PUT, PATCH, DELETE
+last-modified: Tue, 01 Dec 2026 14:06:55 GMT
+Cache-Control: public, max-age=0, s-maxage=2592000
+Content-Encoding: gzip
+link: <https://lobsteranywhere.com/wp-json/>; rel="https://api.w.org/"
+cf-cache-status: DYNAMIC
+CF-RAY: a632e23a9c01231a-BOS
+alt-svc: h3=":443"; ma=86400
+# 1 Set-Cookie header(s) redacted at capture

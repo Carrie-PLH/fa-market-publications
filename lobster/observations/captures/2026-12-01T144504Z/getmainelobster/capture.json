@@ -1,0 +1,48 @@
+{
+ "captured_at": "2026-12-01T14:47:32+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 747376,
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "fetched_at": "2026-12-01T14:47:32+00:00",
+   "final_url": "https://getmainelobster.com/products/live-maine-lobsters-1",
+   "headers_path": "captures/2026-12-01T144504Z/getmainelobster/page.headers.txt",
+   "http_status": 200,
+   "name": "page",
+   "path": "captures/2026-12-01T144504Z/getmainelobster/page.html",
+   "requested_url": "https://www.getmainelobster.com/products/live-maine-lobsters-1",
+   "sha256": "9bea575008fab2a25315cfaf3f73381d2ba28322bbde21cfc6e015706221a024",
+   "status": "OK"
+  },
+  {
+   "bytes": 300364,
+   "content_type": "application/json; charset=utf-8",
+   "error": null,
+   "fetched_at": "2026-12-01T14:47:37+00:00",
+   "final_url": "https://www.getmainelobster.com/collections/all/products.json?limit=250",
+   "headers_path": "captures/2026-12-01T144504Z/getmainelobster/products.headers.txt",
+   "http_status": 200,
+   "name": "products",
+   "path": "captures/2026-12-01T144504Z/getmainelobster/products.json",
+   "requested_url": "https://www.getmainelobster.com/collections/all/products.json?limit=250",
+   "sha256": "3d71c7a96388ada63287d94f72c39508aa39ec7afb014a330b621af7e528740a",
+   "status": "OK"
+  }
+ ],
+ "label": "PUBLIC RETAIL / DIRECT-SHIP PROXY",
+ "render": {
+  "png": {
+   "bytes": 2486544,
+   "note": "chrome did not exit within timeout; output validated by file trailer",
+   "path": "captures/2026-12-01T144504Z/getmainelobster/page.png",
+   "sha256": "ddbc5e1281db94346ee6dad75f4d575668459f5f2666019bceaef1fd84e36cd1",
+   "status": "OK"
+  }
+ },
+ "run_id": "2026-12-01T144504Z",
+ "source_id": "getmainelobster",
+ "source_name": "Get Maine Lobster (Portland, ME)",
+ "status": "OK"
+}
