@@ -1,0 +1,12 @@
+# https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/?q={"hts_number":"0306320010","source":"IMP","year":"2026"}&limit=2000
+HTTP 200
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+ETag: "23ur6MeSb2urH57lqszkYedcjt+XJeEX0fS3TWKAs08JqQ0eqirbxFYtDy78aVtWqhPKJmfBC7R2W7b8xLjGzQ=="
+Content-Type: application/json
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Date: Fri, 04 Dec 2026 23:04:30 GMT
+Content-Length: 1695
+Connection: close
+Strict-Transport-Security: max-age=31536000
