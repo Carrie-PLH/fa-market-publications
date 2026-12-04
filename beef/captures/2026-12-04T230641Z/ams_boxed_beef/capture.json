@@ -1,0 +1,39 @@
+{
+ "captured_at": "2026-12-04T23:06:43+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 1222776,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-04T23:06:43+00:00",
+   "final_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2461/Weekly%20Average%20Cutout%20Values",
+   "headers_path": "beef/captures/2026-12-04T230641Z/ams_boxed_beef/json.headers.txt",
+   "http_status": 200,
+   "name": "json",
+   "path": "beef/captures/2026-12-04T230641Z/ams_boxed_beef/json.json",
+   "requested_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2461/Weekly%20Average%20Cutout%20Values",
+   "sha256": "fbb1c8abe12202658d4c19f61a74a8a0291650fd54181ec2f1c57115128bb0e4",
+   "status": "OK"
+  },
+  {
+   "bytes": 334465,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-04T23:06:45+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/ams_2461.pdf",
+   "headers_path": "beef/captures/2026-12-04T230641Z/ams_boxed_beef/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "beef/captures/2026-12-04T230641Z/ams_boxed_beef/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/AMS_2461.pdf",
+   "sha256": "6653aa175643f15e3e4a790253bbd7c1cb5bd47db936dd80d3faa634f8cb3b2f",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (weekly cutout value under mandatory price reporting, USD per cwt)",
+ "run_id": "2026-12-04T230641Z",
+ "source_id": "ams_boxed_beef",
+ "source_name": "USDA AMS: National Weekly Boxed Beef Cutout and Boxed Beef Cuts, negotiated sales (Datamart report 2461)",
+ "status": "OK"
+}
