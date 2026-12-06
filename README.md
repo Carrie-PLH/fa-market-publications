@@ -60,7 +60,7 @@ Every figure in an issue must appear in that issue's `numbers.json`. The editor 
 
 A launchd job (`tools/com.fieldassembly.provision-record.plist`, installed at `~/Library/LaunchAgents/`) runs `tools/run-pass.sh` daily at 09:50, after the wedding monitor (09:20) and the seller observation passes (09:45 on the 1st and 15th). The wrapper calls `tools/run.py --check` and exits unless a title in `config.json` `RUN.titles` is due: the record's newest month of its PPI series is older than last month, the day is at or past that title's `earliest_day` (lobster: 16, so both observation passes are in), and no `issues/<YYYY-MM>/` exists. When due it runs fetch, parse, `issue.py`, an anchor run, a `site-preview` build, and commits the routine's own paths, then posts a macOS notification that the draft numbers are ready. On idle days it only runs `anchor.py upgrade`. Logs are under `logs/` (gitignored); `python3 tools/run.py --status` prints the schedule state.
 
-The routine never writes `issue.md`, never sets an issue published, never builds `site/` and never deploys. After writing the issue and setting `edition.json`:
+The launchd routine never writes `issue.md` (the scheduled Claude task `provision-record-draft-issues` drafts it afterward; see CLAUDE.md), never sets an issue published, never builds `site/` and never deploys. After writing the issue and setting `edition.json`:
 
     tools/publish.sh lobster <YYYY-MM>     # check, anchor, build site/, commit, deploy
     git push origin master
