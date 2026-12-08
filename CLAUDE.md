@@ -44,6 +44,13 @@ A session may draft an issue and may apply a review's findings. Only the editor 
 
 Present options in recommended order, recommendation first, with a brief reason.
 
+## Timestamp wording in an issue
+
+An anchor entry may carry fewer tokens than the three authorities asked
+(FA-D-20261208-01). In the method line of a new issue write "RFC 3161 tokens
+from independent timestamp authorities", never a count. Published issues keep
+their wording.
+
 ## A deploy refuses uncommitted changes in site/ (owner rule, 2026-11-17)
 
 `deploy.sh` stops before anything else if `git status --porcelain -- site/`

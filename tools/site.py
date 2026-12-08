@@ -37,6 +37,7 @@ import io
 import json
 import re
 import shutil
+import subprocess
 import sys
 from datetime import date
 from pathlib import Path
@@ -292,6 +293,13 @@ def copy(src, dst):
 
 # ---------- the record ----------
 
+def granted(reply):
+    """True only for a reply that carries a token. A refusal is also saved as .tsr."""
+    r = subprocess.run(["openssl", "ts", "-reply", "-in", str(reply), "-text"],
+                       capture_output=True, text=True)
+    return "Status: Granted" in r.stdout
+
+
 class Edition:
     def __init__(self, title, slug, issue_id):
         self.title, self.slug, self.id = title, slug, issue_id
@@ -328,9 +336,12 @@ class Edition:
             mf = ROOT / "anchors" / e["entry"]["manifest_file"]
             if mf.exists() and want in mf.read_text():
                 eid = e["entry"]["id"]
-                tsa = sorted((ROOT / "anchors" / "tsa").glob(f"{eid}-*.tsr"))
+                tsa = [t for t in sorted((ROOT / "anchors" / "tsa").glob(f"{eid}-*.tsr")) if granted(t)]
+                missing = [q.stem.split("Z-")[1]
+                           for q in sorted((ROOT / "anchors" / "tsa").glob(f"{eid}-*.tsq"))
+                           if q.with_suffix(".tsr") not in tsa]
                 ots = sorted((ROOT / "anchors" / "ots").glob(f"{eid}*.ots"))
-                return {"entry": e, "manifest": mf, "tsa": tsa, "ots": ots}
+                return {"entry": e, "manifest": mf, "tsa": tsa, "missing": missing, "ots": ots}
         return None
 
 
@@ -611,9 +622,11 @@ def edition_page(ed, cfg_t, out, draft_mode):
         for o in anc["ots"]:
             copy(o, ad / o.name)
         tsa_names = ", ".join(re.sub(r"^.*Z-(.*)\.tsr$", r"\1", t.name) for t in anc["tsa"])
+        missing_line = (f"No token was granted by {esc(', '.join(anc['missing']))}. "
+                        if anc["missing"] else "")
         ots_line = ("An OpenTimestamps proof is stored alongside." if anc["ots"]
                     else "No OpenTimestamps proof was produced for this entry; the RFC 3161 tokens are the external attestation.")
-        anchor_html = f"""<p>Timestamp chain entry <code>{eid}</code>, {anc['entry']['entry']['file_count']} files, anchored {esc(anc['entry']['entry']['utc'][:19])}Z with RFC 3161 tokens from {esc(tsa_names)}. {ots_line} Files: <a href="evidence/anchors/{eid}.json">entry</a>, <a href="evidence/anchors/{anc['manifest'].name}">manifest</a>, tokens {', '.join(f'<a href="evidence/anchors/{t.name}">{esc(t.name)}</a>' for t in anc['tsa'])}.</p>
+        anchor_html = f"""<p>Timestamp chain entry <code>{eid}</code>, {anc['entry']['entry']['file_count']} files, anchored {esc(anc['entry']['entry']['utc'][:19])}Z with RFC 3161 tokens from {esc(tsa_names)}. {missing_line}{ots_line} Files: <a href="evidence/anchors/{eid}.json">entry</a>, <a href="evidence/anchors/{anc['manifest'].name}">manifest</a>, tokens {', '.join(f'<a href="evidence/anchors/{t.name}">{esc(t.name)}</a>' for t in anc['tsa'])}.</p>
 <p>A timestamp shows that these files existed unchanged by that time. It does not show that a source's figure was correct, or that an advertised price was available to every buyer.</p>"""
     else:
         anchor_html = "<p>No timestamp chain entry covers this edition's files yet.</p>"
