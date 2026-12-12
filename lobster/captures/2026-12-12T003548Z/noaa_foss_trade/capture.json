@@ -1,0 +1,57 @@
+{
+ "captured_at": "2026-12-12T00:35:50+00:00",
+ "errors": [
+  "trade_2026: <HTTPError 503: 'Service Unavailable'>",
+  "trade_2027: <HTTPError 503: 'Service Unavailable'>",
+  "trade_2025: <HTTPError 503: 'Service Unavailable'>"
+ ],
+ "fetches": [
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "<HTTPError 503: 'Service Unavailable'>",
+   "fetched_at": "2026-12-12T00:35:50+00:00",
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "trade_2026",
+   "path": null,
+   "requested_url": "https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/?q={\"hts_number\":\"0306320010\",\"source\":\"IMP\",\"year\":\"2026\"}&limit=2000",
+   "sha256": null,
+   "status": "FAILED"
+  },
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "<HTTPError 503: 'Service Unavailable'>",
+   "fetched_at": "2026-12-12T00:35:53+00:00",
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "trade_2027",
+   "path": null,
+   "requested_url": "https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/?q={\"hts_number\":\"0306320010\",\"source\":\"IMP\",\"year\":\"2027\"}&limit=2000",
+   "sha256": null,
+   "status": "FAILED"
+  },
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "<HTTPError 503: 'Service Unavailable'>",
+   "fetched_at": "2026-12-12T00:35:56+00:00",
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "trade_2025",
+   "path": null,
+   "requested_url": "https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/?q={\"hts_number\":\"0306320010\",\"source\":\"IMP\",\"year\":\"2025\"}&limit=2000",
+   "sha256": null,
+   "status": "FAILED"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (monthly import value; not a retail price)",
+ "run_id": "2026-12-12T003548Z",
+ "source_id": "noaa_foss_trade",
+ "source_name": "NOAA Fisheries FOSS trade data: live lobster imports (Homarus spp.)",
+ "status": "FAILED"
+}

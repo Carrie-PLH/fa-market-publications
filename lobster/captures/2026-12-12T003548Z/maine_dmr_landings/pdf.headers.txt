@@ -1,0 +1,18 @@
+# https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/LobByCntyMoZone.pdf
+HTTP 200
+Content-Type: application/pdf
+Transfer-Encoding: chunked
+Connection: close
+Date: Sat, 12 Dec 2026 00:35:48 GMT
+Server: Apache
+Last-Modified: Fri, 06 Mar 2026 14:05:01 GMT
+X-Frame-Options: SAMEORIGIN
+Content-Encoding: gzip
+zbe: vphp8
+zfe: vw3
+ETag: W/"2fecd-64c5b8a0b2f2e"
+Vary: Accept-Encoding
+X-Cache: Miss from cloudfront
+Via: 1.1 5e28369133a72a47acf796b9cc447b6e.cloudfront.net (CloudFront)
+X-Amz-Cf-Pop: BOS50-P3
+X-Amz-Cf-Id: lBxHEYs7mkzB93Q-EBYtCyHqiqm2QjE0a86MtNOr_iKle0DBj5NLhA==
