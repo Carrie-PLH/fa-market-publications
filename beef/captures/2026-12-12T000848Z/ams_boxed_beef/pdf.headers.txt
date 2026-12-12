@@ -1,0 +1,17 @@
+# https://www.ams.usda.gov/mnreports/ams_2461.pdf
+HTTP 200
+Content-Type: application/pdf
+Content-Length: 334452
+X-Content-Type-Options: nosniff
+Last-Modified: Fri, 11 Dec 2026 21:15:57 GMT
+ETag: "51a74-6626232b63e98"
+X-Varnish: 40586775 41353293
+Accept-Ranges: bytes
+Expires: Sat, 12 Dec 2026 00:08:54 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sat, 12 Dec 2026 00:08:54 GMT
+Connection: close
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.0c9c3a17.1797034134.6cc1690f

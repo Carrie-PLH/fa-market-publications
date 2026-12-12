@@ -1,0 +1,17 @@
+# https://www.ams.usda.gov/mnreports/ams_2700.pdf
+HTTP 200
+Content-Type: application/pdf
+Content-Length: 450165
+X-Content-Type-Options: nosniff
+Last-Modified: Tue, 08 Dec 2026 19:48:27 GMT
+ETag: "6de75-66224a04b756d"
+X-Varnish: 41160404
+Accept-Ranges: bytes
+Expires: Sat, 12 Dec 2026 00:09:01 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sat, 12 Dec 2026 00:09:01 GMT
+Connection: close
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.0c9c3a17.1797034141.6cc18c70
