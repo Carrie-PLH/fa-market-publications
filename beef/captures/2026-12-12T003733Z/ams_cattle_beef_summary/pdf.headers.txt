@@ -1,0 +1,17 @@
+# https://www.ams.usda.gov/mnreports/lswwcbs.pdf
+HTTP 200
+Content-Type: application/pdf
+Content-Length: 344162
+X-Content-Type-Options: nosniff
+Last-Modified: Mon, 07 Dec 2026 20:02:28 GMT
+ETag: "54062-66210b494215a"
+X-Varnish: 41065295
+Accept-Ranges: bytes
+Expires: Sat, 12 Dec 2026 00:37:57 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Sat, 12 Dec 2026 00:37:57 GMT
+Connection: close
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.0c9c3a17.1797035877.6cecd092
