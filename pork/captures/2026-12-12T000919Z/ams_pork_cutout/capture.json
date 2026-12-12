@@ -1,0 +1,39 @@
+{
+ "captured_at": "2026-12-12T00:09:22+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 371083,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-12T00:09:22+00:00",
+   "final_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2680/Weekly%20Average%20Cutout%20and%20Primal%20Values",
+   "headers_path": "pork/captures/2026-12-12T000919Z/ams_pork_cutout/json.headers.txt",
+   "http_status": 200,
+   "name": "json",
+   "path": "pork/captures/2026-12-12T000919Z/ams_pork_cutout/json.json",
+   "requested_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2680/Weekly%20Average%20Cutout%20and%20Primal%20Values",
+   "sha256": "5b3e6010250d0d0280d8b7322511771a7b2b7c752f95c0af251b460d1024b11b",
+   "status": "OK"
+  },
+  {
+   "bytes": 274319,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-12T00:09:24+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/ams_2680.pdf",
+   "headers_path": "pork/captures/2026-12-12T000919Z/ams_pork_cutout/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "pork/captures/2026-12-12T000919Z/ams_pork_cutout/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/AMS_2680.pdf",
+   "sha256": "bc8bc3f0f0e8a624250fd4cef3ebc45b03a154444f4cdf4c53bb4449bfce5546",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (weekly cutout and primal values under mandatory price reporting, USD per cwt)",
+ "run_id": "2026-12-12T000919Z",
+ "source_id": "ams_pork_cutout",
+ "source_name": "USDA AMS: National Weekly Pork Report FOB Plant, comprehensive (Datamart report 2680)",
+ "status": "OK"
+}
