@@ -1,0 +1,40 @@
+{
+ "captured_at": "2026-12-11T23:14:06+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 48712,
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "fetched_at": "2026-12-11T23:14:06+00:00",
+   "final_url": "https://www.ers.usda.gov/data-products/food-price-outlook",
+   "headers_path": "lobster/captures/2026-12-11T230434Z/usda_ers_fpo/landing.headers.txt",
+   "http_status": 200,
+   "name": "landing",
+   "path": "lobster/captures/2026-12-11T230434Z/usda_ers_fpo/landing.html",
+   "requested_url": "https://www.ers.usda.gov/data-products/food-price-outlook",
+   "sha256": "9179368f0072c0220332ec21ab9380115588c642de0c99d28154c8e4e444fb92",
+   "status": "OK"
+  },
+  {
+   "bytes": 29513,
+   "content_type": "text/csv; charset=utf-8",
+   "error": null,
+   "fetched_at": "2026-12-11T23:31:45+00:00",
+   "final_url": "https://www.ers.usda.gov/media/6460/changes-in-consumer-price-indexes-2024-through-2027.csv?v=79841",
+   "headers_path": "lobster/captures/2026-12-11T230434Z/usda_ers_fpo/cpi_csv.headers.txt",
+   "http_status": 200,
+   "name": "cpi_csv",
+   "path": "lobster/captures/2026-12-11T230434Z/usda_ers_fpo/cpi_csv.csv",
+   "requested_url": "FOLLOW:landing:re:changes-in-consumer-price-indexes-[0-9]+-through-[0-9]+\\.csv",
+   "resolved_url": "https://www.ers.usda.gov/media/6460/changes-in-consumer-price-indexes-2024-through-2027.csv?v=79841",
+   "sha256": "2b8d0f94668bb3fa10383206a8e47829ae99838bf9c3d012d07a124f7dfb3495",
+   "status": "OK"
+  }
+ ],
+ "label": "FOOD-COST INDICATOR (official forecast table)",
+ "run_id": "2026-12-11T230434Z",
+ "source_id": "usda_ers_fpo",
+ "source_name": "USDA ERS Food Price Outlook (CPI forecast table)",
+ "status": "OK"
+}
