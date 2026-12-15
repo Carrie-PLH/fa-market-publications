@@ -1,0 +1,15 @@
+# https://lobsteranywhere.com/shop/live-lobster/
+HTTP 200
+Date: Tue, 15 Dec 2026 14:45:55 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Server: cloudflare
+vary: Accept-Encoding
+link: <https://lobsteranywhere.com/sitemaps.xml>; rel="sitemap"; type="application/xml", <https://lobsteranywhere.com/llms.txt>; rel="describedby"; type="text/plain", <https://lobsteranywhere.com/wp-content/themes/lobsteranywhere/fonts/librebaskerville-latin-normal-700.woff2>; rel=preload; as=font; crossorigin
+Cache-Control: public, max-age=0, s-maxage=2592000
+last-modified: Tue, 15 Dec 2026 14:45:55 GMT
+cf-cache-status: HIT
+Content-Encoding: gzip
+CF-RAY: a6a63c1ecdf33430-BOS
+alt-svc: h3=":443"; ma=86400

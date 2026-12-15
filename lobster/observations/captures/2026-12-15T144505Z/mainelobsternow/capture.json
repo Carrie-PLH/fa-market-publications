@@ -1,0 +1,48 @@
+{
+ "captured_at": "2026-12-15T14:46:41+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 696528,
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "fetched_at": "2026-12-15T14:46:41+00:00",
+   "final_url": "https://www.mainelobsternow.com/collections/live-lobster",
+   "headers_path": "captures/2026-12-15T144505Z/mainelobsternow/page.headers.txt",
+   "http_status": 200,
+   "name": "page",
+   "path": "captures/2026-12-15T144505Z/mainelobsternow/page.html",
+   "requested_url": "https://www.mainelobsternow.com/collections/live-lobster",
+   "sha256": "96f99bfd2cccd145a27516f6f9c51e1327adb38103b1a53bf89f729bfaa3b926",
+   "status": "OK"
+  },
+  {
+   "bytes": 1332965,
+   "content_type": "application/json; charset=utf-8",
+   "error": null,
+   "fetched_at": "2026-12-15T14:46:45+00:00",
+   "final_url": "https://www.mainelobsternow.com/collections/all/products.json?limit=250",
+   "headers_path": "captures/2026-12-15T144505Z/mainelobsternow/products.headers.txt",
+   "http_status": 200,
+   "name": "products",
+   "path": "captures/2026-12-15T144505Z/mainelobsternow/products.json",
+   "requested_url": "https://www.mainelobsternow.com/collections/all/products.json?limit=250",
+   "sha256": "6856818b496f90ccd3dc915e08b69a139a05930666193772ded5e96c53ed8865",
+   "status": "OK"
+  }
+ ],
+ "label": "PUBLIC RETAIL / DIRECT-SHIP PROXY",
+ "render": {
+  "png": {
+   "bytes": 6974974,
+   "note": "",
+   "path": "captures/2026-12-15T144505Z/mainelobsternow/page.png",
+   "sha256": "19d2975b33b602dcf72ba9bf2d03b005a374636bc7f3e1929d723833774dbdc0",
+   "status": "OK"
+  }
+ },
+ "run_id": "2026-12-15T144505Z",
+ "source_id": "mainelobsternow",
+ "source_name": "Maine Lobster Now (Saco, ME)",
+ "status": "OK"
+}
