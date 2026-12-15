@@ -42,15 +42,56 @@ sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import (CAPTURES, MANIFEST, ROOT, config, iso, now_utc, rel,  # noqa: E402
                     run_id_from, sha256_file, sources)
 
-UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36")
+# The User-Agent names the major version of the Chrome that renders these
+# pages, read from that same binary at run time rather than hardcoded.
+# taylorlobster.com and harborfish.com drop the connection for a stale Chrome
+# major: verified 2026-12-15, Chrome/128 dropped by both hosts, Chrome/159
+# answered HTTP 200, with these same headers and nothing else changed. A
+# hardcoded number goes stale and the drop then reads as a transport fault,
+# so it is resolved once per run. UA_FALLBACK_MAJOR is used only when the
+# version cannot be read, and the run prints which of the two it used.
+UA_TEMPLATE = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
+               "(KHTML, like Gecko) Chrome/{major}.0.0.0 Safari/537.36")
+UA_FALLBACK_MAJOR = "128"
+_UA: dict = {}
 REQUEST_HEADERS = {
-    "User-Agent": UA,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,"
               "application/json;q=0.9,*/*;q=0.8",
     "Accept-Language": "en-US,en;q=0.9",
     "Accept-Encoding": "gzip",
 }
+
+
+def chrome_major(chrome_path=None):
+    """Major version of the Chrome that renders these pages, or None."""
+    if chrome_path is None:
+        try:
+            chrome_path = config()["CAPTURE"]["chrome_path"]
+        except Exception:
+            return None
+    if not chrome_path or not Path(chrome_path).exists():
+        return None
+    try:
+        out = subprocess.run([chrome_path, "--version"], capture_output=True,
+                             text=True, timeout=20)
+    except Exception:
+        return None
+    m = re.search(r"\b(\d+)\.\d+\.\d+\.\d+\b", out.stdout or "")
+    return m.group(1) if m else None
+
+
+def user_agent():
+    """This run's User-Agent string, resolved once per process."""
+    if "ua" not in _UA:
+        read = chrome_major()
+        _UA["major"] = read or UA_FALLBACK_MAJOR
+        _UA["source"] = "installed Chrome" if read else "fallback"
+        _UA["ua"] = UA_TEMPLATE.format(major=_UA["major"])
+    return _UA["ua"]
+
+
+def request_headers():
+    return {"User-Agent": user_agent(), **REQUEST_HEADERS}
 
 
 class PassLock:
@@ -86,7 +127,7 @@ class PassLock:
 def fetch(url: str, timeout: int):
     jar = http.cookiejar.CookieJar()
     opener = urllib.request.build_opener(urllib.request.HTTPCookieProcessor(jar))
-    req = urllib.request.Request(url, headers=dict(REQUEST_HEADERS))
+    req = urllib.request.Request(url, headers=request_headers())
     with opener.open(req, timeout=timeout) as resp:
         body = resp.read()
         if resp.headers.get("Content-Encoding") == "gzip":
@@ -260,6 +301,8 @@ def main():
     CAPTURES.mkdir(exist_ok=True)
     with PassLock():
         print(f"capture run {run_id}: {len(srcs)} sources")
+        user_agent()
+        print(f"  user-agent: Chrome/{_UA['major']} ({_UA['source']})")
         summary = []
         for s in srcs:
             print(f"  {s['id']:<22}", end="", flush=True)
