@@ -33,8 +33,18 @@ from pathlib import Path
 sys.path.insert(0, str(Path(__file__).resolve().parent))
 from common import ROOT, Title, config, iso, now_utc, rel, run_id_from, sha256_file  # noqa: E402
 
+# Pinned, and deliberately not read from the installed Chrome: this tool runs
+# on the Mac, in the Cowork VM and in the cloud sandbox, and the last two have
+# no Chrome to read, so resolving it at run time would make the identifier
+# depend on where the pass happened. The number still has to be current:
+# on 2026-12-15 taylorlobster.com and harborfish.com were found to drop every
+# request that said Chrome/128, which is what this string used to say, and the
+# lobster observations capture lost two sellers' price rows to it. These
+# sources are official statistical endpoints (BLS, USDA, NOAA, Census, USGS,
+# World Bank) and none has refused a version yet; bump this when one does, or
+# on any pass that starts failing the same way.
 UA = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
-      "(KHTML, like Gecko) Chrome/128.0.0.0 Safari/537.36")
+      "(KHTML, like Gecko) Chrome/159.0.0.0 Safari/537.36")
 REQUEST_HEADERS = {
     "User-Agent": UA,
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,"
