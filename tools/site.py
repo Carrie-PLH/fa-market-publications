@@ -63,10 +63,9 @@ TITLE_KEYWORDS = {"lobster": ["lobster prices", "Maine lobster price", "lobster 
                   "cheddar": ["cheddar prices", "cheese prices", "block cheddar", "CME cheese price", "food costs"]}
 COMMON_KEYWORDS = ["food prices", "producer price index", "consumer price index", "USDA", "BLS", "price evidence"]
 CSS = (ROOT / "site-src" / "style.css").read_text()
-MARK = ('<svg viewBox="0 0 48 48" aria-hidden="true"><rect width="48" height="48" fill="#14110f"/>'
-        '<g transform="translate(4,4)"><path d="M12,0 L12,12 L0,12 M28,0 L28,12 L40,12 M12,40 L12,28 L0,28 '
-        'M28,40 L28,28 L40,28" fill="none" stroke="#dda08f" stroke-width="4.2"/>'
-        '<rect x="17.3" y="17.3" width="5.4" height="5.4" fill="#dda08f"/></g></svg>')
+MARK = ('<svg viewBox="0 0 48 48" aria-hidden="true"><g transform="translate(4,4)"><path d="M12,0 L12,12 L0,12 M28,0 L28,12 L40,12 M12,40 L12,28 L0,28 '
+        'M28,40 L28,28 L40,28" fill="none" stroke="#101614" stroke-width="1.5"/>'
+        '<rect x="17.3" y="17.3" width="5.4" height="5.4" fill="#101614"/></g></svg>')
 
 # Titles the site lists that have no directory yet. Status text is stated as it stands.
 PLANNED = [
