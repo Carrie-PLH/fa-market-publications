@@ -828,6 +828,51 @@ def latest_published_date(editions_by):
     return max(ds) if ds else None
 
 
+def fig_html(ed):
+    """The home-page figure: change against the same period a year earlier for
+    each measure on the board, from the edition's own numbers.md. A measure
+    with no year-earlier value is listed without a bar, not dropped."""
+    md = (ed.dir / "numbers.md").read_text()
+    rows = []
+    for r in md.splitlines():
+        if not r.startswith("|") or r.startswith("|---") or r.startswith("| Measure"):
+            continue
+        c = [x.strip() for x in r.strip().strip("|").split("|")]
+        if len(c) < 5:
+            continue
+        try:
+            chg = float(c[3].replace("%", "").replace("+", "").replace("\u2212", "-"))
+        except ValueError:
+            chg = None
+        rows.append((c[0], c[1], c[3], chg))
+    cmp_rows = [r for r in rows if r[3] is not None]
+    if not cmp_rows:
+        return ""
+    lo, hi = min(0, min(r[3] for r in cmp_rows)), max(0, max(r[3] for r in cmp_rows))
+    span = (hi - lo) or 1
+    zero = -lo / span * 100
+    z = f'<b style="left:{zero:.2f}%"></b>'
+    items = []
+    for name, latest, chg_s, chg in rows:
+        m = re.match(r"^(.*?)\s*\((.*)\)$", latest)
+        sub = f"{m.group(1)} ({m.group(2)})" if m else latest
+        if chg is None:
+            if "Consumer reference" in name:
+                continue
+            items.append(f'<li class="none"><span class="nm">{esc(name)}<small>{esc(sub)}</small></span><span class="v">No value for the same period a year earlier</span></li>')
+            continue
+        left, width = (zero, chg / span * 100) if chg >= 0 else (zero + chg / span * 100, -chg / span * 100)
+        s_txt = chg_s.replace("-", "\u2212", 1) if chg_s.startswith("-") else chg_s
+        items.append(f'<li class="{"fall" if chg < 0 else "rise"}"><span class="nm">{esc(name)}<small>{esc(sub)}</small></span>'
+                     f'<span class="bar" aria-hidden="true">{z}<i style="left:{left:.2f}%;width:{max(width, .6):.2f}%"></i></span>'
+                     f'<span class="v">{esc(s_txt)}<small>against a year earlier</small></span></li>')
+    return f"""<section class="panel" aria-labelledby="fig-h">
+  <div class="cols"><span>Fig. 1</span><span id="fig-h">Lobster Monitor: change against the same period a year earlier, each measure on its own scale</span><span>Blue is a rise, red a fall. The line is no change.</span></div>
+  <ol class="fig">{"".join(items)}</ol>
+  <p class="cap">Measures use different units and months, so the bars show the direction and size of each change, not levels. The consumer observations have no year-earlier value and are in the table below.</p>
+</section>"""
+
+
 def home_page(cfg, editions_by, out, draft_mode):
     # board: most recent lobster edition whose numbers exist (draft allowed: the figures are the record, the text is what waits)
     lob = [e for e in editions_by.get("lobster", []) if e.numbers]
@@ -874,10 +919,12 @@ def home_page(cfg, editions_by, out, draft_mode):
         else:
             p = next(x for x in PLANNED if x["slug"] == slug)
             reg.append(f'<tr><td class="no">{i:02d}</td><td class="title">{esc(p["name"])}</td><td class="for" data-label="Written with">{esc(p["for"])}</td><td class="src" data-label="Core public sources">{esc(p["src"])}</td><td class="status" data-label="Status"><b>{esc(p["status"])}</b><span>{esc(p["note"])}</span></td></tr>')
+    fig = fig_html(lob[-1]) if lob else ""
     body = f"""
 <section class="board" aria-labelledby="h1">
+  <h1 id="h1">A dated record of what is happening to food costs, and the evidence behind it.</h1>
+  {fig}
   <div class="inner">
-    <h1 id="h1">A dated record of what is happening to food costs, and the evidence behind it.</h1>
     <p class="lede">Provision Record assembles public food-market data into short, dated editions: what changed, compared with which period, what might explain it, and what the figures can and cannot establish. Every edition has a permanent address, a suggested citation, downloadable tables, and the source files it was written from. No account, payment, or email address is needed to read or download anything here.</p>
     {board}
   </div>
