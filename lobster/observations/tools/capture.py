@@ -49,10 +49,12 @@ from common import (CAPTURES, MANIFEST, ROOT, config, iso, now_utc, rel,  # noqa
 # answered HTTP 200, with these same headers and nothing else changed. A
 # hardcoded number goes stale and the drop then reads as a transport fault,
 # so it is resolved once per run. UA_FALLBACK_MAJOR is used only when the
-# version cannot be read, and the run prints which of the two it used.
+# version cannot be read, and the run prints which of the two it used. It is
+# deliberately not the old 128: a fallback to a version two sources are known
+# to refuse would turn an unreadable Chrome into the same silent data loss.
 UA_TEMPLATE = ("Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/537.36 "
                "(KHTML, like Gecko) Chrome/{major}.0.0.0 Safari/537.36")
-UA_FALLBACK_MAJOR = "128"
+UA_FALLBACK_MAJOR = "159"
 _UA: dict = {}
 REQUEST_HEADERS = {
     "Accept": "text/html,application/xhtml+xml,application/xml;q=0.9,"
