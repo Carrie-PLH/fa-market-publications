@@ -196,7 +196,7 @@ def shell(title, body, *, path, description, noindex=False, dateline=None,
 <header class="top">
   <a class="brand" href="/" aria-label="Provision Record, home">
     {MARK}
-    <span><span class="imprint">Field Assembly · Food Market Publications</span><br><span class="name">Provision Record</span></span>
+    <span class="name">Provision Record</span>
   </a>
   <input class="nav-toggle" type="checkbox" id="nav-toggle" aria-label="Menu">
   <label class="nav-button" for="nav-toggle"><span class="nav-bars"></span>Menu</label>
