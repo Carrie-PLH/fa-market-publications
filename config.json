@@ -82,6 +82,10 @@
         "2026-10": {
           "release_series": "WPU0223",
           "declared": "2026-11-16"
+        },
+        "2026-11": {
+          "release_series": "WPU0223",
+          "declared": "2026-12-16"
         }
       }
     },
