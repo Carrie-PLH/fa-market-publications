@@ -1,0 +1,183 @@
+measure,value,kind
+cpi_food_away_from_home.period,2026-11,source-reported or period label
+cpi_food_away_from_home.prior_year_period,2025-11,source-reported or period label
+cpi_food_away_from_home.prior_year_value,387.202,source-reported or period label
+cpi_food_away_from_home.two_years_back_period,2024-11,source-reported or period label
+cpi_food_away_from_home.two_years_back_value,373.53,source-reported or period label
+cpi_food_away_from_home.value,402.163,source-reported or period label
+cpi_food_away_from_home.vs_two_years_pct,7.7,calculated
+cpi_food_away_from_home.yoy_pct,3.9,calculated
+cpi_pork.period,2026-11,source-reported or period label
+cpi_pork.prior_year_period,2025-11,source-reported or period label
+cpi_pork.prior_year_value,272.637,source-reported or period label
+cpi_pork.two_years_back_period,2024-11,source-reported or period label
+cpi_pork.two_years_back_value,270.281,source-reported or period label
+cpi_pork.value,268.425,source-reported or period label
+cpi_pork.vs_two_years_pct,-0.7,calculated
+cpi_pork.yoy_pct,-1.5,calculated
+cutout_carcass.label,Pork carcass cutout,source-reported or period label
+cutout_carcass.period,2026-12-11,source-reported or period label
+cutout_carcass.prior_year_4wk_avg,96.125,calculated
+cutout_carcass.prior_year_period,2025-12-12,source-reported or period label
+cutout_carcass.prior_year_value,97.52,source-reported or period label
+cutout_carcass.trailing_4wk_avg,69.9525,calculated
+cutout_carcass.trailing_4wk_basis,simple average of 4 weekly values,source-reported or period label
+cutout_carcass.trailing_4wk_values,"[70.83, 68.72, 70.29, 69.97]",source-reported or period label
+cutout_carcass.trailing_4wk_weeks,"[""2026-11-20"", ""2026-11-27"", ""2026-12-04"", ""2026-12-11""]",source-reported or period label
+cutout_carcass.trailing_4wk_yoy_pct,-27.2,calculated
+cutout_carcass.unit,USD per cwt,source-reported or period label
+cutout_carcass.value,69.97,source-reported or period label
+cutout_carcass.yoy_pct,-28.3,calculated
+ers_food_price_outlook.All food — Lower bound of forecast interval 2027,-0.7,source-reported or period label
+ers_food_price_outlook.All food — Upper bound of forecast interval 2027,6.9,source-reported or period label
+ers_food_price_outlook.Food away from home — Lower bound of forecast interval 2027,1.6,source-reported or period label
+ers_food_price_outlook.Food away from home — Upper bound of forecast interval 2027,5.5,source-reported or period label
+ers_food_price_outlook.Meats — Lower bound of forecast interval 2027,-7.9,source-reported or period label
+ers_food_price_outlook.Meats — Upper bound of forecast interval 2027,9.4,source-reported or period label
+"ers_food_price_outlook.Meats, poultry, and fish — Lower bound of forecast interval 2027",-3.6,source-reported or period label
+"ers_food_price_outlook.Meats, poultry, and fish — Upper bound of forecast interval 2027",9.8,source-reported or period label
+ers_food_price_outlook.Pork — Lower bound of forecast interval 2027,-8.1,source-reported or period label
+ers_food_price_outlook.Pork — Upper bound of forecast interval 2027,7.4,source-reported or period label
+hogs_all.period,2026-09,source-reported or period label
+hogs_all.prior_year_period,2025-09,source-reported or period label
+hogs_all.prior_year_value,75438.0,source-reported or period label
+hogs_all.two_years_back_period,2024-09,source-reported or period label
+hogs_all.two_years_back_value,,source-reported or period label
+hogs_all.value,74302.0,source-reported or period label
+hogs_all.vs_two_years_pct,,calculated
+hogs_all.yoy_pct,-1.5,calculated
+hogs_breeding.period,2026-09,source-reported or period label
+hogs_breeding.prior_year_period,2025-09,source-reported or period label
+hogs_breeding.prior_year_value,5936.0,source-reported or period label
+hogs_breeding.two_years_back_period,2024-09,source-reported or period label
+hogs_breeding.two_years_back_value,,source-reported or period label
+hogs_breeding.value,5875.0,source-reported or period label
+hogs_breeding.vs_two_years_pct,,calculated
+hogs_breeding.yoy_pct,-1.0,calculated
+hogs_market.period,2026-09,source-reported or period label
+hogs_market.prior_year_period,2025-09,source-reported or period label
+hogs_market.prior_year_value,69502.0,source-reported or period label
+hogs_market.two_years_back_period,2024-09,source-reported or period label
+hogs_market.two_years_back_value,,source-reported or period label
+hogs_market.value,68427.0,source-reported or period label
+hogs_market.vs_two_years_pct,,calculated
+hogs_market.yoy_pct,-1.5,calculated
+hogs_market_180_lb_and_over.period,2026-09,source-reported or period label
+hogs_market_180_lb_and_over.prior_year_period,2025-09,source-reported or period label
+hogs_market_180_lb_and_over.prior_year_value,12650.0,source-reported or period label
+hogs_market_180_lb_and_over.two_years_back_period,2024-09,source-reported or period label
+hogs_market_180_lb_and_over.two_years_back_value,,source-reported or period label
+hogs_market_180_lb_and_over.value,12443.0,source-reported or period label
+hogs_market_180_lb_and_over.vs_two_years_pct,,calculated
+hogs_market_180_lb_and_over.yoy_pct,-1.6,calculated
+ppi_pork_fresh_frozen.period,2026-11,source-reported or period label
+ppi_pork_fresh_frozen.prior_year_period,2025-11,source-reported or period label
+ppi_pork_fresh_frozen.prior_year_value,137.196,source-reported or period label
+ppi_pork_fresh_frozen.two_years_back_period,2024-11,source-reported or period label
+ppi_pork_fresh_frozen.two_years_back_value,125.945,source-reported or period label
+ppi_pork_fresh_frozen.value,83.426,source-reported or period label
+ppi_pork_fresh_frozen.vs_two_years_pct,-33.8,calculated
+ppi_pork_fresh_frozen.yoy_pct,-39.2,calculated
+ppi_slaughter_hogs.period,2026-11,source-reported or period label
+ppi_slaughter_hogs.prior_year_period,2025-11,source-reported or period label
+ppi_slaughter_hogs.prior_year_value,107.727,source-reported or period label
+ppi_slaughter_hogs.two_years_back_period,2024-11,source-reported or period label
+ppi_slaughter_hogs.two_years_back_value,109.419,source-reported or period label
+ppi_slaughter_hogs.value,60.04,source-reported or period label
+ppi_slaughter_hogs.vs_two_years_pct,-45.1,calculated
+ppi_slaughter_hogs.yoy_pct,-44.3,calculated
+primal_belly.label,Pork belly primal,source-reported or period label
+primal_belly.period,2026-12-11,source-reported or period label
+primal_belly.prior_year_4wk_avg,133.95,calculated
+primal_belly.prior_year_period,2025-12-12,source-reported or period label
+primal_belly.prior_year_value,128.69,source-reported or period label
+primal_belly.trailing_4wk_avg,73.9675,calculated
+primal_belly.trailing_4wk_basis,simple average of 4 weekly values,source-reported or period label
+primal_belly.trailing_4wk_values,"[73.56, 67.24, 79.61, 75.46]",source-reported or period label
+primal_belly.trailing_4wk_weeks,"[""2026-11-20"", ""2026-11-27"", ""2026-12-04"", ""2026-12-11""]",source-reported or period label
+primal_belly.trailing_4wk_yoy_pct,-44.8,calculated
+primal_belly.unit,USD per cwt,source-reported or period label
+primal_belly.value,75.46,source-reported or period label
+primal_belly.yoy_pct,-41.4,calculated
+primal_butt.label,Pork butt primal,source-reported or period label
+primal_butt.period,2026-12-11,source-reported or period label
+primal_butt.prior_year_4wk_avg,110.18,calculated
+primal_butt.prior_year_period,2025-12-12,source-reported or period label
+primal_butt.prior_year_value,111.11,source-reported or period label
+primal_butt.trailing_4wk_avg,97.51,calculated
+primal_butt.trailing_4wk_basis,simple average of 4 weekly values,source-reported or period label
+primal_butt.trailing_4wk_values,"[100.49, 98.24, 96.56, 94.75]",source-reported or period label
+primal_butt.trailing_4wk_weeks,"[""2026-11-20"", ""2026-11-27"", ""2026-12-04"", ""2026-12-11""]",source-reported or period label
+primal_butt.trailing_4wk_yoy_pct,-11.5,calculated
+primal_butt.unit,USD per cwt,source-reported or period label
+primal_butt.value,94.75,source-reported or period label
+primal_butt.yoy_pct,-14.7,calculated
+primal_ham.label,Pork ham primal,source-reported or period label
+primal_ham.period,2026-12-11,source-reported or period label
+primal_ham.prior_year_4wk_avg,91.3775,calculated
+primal_ham.prior_year_period,2025-12-12,source-reported or period label
+primal_ham.prior_year_value,100.11,source-reported or period label
+primal_ham.trailing_4wk_avg,64.31,calculated
+primal_ham.trailing_4wk_basis,simple average of 4 weekly values,source-reported or period label
+primal_ham.trailing_4wk_values,"[64.61, 61.84, 63.88, 66.91]",source-reported or period label
+primal_ham.trailing_4wk_weeks,"[""2026-11-20"", ""2026-11-27"", ""2026-12-04"", ""2026-12-11""]",source-reported or period label
+primal_ham.trailing_4wk_yoy_pct,-29.6,calculated
+primal_ham.unit,USD per cwt,source-reported or period label
+primal_ham.value,66.91,source-reported or period label
+primal_ham.yoy_pct,-33.2,calculated
+primal_largest_yoy_move,primal_belly,source-reported or period label
+primal_loin.label,Pork loin primal,source-reported or period label
+primal_loin.period,2026-12-11,source-reported or period label
+primal_loin.prior_year_4wk_avg,84.4675,calculated
+primal_loin.prior_year_period,2025-12-12,source-reported or period label
+primal_loin.prior_year_value,84.45,source-reported or period label
+primal_loin.trailing_4wk_avg,67.835,calculated
+primal_loin.trailing_4wk_basis,simple average of 4 weekly values,source-reported or period label
+primal_loin.trailing_4wk_values,"[69.8, 68.65, 67.11, 65.78]",source-reported or period label
+primal_loin.trailing_4wk_weeks,"[""2026-11-20"", ""2026-11-27"", ""2026-12-04"", ""2026-12-11""]",source-reported or period label
+primal_loin.trailing_4wk_yoy_pct,-19.7,calculated
+primal_loin.unit,USD per cwt,source-reported or period label
+primal_loin.value,65.78,source-reported or period label
+primal_loin.yoy_pct,-22.1,calculated
+primal_picnic.label,Pork picnic primal,source-reported or period label
+primal_picnic.period,2026-12-11,source-reported or period label
+primal_picnic.prior_year_4wk_avg,78.1925,calculated
+primal_picnic.prior_year_period,2025-12-12,source-reported or period label
+primal_picnic.prior_year_value,78.73,source-reported or period label
+primal_picnic.trailing_4wk_avg,53.3575,calculated
+primal_picnic.trailing_4wk_basis,simple average of 4 weekly values,source-reported or period label
+primal_picnic.trailing_4wk_values,"[53.65, 54.43, 51.99, 53.36]",source-reported or period label
+primal_picnic.trailing_4wk_weeks,"[""2026-11-20"", ""2026-11-27"", ""2026-12-04"", ""2026-12-11""]",source-reported or period label
+primal_picnic.trailing_4wk_yoy_pct,-31.8,calculated
+primal_picnic.unit,USD per cwt,source-reported or period label
+primal_picnic.value,53.36,source-reported or period label
+primal_picnic.yoy_pct,-32.2,calculated
+primal_rib.label,Pork rib primal,source-reported or period label
+primal_rib.period,2026-12-11,source-reported or period label
+primal_rib.prior_year_4wk_avg,153.8025,calculated
+primal_rib.prior_year_period,2025-12-12,source-reported or period label
+primal_rib.prior_year_value,155.81,source-reported or period label
+primal_rib.trailing_4wk_avg,131.72,calculated
+primal_rib.trailing_4wk_basis,simple average of 4 weekly values,source-reported or period label
+primal_rib.trailing_4wk_values,"[129.37, 133.12, 132.12, 132.27]",source-reported or period label
+primal_rib.trailing_4wk_weeks,"[""2026-11-20"", ""2026-11-27"", ""2026-12-04"", ""2026-12-11""]",source-reported or period label
+primal_rib.trailing_4wk_yoy_pct,-14.4,calculated
+primal_rib.unit,USD per cwt,source-reported or period label
+primal_rib.value,132.27,source-reported or period label
+primal_rib.yoy_pct,-15.1,calculated
+retail_bacon_usd_per_lb.period,2026-11,source-reported or period label
+retail_bacon_usd_per_lb.prior_year_period,2025-11,source-reported or period label
+retail_bacon_usd_per_lb.prior_year_value,6.928,source-reported or period label
+retail_bacon_usd_per_lb.two_years_back_period,2024-11,source-reported or period label
+retail_bacon_usd_per_lb.two_years_back_value,6.843,source-reported or period label
+retail_bacon_usd_per_lb.value,6.359,source-reported or period label
+retail_bacon_usd_per_lb.vs_two_years_pct,-7.1,calculated
+retail_bacon_usd_per_lb.yoy_pct,-8.2,calculated
+retail_pork_chops_usd_per_lb.period,2026-11,source-reported or period label
+retail_pork_chops_usd_per_lb.prior_year_period,2025-11,source-reported or period label
+retail_pork_chops_usd_per_lb.prior_year_value,4.097,source-reported or period label
+retail_pork_chops_usd_per_lb.two_years_back_period,2024-11,source-reported or period label
+retail_pork_chops_usd_per_lb.two_years_back_value,4.43,source-reported or period label
+retail_pork_chops_usd_per_lb.value,4.226,source-reported or period label
+retail_pork_chops_usd_per_lb.vs_two_years_pct,-4.6,calculated
+retail_pork_chops_usd_per_lb.yoy_pct,3.1,calculated
