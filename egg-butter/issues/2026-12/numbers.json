@@ -15,7 +15,7 @@
   "vs_prior_week_pct": -2.0,
   "weeks_in_record": 12
  },
- "computed_at": "2026-12-16T20:48:05+00:00",
+ "computed_at": "2026-12-16T20:54:28+00:00",
  "cpi_butter": {
   "period": "2026-11",
   "prior_year_period": "2025-11",
@@ -76,6 +76,50 @@
   "value": 8416.6,
   "vs_two_years_pct": null,
   "yoy_pct": 8.6
+ },
+ "ndpsr_butter_first_published": {
+  "2025-11-15": {
+   "first_pounds": 2956008.0,
+   "first_price": 1.5804,
+   "used_pounds": 3084812.0,
+   "used_price": 1.6022
+  },
+  "2025-11-22": {
+   "first_pounds": 2768837.0,
+   "first_price": 1.6393,
+   "used_pounds": 2769332.0,
+   "used_price": 1.6396
+  },
+  "2025-11-29": {
+   "first_pounds": 1061202.0,
+   "first_price": 1.6383,
+   "used_pounds": 1062137.0,
+   "used_price": 1.6398
+  },
+  "2025-12-06": {
+   "first_pounds": 2075522.0,
+   "first_price": 1.6063,
+   "used_pounds": 2075522.0,
+   "used_price": 1.5963
+  },
+  "2026-11-14": {
+   "first_pounds": 2521361.0,
+   "first_price": 1.3503,
+   "used_pounds": 2458532.0,
+   "used_price": 1.3277
+  },
+  "2026-11-21": {
+   "first_pounds": 2692832.0,
+   "first_price": 1.3293,
+   "used_pounds": 2776059.0,
+   "used_price": 1.3275
+  },
+  "2026-11-28": {
+   "first_pounds": 1207849.0,
+   "first_price": 1.3229,
+   "used_pounds": 1207904.0,
+   "used_price": 1.3229
+  }
  },
  "ndpsr_butter_sales_weekly": {
   "period": "2026-12-05",

@@ -66,7 +66,19 @@ The CME butter reprint has no year-over-year comparison either, so its row compa
 
 The NASS figures are for October 2026, the newest month that report publishes, and the record holds no October 2024 reading, so neither carries a two-year comparison.
 
-Sources restate their own figures. USDA has restated the mandatory butter price and pounds for the week ending November 7, both higher than Issue 2 reported them. The restated pounds are slightly above the year-earlier week Issue 2 compared them with, where the first-published pounds were below it. BLS has revised the October butter producer index slightly upward. NASS has revised its September layer count and table egg production, both higher than Issue 2 reported. The figures Issue 2 printed are not in this issue's computed set and are not quoted here; the retained captures hold them. The same applies forward: the mandatory report restates each week in the following four reports, so the week ending December 5 is a first-published figure. The producer price indexes for November are preliminary, and BLS may revise them for up to four months after first publication.
+Sources restate their own figures. USDA has restated the mandatory butter price and pounds for the week ending November 7, both higher than Issue 2 reported them. The restated pounds are slightly above the year-earlier week Issue 2 compared them with, where the first-published pounds were below it. BLS has revised the October butter producer index slightly upward. NASS has revised its September layer count and table egg production, both higher than Issue 2 reported. A note appended to Issue 2 gives each figure as printed and as restated. The same applies forward: the mandatory report restates each week in the following four reports, so the week ending December 5 is a first-published figure. The producer price indexes for November are preliminary, and BLS may revise them for up to four months after first publication.
+
+Seven of the eight butter weeks behind this issue's price and volume comparisons have been restated since they were first published. The issue uses the latest restatement throughout. These are the figures on both bases:
+
+| Week ending | $/lb, first published | $/lb, used here | Pounds, first published | Pounds, used here | Source |
+|---|---|---|---|---|---|
+| Nov 15, 2025 | 1.5804 | 1.6022 | 2,956,008 | 3,084,812 | USDA AMS NDPSR |
+| Nov 22, 2025 | 1.6393 | 1.6396 | 2,768,837 | 2,769,332 | USDA AMS NDPSR |
+| Nov 29, 2025 | 1.6383 | 1.6398 | 1,061,202 | 1,062,137 | USDA AMS NDPSR |
+| Dec 6, 2025 | 1.6063 | 1.5963 | 2,075,522 | 2,075,522 | USDA AMS NDPSR |
+| Nov 14, 2026 | 1.3503 | 1.3277 | 2,521,361 | 2,458,532 | USDA AMS NDPSR |
+| Nov 21, 2026 | 1.3293 | 1.3275 | 2,692,832 | 2,776,059 | USDA AMS NDPSR |
+| Nov 28, 2026 | 1.3229 | 1.3229 | 1,207,849 | 1,207,904 | USDA AMS NDPSR |
 
 This issue compares each series to the same period a year earlier and, where the record holds it, two years earlier. Month-to-month movement is not in this issue's computed set. The one statement above that the egg producer index is higher in November than in October was read from the retained series file and gives a direction only.
 
@@ -96,7 +108,7 @@ Sources and retrieval. The issue's own run is `2026-12-16T184225Z`, captured Dec
 
 - U.S. Bureau of Labor Statistics, public API v1. PPI commodity indexes WPU0171 (chicken eggs) and WPU0232 (butter); CPI-U CUUR0000SEFH (eggs), CUUR0000SS10011 (butter), CUUR0000SEFV (food away from home). Not seasonally adjusted. Latest month November 2026.
 - USDA AMS National Dairy Products Sales Report, mandatory weekly reporting: salted butter at eighty percent butterfat, fresh or storage, in 25-kilogram and 68-pound boxes meeting USDA Grade AA standards, with the weighted average price and the qualifying pounds sold, week ending Saturday. Full history in one request; each week is taken at its latest restatement. Latest week ending December 5, 2026.
-- USDA AMS Dairy Market News, weekly printed report, page 1, which reprints the CME Group cash market for Grade AA butter. Each report carries one week, so this series accumulates in the record. Latest week ending December 11, 2026. The report for the week ending December 4 was captured that day, but this record's reader could not read its butter line until it was corrected on December 16; the figure comes from the capture as first retained.
+- USDA AMS Dairy Market News, weekly printed report, page 1, which reprints the CME Group cash market for Grade AA butter. Each report carries one week, so this series accumulates in the record. Latest week ending December 11, 2026.
 - USDA AMS report 2848, Weekly Combined Regional Shell Egg Report: caged white eggs in cartons, Large, by market. Each report carries the current and prior week. Latest week ending December 12, 2026, in the report dated December 11.
 - USDA NASS, Chickens and Eggs, released November 23, 2026: average number of layers during the month, all layers including those producing hatching eggs, and table egg production. Latest month October 2026.
 - USDA Economic Research Service, Food Price Outlook, CPI forecast table, update of November 24, 2026.
@@ -104,6 +116,6 @@ Sources and retrieval. The issue's own run is `2026-12-16T184225Z`, captured Dec
 
 Method: every figure in this issue appears in `numbers.json`, regenerated from the data files by `tools/issue.py`. Capture files are hashed into an external timestamp chain anchored by RFC 3161 tokens from independent timestamp authorities, which show they existed unchanged by the anchor date. An external timestamp shows when a captured record existed. It does not show that a source's figure was correct or that a quoted price was available to every buyer.
 
-Corrections: none to this issue. Three sources have restated figures Issue 2 reported, as described under The uncertainty.
+Corrections: none to this issue. Three sources have restated figures Issue 2 reported, as described under The uncertainty. A note stating the restated values is appended to Issue 2 as version 1.1, dated December 16, 2026.
 
-Next issue: after the Bureau of Labor Statistics releases December producer price indexes.
+Next issue: after the Bureau of Labor Statistics releases December producer price indexes on January 14, 2027.

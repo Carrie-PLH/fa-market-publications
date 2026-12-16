@@ -380,6 +380,37 @@ def weekly_yoy(sm, sid, period, window=4):
             f"prior_year_{window}wk_avg": pavg, f"trailing_{window}wk_yoy_pct": pct(pavg, avg)}
 
 
+def ndpsr_butter_first_published(t, run_id, weeks):
+    """{week ending: first-published and used price and pounds} for the weeks
+    an issue uses whose figure has since been restated. methodology.md promises
+    the first-published figure when it differs. The parsed rows keep the first
+    price in a note and not the first pounds, so both are read from the
+    retained butter.json the issue's own rows name."""
+    from datetime import datetime
+    row = next((r for r in read_jsonl(t.indicators) if r["run_id"] == run_id
+                and r["series_id"] == "ndpsr_butter_usd_per_lb"), None)
+    if not row:
+        return {}
+    day = lambda s: datetime.strptime(s, "%m/%d/%Y").date().isoformat()  # noqa: E731
+    seen = collections.defaultdict(list)
+    for r in load_json(ROOT / row["evidence_path"]).get("results") or []:
+        try:
+            seen[day(r["Week Ending Date"])].append(
+                (day(r["week_ending_date"]), float(r["Butter_Price"]),
+                 float(str(r["Butter_Sales"]).replace(",", ""))))
+        except (TypeError, ValueError, KeyError):
+            continue
+    out = {}
+    for w in sorted(weeks):
+        if not seen.get(w):
+            continue
+        first, last = min(seen[w]), max(seen[w])
+        if first[1:] != last[1:]:
+            out[w] = {"first_price": first[1], "used_price": last[1],
+                      "first_pounds": first[2], "used_pounds": last[2]}
+    return out
+
+
 def compute_egg_butter(n, sm, t, cfg_t, a):
     for key, sid in [("ppi_chicken_eggs", "WPU0171"), ("ppi_butter", "WPU0232"),
                      ("cpi_eggs", "CUUR0000SEFH"), ("cpi_butter", "CUUR0000SS10011"),
@@ -395,6 +426,10 @@ def compute_egg_butter(n, sm, t, cfg_t, a):
     n["ndpsr_butter_weekly"] = weekly_yoy(sm, bw, latest_period(sm, bw))
     bs = "ndpsr_butter_sales_lb"
     n["ndpsr_butter_sales_weekly"] = weekly_yoy(sm, bs, latest_period(sm, bs))
+    from datetime import date, timedelta
+    used = n["ndpsr_butter_weekly"]["trailing_4wk_weeks"]
+    used = used + [(date.fromisoformat(w) - timedelta(days=364)).isoformat() for w in used]
+    n["ndpsr_butter_first_published"] = ndpsr_butter_first_published(t, a.run_id, used)
     cme = "cme_butter_aa_weekly_avg_usd_per_lb"
     if sm.get(cme):
         lp = latest_period(sm, cme)
@@ -465,6 +500,13 @@ def numbers_md_egg_butter(n):
                 L.append(f"| {base}, trailing 4-week average (cents/dozen) "
                          f"| {fm(x['trailing_4wk_avg'])} | {fm(x.get('prior_year_4wk_avg'))} | "
                          f"{fp(x.get('trailing_4wk_yoy_pct'))} | USDA AMS report 2848 |")
+    if n.get("ndpsr_butter_first_published"):
+        L += ["", "Butter weeks restated since first publication (the issue uses the latest restatement):", "",
+              "| Week ending | $/lb, first published | $/lb, used | Pounds, first published | Pounds, used | Source |",
+              "|---|---|---|---|---|---|"]
+        for w, x in n["ndpsr_butter_first_published"].items():
+            L.append(f"| {w} | {fm(x['first_price'], 4)} | {fm(x['used_price'], 4)} | "
+                     f"{fm(x['first_pounds'], 0)} | {fm(x['used_pounds'], 0)} | USDA AMS NDPSR |")
     return "\n".join(L) + "\n"
 
 
