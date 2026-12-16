@@ -9,13 +9,13 @@
  },
  "cme_butter_aa_weekly_avg": {
   "period": "2026-12-11",
-  "prior_week_period": "2026-11-20",
-  "prior_week_value": 1.268,
+  "prior_week_period": "2026-12-04",
+  "prior_week_value": 1.2535,
   "value": 1.229,
-  "vs_prior_week_pct": -3.1,
-  "weeks_in_record": 11
+  "vs_prior_week_pct": -2.0,
+  "weeks_in_record": 12
  },
- "computed_at": "2026-12-16T18:42:59+00:00",
+ "computed_at": "2026-12-16T20:48:05+00:00",
  "cpi_butter": {
   "period": "2026-11",
   "prior_year_period": "2025-11",

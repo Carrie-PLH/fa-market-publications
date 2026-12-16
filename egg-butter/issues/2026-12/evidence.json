@@ -333,6 +333,17 @@
    "status": "OK"
   },
   {
+   "source_id": "ams_dmn_weekly",
+   "run_id": "2026-12-04T230536Z",
+   "role": "accumulated history",
+   "fetch": "pdf",
+   "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "fetched_at": "2026-12-04T23:05:57+00:00",
+   "path": "egg-butter/captures/2026-12-04T230536Z/ams_dmn_weekly/pdf.pdf",
+   "sha256": "5b908d7162e12aaf4e939bc07d17fd9ff0511b5abf5e1dcd506efc702807c140",
+   "status": "OK"
+  },
+  {
    "source_id": "ams_shell_egg",
    "run_id": "2026-12-04T230536Z",
    "role": "accumulated history",
