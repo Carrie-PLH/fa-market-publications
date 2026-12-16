@@ -1,6 +1,6 @@
 {
  "issue": "2026-12",
- "run_id": "2026-12-16T184305Z",
+ "run_id": "2026-12-16T201649Z",
  "captures": [
   {
    "source_id": "ams_broiler_slaughter",
@@ -377,20 +377,9 @@
    "status": "OK"
   },
   {
-   "source_id": "ams_broiler_glance",
-   "run_id": "2026-12-16T184305Z",
-   "role": "issue run",
-   "fetch": "pdf",
-   "url": "https://www.ams.usda.gov/mnreports/ams_2740.pdf",
-   "fetched_at": "2026-12-16T18:43:18+00:00",
-   "path": "chicken/captures/2026-12-16T184305Z/ams_broiler_glance/pdf.pdf",
-   "sha256": "5c6fa3ef9f66ba9da00ab620444531ed473a0595042a6299739efd2b3667b0c6",
-   "status": "OK"
-  },
-  {
    "source_id": "ams_broiler_slaughter",
    "run_id": "2026-12-16T184305Z",
-   "role": "issue run",
+   "role": "accumulated history",
    "fetch": "txt",
    "url": "https://www.ams.usda.gov/mnreports/nw_py002.txt",
    "fetched_at": "2026-12-16T18:43:09+00:00",
@@ -401,7 +390,7 @@
   {
    "source_id": "ams_chicken_monthly",
    "run_id": "2026-12-16T184305Z",
-   "role": "issue run",
+   "role": "accumulated history",
    "fetch": "pdf",
    "url": "https://www.ams.usda.gov/mnreports/ams_3649.pdf",
    "fetched_at": "2026-12-16T18:43:07+00:00",
@@ -410,46 +399,79 @@
    "status": "OK"
   },
   {
+   "source_id": "ams_broiler_glance",
+   "run_id": "2026-12-16T201649Z",
+   "role": "issue run",
+   "fetch": "pdf",
+   "url": "https://www.ams.usda.gov/mnreports/ams_2740.pdf",
+   "fetched_at": "2026-12-16T20:17:03+00:00",
+   "path": "chicken/captures/2026-12-16T201649Z/ams_broiler_glance/pdf.pdf",
+   "sha256": "5c6fa3ef9f66ba9da00ab620444531ed473a0595042a6299739efd2b3667b0c6",
+   "status": "OK"
+  },
+  {
+   "source_id": "ams_broiler_slaughter",
+   "run_id": "2026-12-16T201649Z",
+   "role": "issue run",
+   "fetch": "txt",
+   "url": "https://www.ams.usda.gov/mnreports/nw_py002.txt",
+   "fetched_at": "2026-12-16T20:16:54+00:00",
+   "path": "chicken/captures/2026-12-16T201649Z/ams_broiler_slaughter/txt.txt",
+   "sha256": "5e0774765c9746d692668896ddec7df4b105162ce1be4a87c902829066643951",
+   "status": "OK"
+  },
+  {
+   "source_id": "ams_chicken_monthly",
+   "run_id": "2026-12-16T201649Z",
+   "role": "issue run",
+   "fetch": "pdf",
+   "url": "https://www.ams.usda.gov/mnreports/ams_3649.pdf",
+   "fetched_at": "2026-12-16T20:16:51+00:00",
+   "path": "chicken/captures/2026-12-16T201649Z/ams_chicken_monthly/pdf.pdf",
+   "sha256": "7dbf6d46f2af735b5075e348caf3418f89c0b5906d612de91f873eeca0e8f620",
+   "status": "OK"
+  },
+  {
    "source_id": "bls",
-   "run_id": "2026-12-16T184305Z",
+   "run_id": "2026-12-16T201649Z",
    "role": "issue run",
    "fetch": "series",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
-   "fetched_at": "2026-12-16T18:43:05+00:00",
-   "path": null,
-   "sha256": null,
-   "status": "FAILED"
+   "fetched_at": "2026-12-16T20:16:49+00:00",
+   "path": "chicken/captures/2026-12-16T201649Z/bls/series.json",
+   "sha256": "939762a36083eea17a4a4fb941150a44fd8446269698229c17c2c9112fe931d0",
+   "status": "OK"
   },
   {
    "source_id": "ers_retail_broiler",
-   "run_id": "2026-12-16T184305Z",
+   "run_id": "2026-12-16T201649Z",
    "role": "issue run",
    "fetch": "csv",
    "url": "https://www.ers.usda.gov/media/5024/retail-prices-for-beef-pork-poultry-cuts-eggs-and-dairy-products.csv",
-   "fetched_at": "2026-12-16T18:43:11+00:00",
-   "path": "chicken/captures/2026-12-16T184305Z/ers_retail_broiler/csv.csv",
+   "fetched_at": "2026-12-16T20:16:56+00:00",
+   "path": "chicken/captures/2026-12-16T201649Z/ers_retail_broiler/csv.csv",
    "sha256": "c3acf13e7ff997239ab5781bb1fe7adf037dce6def43d75f23cb0030fba996d9",
    "status": "OK"
   },
   {
    "source_id": "usda_ers_fpo",
-   "run_id": "2026-12-16T184305Z",
+   "run_id": "2026-12-16T201649Z",
    "role": "issue run",
    "fetch": "landing",
    "url": "https://www.ers.usda.gov/data-products/food-price-outlook",
-   "fetched_at": "2026-12-16T18:43:13+00:00",
-   "path": "chicken/captures/2026-12-16T184305Z/usda_ers_fpo/landing.html",
+   "fetched_at": "2026-12-16T20:16:58+00:00",
+   "path": "chicken/captures/2026-12-16T201649Z/usda_ers_fpo/landing.html",
    "sha256": "91e46cca404abe1e3e330d804e2db0adb777bafc0d352880b192617ebc00a2c9",
    "status": "OK"
   },
   {
    "source_id": "usda_ers_fpo",
-   "run_id": "2026-12-16T184305Z",
+   "run_id": "2026-12-16T201649Z",
    "role": "issue run",
    "fetch": "cpi_csv",
    "url": "https://www.ers.usda.gov/media/6460/changes-in-consumer-price-indexes-2024-through-2027.csv?v=29655",
-   "fetched_at": "2026-12-16T18:43:16+00:00",
-   "path": "chicken/captures/2026-12-16T184305Z/usda_ers_fpo/cpi_csv.csv",
+   "fetched_at": "2026-12-16T20:17:01+00:00",
+   "path": "chicken/captures/2026-12-16T201649Z/usda_ers_fpo/cpi_csv.csv",
    "sha256": "2b8d0f94668bb3fa10383206a8e47829ae99838bf9c3d012d07a124f7dfb3495",
    "status": "OK"
   }

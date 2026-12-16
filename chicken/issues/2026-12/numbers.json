@@ -24,9 +24,27 @@
   "year_to_date_pct_derived": 1.1,
   "yoy_pct_derived": -3.1
  },
- "computed_at": "2026-12-16T18:43:20+00:00",
- "cpi_chicken": null,
- "cpi_food_away_from_home": null,
+ "computed_at": "2026-12-16T20:17:06+00:00",
+ "cpi_chicken": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 199.458,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 196.818,
+  "value": 200.261,
+  "vs_two_years_pct": 1.7,
+  "yoy_pct": 0.4
+ },
+ "cpi_food_away_from_home": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 387.202,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 373.53,
+  "value": 402.163,
+  "vs_two_years_pct": 7.7,
+  "yoy_pct": 3.9
+ },
  "ers_food_price_outlook": {
   "All food \u2014 Lower bound of forecast interval 2027": -0.7,
   "All food \u2014 Upper bound of forecast interval 2027": 6.9,
@@ -68,16 +86,61 @@
   "yoy_pct": -11.7
  },
  "issue": "2026-12",
- "ppi_slaughter_chickens": null,
- "ppi_young_chickens_processed": null,
- "retail_boneless_breast_usd_per_lb": null,
- "retail_legs_bone_in_usd_per_lb": null,
+ "ppi_slaughter_chickens": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 296.452,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 367.438,
+  "value": 332.066,
+  "vs_two_years_pct": -9.6,
+  "yoy_pct": 12.0
+ },
+ "ppi_young_chickens_processed": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 183.071,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 202.815,
+  "value": 184.72,
+  "vs_two_years_pct": -8.9,
+  "yoy_pct": 0.9
+ },
+ "retail_boneless_breast_usd_per_lb": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 4.15,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 4.011,
+  "value": 4.021,
+  "vs_two_years_pct": 0.2,
+  "yoy_pct": -3.1
+ },
+ "retail_legs_bone_in_usd_per_lb": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 1.795,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 1.77,
+  "value": 1.698,
+  "vs_two_years_pct": -4.1,
+  "yoy_pct": -5.4
+ },
  "retail_reference": {
   "record": null,
   "sellers": []
  },
- "retail_whole_chicken_usd_per_lb": null,
- "run_id": "2026-12-16T184305Z",
+ "retail_whole_chicken_usd_per_lb": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 2.044,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 2.076,
+  "value": 2.014,
+  "vs_two_years_pct": -3.0,
+  "yoy_pct": -1.5
+ },
+ "run_id": "2026-12-16T201649Z",
  "title": "Chicken Monitor",
  "wholesale_breast_bs": {
   "label": "Wholesale boneless skinless breast",

@@ -12,6 +12,13 @@
 | Wholesale drumsticks, against the prior reporting month (cents/lb) | 57.44 (2026-11) | 56.11 (2026-10) | +2.4% | USDA AMS report 3649 |
 | Wholesale national composite whole bird (cents/lb, monthly weighted average) | 118.36 (2026-11; 26,250 thousand lb traded) | — (2025-11) | — | USDA AMS report 3649 |
 | Wholesale national composite whole bird, against the prior reporting month (cents/lb) | 118.36 (2026-11) | 117.11 (2026-10) | +1.1% | USDA AMS report 3649 |
+| Retail boneless chicken breast ($/lb) | 4.021 (2026-11) | 4.150 (2025-11) | -3.1% | BLS APU0000FF1101 |
+| Retail whole chicken, fresh ($/lb) | 2.014 (2026-11) | 2.044 (2025-11) | -1.5% | BLS APU0000706111 |
+| Retail chicken legs, bone-in ($/lb) | 1.698 (2026-11) | 1.795 (2025-11) | -5.4% | BLS APU0000706212 |
+| PPI, slaughter chickens (index) | 332.1 (2026-11) | 296.5 (2025-11) | +12.0% | BLS WPU0141 |
+| PPI, young chickens after processing (index) | 184.7 (2026-11) | 183.1 (2025-11) | +0.9% | BLS WPU022203 |
+| CPI, chicken (index) | 200.3 (2026-11) | 199.5 (2025-11) | +0.4% | BLS CUUR0000SEFF01 |
+| CPI, food away from home (index) | 402.2 (2026-11) | 387.2 (2025-11) | +3.9% | BLS CUUR0000SEFV |
 | ERS wholesale broiler composite (cents/lb) | 93.8 (2026-11) | 80.2 (2025-11) | +17.0% | USDA ERS |
 | ERS retail broiler composite (cents/lb) | 239.1 (2026-11) | 244.7 (2025-11) | -2.3% | USDA ERS |
 | ERS wholesale-to-retail broiler spread (cents/lb) | 145.3 (2026-11) | 164.5 (2025-11) | -11.7% | USDA ERS |
