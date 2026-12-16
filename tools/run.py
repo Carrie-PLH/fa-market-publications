@@ -27,6 +27,13 @@ issue; all seven published editions were computed by hand in a session.
 Lobster's earliest_day is the 16th so that both seller observation passes of
 the month (1st and 15th) are in the record before the numbers are computed.
 
+Since 2026-12-16 the due check first polls BLS itself (poll_bls). The month had
+reached BLS on 2026-12-11 or so, but nothing fetched it until the Friday
+capture, and the gate only reads what is already in the record, so the daily
+fire logged "nothing due" for a month that was published. From earliest_day on,
+a title whose record lacks the expected month gets a BLS-only fetch and parse
+(at most once an hour), committed by path, before the gate looks.
+
 Steps when due (per title):
   1. tools/anchor.py upgrade   collect pending OpenTimestamps attestations (also on idle days)
   2. tools/fetch.py --title    evidence to <title>/captures/<run_id>/
@@ -109,6 +116,50 @@ def state(cfg):
     return out
 
 
+POLL_STAMP = ROOT / "logs" / "bls-poll.json"
+POLL_EVERY = 3600  # seconds; --check and the idle run both call poll_bls, so one BLS hit serves both
+
+
+def poll_bls(cfg, py):
+    """BLS-only fetch + parse for each title that is past earliest_day, has no issue for
+    this month, and whose record does not yet reach the expected month. Appends to the
+    record (captures, data) and commits those paths only. Returns the titles polled."""
+    today = datetime.now(TZ).date()
+    expected, issue_id = prev_month(today), today.strftime("%Y-%m")
+    try:
+        last = json.loads(POLL_STAMP.read_text()).get("at", 0)
+    except (OSError, ValueError):
+        last = 0
+    if datetime.now(timezone.utc).timestamp() - last < POLL_EVERY:
+        return []
+    polled = []
+    LOGS.mkdir(exist_ok=True)
+    with open(LOGS / "poll.log", "a") as log:
+        for slug in cfg["RUN"]["titles"]:
+            rc = cfg["RUN"][slug]
+            t = Title(slug)
+            if today.day < rc["earliest_day"] or (t.issues / issue_id / "numbers.json").exists():
+                continue
+            if (release_month(t, rc)[0] or "") >= expected:
+                continue
+            r = step(f"{slug} poll fetch", [py, "tools/fetch.py", "--title", slug, "--source", "bls"], log)
+            if r.returncode != 0:
+                continue
+            try:
+                run_id = json.loads(r.stdout.strip().splitlines()[-1])["run_id"]
+            except (ValueError, KeyError, IndexError):
+                continue
+            r = step(f"{slug} poll parse", [py, "tools/parse.py", "--title", slug, "--run-id", run_id, "--source", "bls"], log)
+            if r.returncode != 0:
+                continue
+            paths = [f"{slug}/captures", f"{slug}/data"]
+            step("git add", ["git", "add", "--"] + paths, log)
+            step("git commit", ["git", "commit", "-q", "-m", f"Routine {slug} {run_id}: BLS poll", "--"] + paths, log)
+            polled.append(slug)
+    POLL_STAMP.write_text(json.dumps({"at": datetime.now(timezone.utc).timestamp(), "polled": polled}))
+    return polled
+
+
 def step(name, cmd, log):
     log.write(f"\n== {name}: {' '.join(cmd)}\n"); log.flush()
     r = subprocess.run(cmd, cwd=ROOT, capture_output=True, text=True)
@@ -174,6 +225,8 @@ def main():
     ap.add_argument("--check", action="store_true")
     a = ap.parse_args()
     cfg = config()
+    if not a.status and not a.force:
+        poll_bls(cfg, sys.executable)
     st = state(cfg)
     if a.status:
         rows = read_jsonl(ROUTINE)
