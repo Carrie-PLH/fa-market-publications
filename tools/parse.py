@@ -373,8 +373,12 @@ def p_dmn_weekly_pdf(rec, src, args):
     # The reprint's spacing varies between issues: 2026-09-25 printed the weekly
     # average as "AA is $ 1.3645", with a space after the dollar sign, where
     # 2026-09-18 printed "$1.3590". \s* after each \$ tolerates both.
+    # 2026-12-04: the right-hand column's text ("Mozzarella demand has improved,
+    # retail sales remain supportive, and") landed between "weekly average for"
+    # and "Grade AA is", so the old "for Grade" adjacency failed the parse and
+    # that week's butter reading was never stored. Only "for" is required now.
     m = re.search(r"BUTTER:\s+Grade\s+AA\s+closed\s+at\s+\$\s*([\d.]+)\."
-                  r".{0,400}?weekly\s+average\s+for\s+Grade"
+                  r".{0,400}?weekly\s+average\s+for\b"
                   r".{0,300}?\bAA\s+is\s+\$\s*([\d.]+)", flat, re.S)
     if not m:
         raise ParseFailure("DMN: butter 'At a Glance' pattern not found")
