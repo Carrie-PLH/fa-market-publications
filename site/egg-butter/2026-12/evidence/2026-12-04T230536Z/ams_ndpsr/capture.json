@@ -1,0 +1,39 @@
+{
+ "captured_at": "2026-12-04T23:05:52+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 2815580,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-04T23:05:52+00:00",
+   "final_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2993/Butter%20Prices%20and%20Sales",
+   "headers_path": "egg-butter/captures/2026-12-04T230536Z/ams_ndpsr/butter.headers.txt",
+   "http_status": 200,
+   "name": "butter",
+   "path": "egg-butter/captures/2026-12-04T230536Z/ams_ndpsr/butter.json",
+   "requested_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2993/Butter%20Prices%20and%20Sales",
+   "sha256": "476e8241ee4642608c2167674e89c91d92c96beb09581fcf6ac60f0f7fb9d06d",
+   "status": "OK"
+  },
+  {
+   "bytes": 407654,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-04T23:05:55+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+   "headers_path": "egg-butter/captures/2026-12-04T230536Z/ams_ndpsr/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "egg-butter/captures/2026-12-04T230536Z/ams_ndpsr/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+   "sha256": "5d7be5da2cf53c604ad6be199c0781bfbdf2474ae96dd289f1db8735fe1541a9",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (weekly weighted-average wholesale price, USD per lb)",
+ "run_id": "2026-12-04T230536Z",
+ "source_id": "ams_ndpsr",
+ "source_name": "USDA AMS: National Dairy Products Sales Report, butter (Datamart JSON, report 2993)",
+ "status": "OK"
+}

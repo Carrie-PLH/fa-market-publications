@@ -1,0 +1,17 @@
+# https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf
+HTTP 200
+Content-Type: application/pdf
+Content-Length: 2168664
+X-Content-Type-Options: nosniff
+Last-Modified: Fri, 04 Dec 2026 20:17:46 GMT
+ETag: "211758-661d491c1962d"
+X-Varnish: 25056919
+Accept-Ranges: bytes
+Expires: Fri, 04 Dec 2026 23:05:58 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Fri, 04 Dec 2026 23:05:58 GMT
+Connection: close
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.0c9c3a17.1796425558.3d7b3dd3

@@ -1,0 +1,25 @@
+{
+ "captured_at": "2026-12-12T00:36:47+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 1367315,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-12T00:36:47+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "headers_path": "egg-butter/captures/2026-12-12T003624Z/ams_dmn_weekly/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "egg-butter/captures/2026-12-12T003624Z/ams_dmn_weekly/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "sha256": "12d608f9aabc33da7c6220595b5460a1384827a6c563080d31f3447b7e528a03",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL MARKET REPORT (CME butter cash market as reprinted by USDA)",
+ "run_id": "2026-12-12T003624Z",
+ "source_id": "ams_dmn_weekly",
+ "source_name": "USDA AMS: Dairy Market News weekly report (PDF)",
+ "status": "OK"
+}
