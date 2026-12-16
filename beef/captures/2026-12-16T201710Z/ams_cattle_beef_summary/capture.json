@@ -1,0 +1,25 @@
+{
+ "captured_at": "2026-12-16T20:17:33+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 342978,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-16T20:17:33+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/lswwcbs.pdf",
+   "headers_path": "beef/captures/2026-12-16T201710Z/ams_cattle_beef_summary/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "beef/captures/2026-12-16T201710Z/ams_cattle_beef_summary/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/LSWWCBS.pdf",
+   "sha256": "683d146d571389bcc1de348ba8f36878a8a223e5571cbdfbef8597541e2a62a0",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL MARKET REPORT (weekly narrative; retained, not parsed)",
+ "run_id": "2026-12-16T201710Z",
+ "source_id": "ams_cattle_beef_summary",
+ "source_name": "USDA AMS: National Weekly Cattle and Beef Summary (PDF)",
+ "status": "OK"
+}

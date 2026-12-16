@@ -38,9 +38,27 @@
   "value": 13.83,
   "yoy_pct": 2.2
  },
- "computed_at": "2026-12-16T18:43:51+00:00",
- "cpi_beef_and_veal": null,
- "cpi_food_away_from_home": null,
+ "computed_at": "2026-12-16T20:17:36+00:00",
+ "cpi_beef_and_veal": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 502.259,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 433.911,
+  "value": 518.821,
+  "vs_two_years_pct": 19.6,
+  "yoy_pct": 3.3
+ },
+ "cpi_food_away_from_home": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 387.202,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 373.53,
+  "value": 402.163,
+  "vs_two_years_pct": 7.7,
+  "yoy_pct": 3.9
+ },
  "cutout_choice": {
   "label": "Boxed beef cutout, Choice 600-900 lb",
   "period": "2026-12-11",
@@ -180,15 +198,51 @@
   "value": 1.45
  },
  "issue": "2026-12",
- "ppi_beef_primal_cuts": null,
- "ppi_slaughter_cattle": null,
- "retail_beef_steaks_usd_per_lb": null,
- "retail_ground_beef_usd_per_lb": null,
+ "ppi_beef_primal_cuts": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 311.43,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 274.605,
+  "value": 308.0,
+  "vs_two_years_pct": 12.2,
+  "yoy_pct": -1.1
+ },
+ "ppi_slaughter_cattle": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 353.921,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 285.703,
+  "value": 321.527,
+  "vs_two_years_pct": 12.5,
+  "yoy_pct": -9.2
+ },
+ "retail_beef_steaks_usd_per_lb": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 12.285,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 10.673,
+  "value": 13.039,
+  "vs_two_years_pct": 22.2,
+  "yoy_pct": 6.1
+ },
+ "retail_ground_beef_usd_per_lb": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 6.781,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 5.874,
+  "value": 7.088,
+  "vs_two_years_pct": 20.7,
+  "yoy_pct": 4.5
+ },
  "retail_reference": {
   "record": null,
   "sellers": []
  },
- "run_id": "2026-12-16T184326Z",
+ "run_id": "2026-12-16T201710Z",
  "specification_captures": [
   {
    "fetch": "pdf",
