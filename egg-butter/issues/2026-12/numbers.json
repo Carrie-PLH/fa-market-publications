@@ -1,0 +1,229 @@
+{
+ "accumulated_sources": [
+  "ams_dmn_weekly",
+  "ams_shell_egg"
+ ],
+ "cme_butter_aa_friday_close": {
+  "period": "2026-12-11",
+  "value": 1.235
+ },
+ "cme_butter_aa_weekly_avg": {
+  "period": "2026-12-11",
+  "prior_week_period": "2026-11-20",
+  "prior_week_value": 1.268,
+  "value": 1.229,
+  "vs_prior_week_pct": -3.1,
+  "weeks_in_record": 11
+ },
+ "computed_at": "2026-12-16T18:42:59+00:00",
+ "cpi_butter": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 302.792,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 316.891,
+  "value": 277.393,
+  "vs_two_years_pct": -12.5,
+  "yoy_pct": -8.4
+ },
+ "cpi_eggs": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 311.513,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 359.058,
+  "value": 274.807,
+  "vs_two_years_pct": -23.5,
+  "yoy_pct": -11.8
+ },
+ "cpi_food_away_from_home": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 387.202,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 373.53,
+  "value": 402.163,
+  "vs_two_years_pct": 7.7,
+  "yoy_pct": 3.9
+ },
+ "ers_food_price_outlook": {
+  "Dairy products \u2014 Lower bound of forecast interval 2027": -4.9,
+  "Dairy products \u2014 Upper bound of forecast interval 2027": 6.2,
+  "Eggs \u2014 Lower bound of forecast interval 2027": -29.0,
+  "Eggs \u2014 Upper bound of forecast interval 2027": 36.0,
+  "Fats and oils \u2014 Lower bound of forecast interval 2027": -5.8,
+  "Fats and oils \u2014 Upper bound of forecast interval 2027": 16.3,
+  "Food away from home \u2014 Lower bound of forecast interval 2027": 1.6,
+  "Food away from home \u2014 Upper bound of forecast interval 2027": 5.5
+ },
+ "issue": "2026-12",
+ "nass_layers_avg": {
+  "period": "2026-10",
+  "prior_year_period": "2025-10",
+  "prior_year_value": 369524.0,
+  "two_years_back_period": "2024-10",
+  "two_years_back_value": null,
+  "value": 392507.0,
+  "vs_two_years_pct": null,
+  "yoy_pct": 6.2
+ },
+ "nass_table_egg_production": {
+  "period": "2026-10",
+  "prior_year_period": "2025-10",
+  "prior_year_value": 7749.9,
+  "two_years_back_period": "2024-10",
+  "two_years_back_value": null,
+  "value": 8416.6,
+  "vs_two_years_pct": null,
+  "yoy_pct": 8.6
+ },
+ "ndpsr_butter_sales_weekly": {
+  "period": "2026-12-05",
+  "prior_year_4wk_avg": 2247950.75,
+  "prior_year_period": "2025-12-06",
+  "prior_year_value": 2075522.0,
+  "trailing_4wk_avg": 2271005.0,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   2458532.0,
+   2776059.0,
+   1207904.0,
+   2641525.0
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-14",
+   "2026-11-21",
+   "2026-11-28",
+   "2026-12-05"
+  ],
+  "trailing_4wk_yoy_pct": 1.0,
+  "value": 2641525.0,
+  "yoy_pct": 27.3
+ },
+ "ndpsr_butter_weekly": {
+  "period": "2026-12-05",
+  "prior_year_4wk_avg": 1.6195,
+  "prior_year_period": "2025-12-06",
+  "prior_year_value": 1.5963,
+  "trailing_4wk_avg": 1.3295,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   1.3277,
+   1.3275,
+   1.3229,
+   1.3398
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-14",
+   "2026-11-21",
+   "2026-11-28",
+   "2026-12-05"
+  ],
+  "trailing_4wk_yoy_pct": -17.9,
+  "value": 1.3398,
+  "yoy_pct": -16.1
+ },
+ "ppi_butter": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 113.328,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 189.733,
+  "value": 93.454,
+  "vs_two_years_pct": -50.7,
+  "yoy_pct": -17.5
+ },
+ "ppi_chicken_eggs": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 343.349,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 623.918,
+  "value": 117.562,
+  "vs_two_years_pct": -81.2,
+  "yoy_pct": -65.8
+ },
+ "ppi_chicken_eggs_24m_peak": {
+  "latest_vs_peak_pct": -91.0,
+  "period": "2025-02",
+  "value": 1302.339
+ },
+ "retail_reference": {
+  "record": null,
+  "sellers": []
+ },
+ "run_id": "2026-12-16T184225Z",
+ "shell_egg_midwest_producer_large": {
+  "period": "2026-12-12",
+  "prior_week_value_as_reported": 127.0,
+  "prior_year_4wk_avg": null,
+  "prior_year_period": null,
+  "prior_year_value": null,
+  "trailing_4wk_avg": 121.0,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   107.0,
+   127.0,
+   127.0,
+   123.0
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-21",
+   "2026-11-28",
+   "2026-12-05",
+   "2026-12-12"
+  ],
+  "trailing_4wk_yoy_pct": null,
+  "value": 123.0,
+  "yoy_pct": null
+ },
+ "shell_egg_national_warehouse_large": {
+  "period": "2026-12-12",
+  "prior_week_value_as_reported": 156.94,
+  "prior_year_4wk_avg": null,
+  "prior_year_period": null,
+  "prior_year_value": null,
+  "trailing_4wk_avg": 150.94,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   136.94,
+   156.94,
+   156.94,
+   152.94
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-21",
+   "2026-11-28",
+   "2026-12-05",
+   "2026-12-12"
+  ],
+  "trailing_4wk_yoy_pct": null,
+  "value": 152.94,
+  "yoy_pct": null
+ },
+ "shell_egg_northeast_warehouse_large": {
+  "period": "2026-12-12",
+  "prior_week_value_as_reported": 158.0,
+  "prior_year_4wk_avg": null,
+  "prior_year_period": null,
+  "prior_year_value": null,
+  "trailing_4wk_avg": 152.0,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   138.0,
+   158.0,
+   158.0,
+   154.0
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-21",
+   "2026-11-28",
+   "2026-12-05",
+   "2026-12-12"
+  ],
+  "trailing_4wk_yoy_pct": null,
+  "value": 154.0,
+  "yoy_pct": null
+ },
+ "title": "Egg & Butter Brief"
+}
