@@ -3,3 +3,4 @@
 {"detail": "json: TimeoutError('The read operation timed out')", "flag": "FAILED_CAPTURE", "logged_at": "2026-11-13T23:13:07+00:00", "run_id": "2026-11-13T231046Z", "source_id": "ndpsr_barrel"}
 {"detail": "fetch 'json' not available: TimeoutError('The read operation timed out')", "flag": "PARSE_FAILED", "logged_at": "2026-11-13T23:13:20+00:00", "run_id": "2026-11-13T231046Z", "source_id": "ndpsr_block"}
 {"detail": "json: TimeoutError('The read operation timed out')", "flag": "FAILED_CAPTURE", "logged_at": "2026-11-13T23:13:20+00:00", "run_id": "2026-11-13T231046Z", "source_id": "ndpsr_barrel"}
+{"detail": "series: RuntimeError('environment variable BLS_API_KEY is not set')", "flag": "FAILED_CAPTURE", "logged_at": "2026-12-16T18:44:39+00:00", "run_id": "2026-12-16T184422Z", "source_id": "bls"}
