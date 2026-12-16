@@ -1,0 +1,35 @@
+# https://shop.cousinsmainelobster.com/collections/live-lobster/products.json?limit=250
+HTTP 200
+Date: Tue, 15 Dec 2026 14:47:00 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:863704f2bce3d8651333e0e1914f42554bc74d0c554d75c2c8aee49660e563bd"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+access-control-allow-origin: *
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 56
+shopify-complexity-score-v2: 56
+content-language: en-US
+link: </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=Rv8CaqFY0TVrQHF1VyLFZzw293ZH3yRX02comrZBbjm4126UNdlACAyAH5%2FqXoRHyJ%2BMYjfHxMvPiOiUdvo2tD8VV8D2cEK4Q5J8yap7oC8ZuNXk4fRLekFbYKhcZIWP1pV0bRsh%2BivBcupy31%2BLLqBXknKOFNj7uJs%3D"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept
+vary: accept-encoding
+server-timing: processing;dur=57, db;dur=47, asn;desc="701", edge;desc="BOS", country;desc="US", servedBy;desc="qwcn", requestID;desc="e8d05520-4e95-43fc-bf13-e733af878c31-1797346020", _y;desc="00000000-0000-0000-5000-000000000000", _s;desc="00000000-0000-0000-5000-000000000000", _cmp;desc="3.ampS_USMA_t_f_2E5zFNjERRyz3es8ov7B8w", _ye;desc="1828903620", _se;desc="1797347820", compressionLevel;desc="5", compressionTime;dur=0.927
+Server-Timing: ipv6
+x-request-id: e8d05520-4e95-43fc-bf13-e733af878c31-1797346020
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+Server: cloudflare
+Content-Encoding: gzip
+CF-RAY: a6a63db289e64613-BOS
+# 2 Set-Cookie header(s) redacted at capture

@@ -1,0 +1,34 @@
+# https://www.mainelobsternow.com/collections/live-lobster
+HTTP 200
+Date: Tue, 15 Dec 2026 14:46:41 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+link: <https://cdn.shopify.com>; rel="preconnect", <https://cdn.shopify.com>; rel="preconnect"; crossorigin, </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+vary: Accept-Encoding, Accept
+speculation-rules: "/cdn/shopifycloud/storefront/assets/storefront/storefronts.moderate.specrules-eb468f32.json"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 0
+shopify-complexity-score-v2: 46
+content-language: en-US
+powered-by: Shopify
+cf-cache-status: DYNAMIC
+Cache-Control: private, max-age=0, must-revalidate
+x-request-id: dc9ae0ec-415c-43f9-874d-03cc6b7dcfc1-1797346001
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=9d5VifQRnsRhyPo6aVv1%2F%2BF%2BhYrvIHKSV%2FFzhSbhc9OugzKYl8%2Fs9KrM2m1yqWR%2FqvBah7CtDJ8x1XFOeA%2B8gGnXS7dshzgvYdBvSJ1fcQRQDzfHsA5kfkjgpDrc7pwAGTn27DDFozQEIuomxAigEqrB6k08"}]}
+cdn-cache-control: no-cache, no-store
+server-timing: processing;dur=48, streaming;dur=0, db;dur=49, asn;desc="701", edge;desc="BOS", country;desc="US", theme;desc="190808293619", pageType;desc="collection", servedBy;desc="f694", requestID;desc="dc9ae0ec-415c-43f9-874d-03cc6b7dcfc1-1797346001", _y;desc="8fa1f448-d720-4b4e-a401-880292ad8303", _s;desc="718869d3-d3c0-44e7-ae77-b33f1d9236b9", _cmp;desc="3.AMPS_USMA_f_f_xuXY8WP3TFCXUXLbt*5nMA", _ye;desc="1828903601", _se;desc="1797347801"
+Server-Timing: ipv6
+Server: cloudflare
+alt-svc: h3=":443"; ma=86400
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+X-Download-Options: noopen
+X-Content-Type-Options: nosniff
+X-Permitted-Cross-Domain-Policies: none
+Content-Encoding: gzip
+CF-RAY: a6a63d3dbf357b13-BOS
+# 6 Set-Cookie header(s) redacted at capture

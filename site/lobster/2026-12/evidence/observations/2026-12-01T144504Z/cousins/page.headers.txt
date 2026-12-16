@@ -1,0 +1,36 @@
+# https://shop.cousinsmainelobster.com/collections/live-lobster
+HTTP 200
+Date: Tue, 01 Dec 2026 14:48:39 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+link: <https://cdn.shopify.com>; rel="preconnect", <https://cdn.shopify.com>; rel="preconnect"; crossorigin, <https://cmp.osano.com>; rel="preconnect", <https://cmp.osano.com/wZwvDsjnLI/1b9d26cc-9d75-412d-9ad2-80b9722b9f4b/osano.js>; as="script"; rel="preload", <//shop.cousinsmainelobster.com/cdn/shop/t/8/assets/theme.css?v=166435213858667735951796032183>; as="style"; rel="preload", <//shop.cousinsmainelobster.com/cdn/shop/t/8/assets/custom.css?v=95087457315699142731795065876>; as="style"; rel="preload", <https://cdn.shopify.com/extensions/01a1d0dd-ddad-763c-930a-f15627579d9f/klaviyo-email-marketing-82/assets/app.css>; as="style"; rel="preload", <https://shop.cousinsmainelobster.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css>; as="style"; rel="preload"; crossorigin, </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+product-filtering-backend: bitset_roaring
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:bb9a35f3dff0bd5fa720b2f3be616cd83e1b1b8e557e1896b51acbb3bc050fef:62b1a0a3e6f38515e1ba729bee211379"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 146
+shopify-complexity-score-v2: 146
+content-language: en-US
+accept-ch: Sec-CH-Viewport-Width
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=1QDA8E8g2Ig0tTjSNDFco0ZwJgxnVEHaD69AlMXrH7kQruI3cZ4Mu9%2B5A99VR9QDgWumF5FIIp%2B5wTrcdtyRmYgU729SqdiINzocFNBiHnc%2BDTQbVAI7%2FG9aB0R8GDXUnTyXweiIn1RMQkJ18oSUn1cT43DwhkkkVVc%3D"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept
+vary: accept-encoding
+server-timing: processing;dur=147, db;dur=107, render;dur=31, asn;desc="701", edge;desc="BOS", country;desc="US", theme;desc="126327029808", pageType;desc="collection", servedBy;desc="lxdx", requestID;desc="dcc85523-eac2-4542-bb5b-ff226b1ff28b-1796136519", _y;desc="00000000-0000-0000-5000-000000000000", _s;desc="00000000-0000-0000-5000-000000000000", _cmp;desc="3.ampS_USMA_t_f_MD9n9ISOThOiHvlKdhBLUA", _ye;desc="1827694119", _se;desc="1796138319", compressionLevel;desc="5", compressionTime;dur=7.055
+Server-Timing: ipv6
+x-request-id: dcc85523-eac2-4542-bb5b-ff226b1ff28b-1796136519
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+Server: cloudflare
+Content-Encoding: gzip
+CF-RAY: a632e4e058cb8b3d-BOS
+# 4 Set-Cookie header(s) redacted at capture

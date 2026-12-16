@@ -1,0 +1,69 @@
+{
+ "captured_at": "2026-12-01T14:47:01+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 105284,
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "fetched_at": "2026-12-01T14:47:01+00:00",
+   "final_url": "https://pinetreeseafood.com/product-category/live-lobster/",
+   "headers_path": "captures/2026-12-01T144504Z/pinetree/page.headers.txt",
+   "http_status": 200,
+   "name": "page",
+   "path": "captures/2026-12-01T144504Z/pinetree/page.html",
+   "requested_url": "https://pinetreeseafood.com/product-category/live-lobster/",
+   "sha256": "741e07cd7e115d64179860f92c9797730d999ff7c7c0abfc8e35f61c7c82cf10",
+   "status": "OK"
+  },
+  {
+   "bytes": 110213,
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2026-12-01T14:47:05+00:00",
+   "final_url": "https://pinetreeseafood.com/wp-json/wc/store/v1/products?search=shell&per_page=100",
+   "headers_path": "captures/2026-12-01T144504Z/pinetree/products_shell.headers.txt",
+   "http_status": 200,
+   "name": "products_shell",
+   "path": "captures/2026-12-01T144504Z/pinetree/products_shell.json",
+   "requested_url": "https://pinetreeseafood.com/wp-json/wc/store/v1/products?search=shell&per_page=100",
+   "sha256": "b3c04943539dcc33968795ec061480f808c352fffedd30959c44a7803565855e",
+   "status": "OK"
+  },
+  {
+   "bytes": 13494,
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2026-12-01T14:47:10+00:00",
+   "final_url": "https://pinetreeseafood.com/wp-json/wc/store/v1/products?search=live%20maine%20lobster&per_page=100",
+   "headers_path": "captures/2026-12-01T144504Z/pinetree/products_live.headers.txt",
+   "http_status": 200,
+   "name": "products_live",
+   "path": "captures/2026-12-01T144504Z/pinetree/products_live.json",
+   "requested_url": "https://pinetreeseafood.com/wp-json/wc/store/v1/products?search=live%20maine%20lobster&per_page=100",
+   "sha256": "2824750a3bc1b709f828a2a876b026735e494464c9b10eec9c6cf64a72365c40",
+   "status": "OK"
+  }
+ ],
+ "label": "PUBLIC RETAIL / DIRECT-SHIP PROXY",
+ "render": {
+  "pdf": {
+   "bytes": 299508,
+   "note": "",
+   "path": "captures/2026-12-01T144504Z/pinetree/page.pdf",
+   "sha256": "37faa0bcf1595d5a017fc28dbb3eed47ffb498ba91c2ee26205be850e6813490",
+   "status": "OK"
+  },
+  "png": {
+   "bytes": 1584312,
+   "note": "",
+   "path": "captures/2026-12-01T144504Z/pinetree/page.png",
+   "sha256": "c22cd7031e7aa208a57ada1b581da0a4b009ffe932727e2e2664f25a2e66a9af",
+   "status": "OK"
+  }
+ },
+ "run_id": "2026-12-01T144504Z",
+ "source_id": "pinetree",
+ "source_name": "Pine Tree Seafood & Produce (Scarborough, ME)",
+ "status": "OK"
+}

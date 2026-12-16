@@ -1,0 +1,35 @@
+# https://www.mainelobsternow.com/collections/all/products.json?limit=250
+HTTP 200
+Date: Tue, 15 Dec 2026 14:46:45 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:3510ad23aa656f50471f5fcb889f1820b26cbc6f12d4fa74b848263f560a9733"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+access-control-allow-origin: *
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 161
+shopify-complexity-score-v2: 161
+content-language: en-US
+link: </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=l2kXejD%2FTjkSoJS3oluI9EW37uXI7%2BodKvDoeMKQCkhHRAE1HAx%2F%2FK1ZFszKE6ivLzfy2AoPXxbDbOznxmL%2BDZFNNzokOBaXEDH332HJYG9%2FSDfsKnaD6GJoN1TE%2Bqlek36Q4xOmFQlPyj%2FIJzzpkdkf8T5f"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept
+vary: accept-encoding
+server-timing: processing;dur=162, db;dur=134, asn;desc="701", edge;desc="BOS", country;desc="US", servedBy;desc="5p79", requestID;desc="22887c07-42f6-4717-a521-0ed19d8bd5a1-1797346005", _y;desc="c9d5557f-33e7-48c3-8c2a-4596d1e06ae3", _s;desc="c03d1395-5f36-415b-951d-cf08685d9e10", _cmp;desc="3.AMPS_USMA_f_f_qYAgXJ32RbeDSs7qEM9ZOw", _ye;desc="1828903605", _se;desc="1797347805", compressionLevel;desc="5", compressionTime;dur=24.768
+Server-Timing: ipv6
+x-request-id: 22887c07-42f6-4717-a521-0ed19d8bd5a1-1797346005
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+Server: cloudflare
+Content-Encoding: gzip
+CF-RAY: a6a63d544dfd4d19-BOS
+# 4 Set-Cookie header(s) redacted at capture

@@ -1,0 +1,36 @@
+# https://getmainelobster.com/products/live-maine-lobsters-1
+HTTP 200
+Date: Tue, 15 Dec 2026 14:46:26 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+link: </buy/32180533264499:1?ucp/version=2026-08-25&context/language=en&context/address_country=US>; rel="buy"; payment="com.google.pay dev.shopify.card dev.shopify.shop_pay", <https://cdn.shopify.com>; rel="preconnect", <https://cdn.shopify.com>; rel="preconnect"; crossorigin, <https://ajax.googleapis.com>; rel="preconnect", <https://fonts.googleapis.com>; rel="preconnect", <https://cdn.jsdelivr.net>; rel="preconnect", <//ajax.googleapis.com/ajax/libs/jquery/3.4.1/jquery.min.js>; as="script"; rel="preload", <https://fonts.googleapis.com/css2?family=Staatliches&display=swap>; as="style"; rel="preload", <//getmainelobster.com/cdn/shop/t/227/assets/section-main-product.css?v=129260852191357472841741776788>; as="style"; rel="preload", <//getmainelobster.com/cdn/shop/t/227/assets/section-main-product-custom.css?v=116672816880375604501792427508>; as="style"; rel="preload", <https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.css>; as="style"; rel="preload", <https://cdn.jsdelivr.net/npm/swiper@10/swiper-bundle.min.js>; as="script"; rel="preload", <https://fonts.googleapis.com/css2?family=Inconsolata:wght@200..900&display=swap>; as="style"; rel="preload", <https://cdn.shopify.com/extensions/01a23c3c-ce52-76a2-8f1e-81c96703ed90/inveterate-151/assets/inveterate.css>; as="style"; rel="preload", <//getmainelobster.com/cdn/shop/files/GetMaineLobster.com_OnWhite_Logo.webp?v=1722605416&width=600>; as="image"; rel="preload"; imagesrcset="//getmainelobster.com/cdn/shop/files/GetMaineLobster.com_OnWhite_Logo.webp?v=1722605416&width=90 90w, //getmainelobster.com/cdn/shop/files/GetMaineLobster.com_OnWhite_Logo.webp?v=1722605416&width=135 135w, //getmainelobster.com/cdn/shop/files/GetMaineLobster.com_OnWhite_Logo.webp?v=1722605416&width=180 180w"; imagesizes="(max-width: 180px) 50vw, 90px", </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+product-filtering-backend: bitset_roaring
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:e0c46dad87f2f2bb85b27491dcf1c0ff655627e4ea5b236326fba6ea460ce6ba:0c86c539046cf960266c93b8dd814ddd"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+access-control-allow-origin: *
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 166
+shopify-complexity-score-v2: 166
+content-language: en-US
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+Cache-Control: private, max-age=0, must-revalidate
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=LhP%2F9g%2BTAcu1spIgWCuG3zQE4V34%2BPF8odQQ90ZTOk7yN9wtuSanfgEBl%2FtyzknIl1vY7bHDPx6xBFele0e05B5%2B%2Bu3kQLTqtkZ6K213cLe6wecGjZFGDPqixI3C0gJa5MxC%2B%2Fg%3D"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept
+vary: accept-encoding
+server-timing: processing;dur=167, db;dur=79, render;dur=44, asn;desc="701", edge;desc="BOS", country;desc="US", theme;desc="175682617707", pageType;desc="product", servedBy;desc="hwrt", requestID;desc="f1aac8f3-4919-4e37-9ab3-0e3dc500f17e-1797345986", _y;desc="7a8f259e-0844-4f92-875b-f8fe171cc0b7", _s;desc="04ed6825-aba6-4e8a-bc96-a8daeda5e891", _cmp;desc="3.AMPS_USMA_f_f_I1HOE5X1StmNlgh45UXtYw", _ye;desc="1828903586", _se;desc="1797347786", compressionLevel;desc="5", compressionTime;dur=22.552
+x-request-id: f1aac8f3-4919-4e37-9ab3-0e3dc500f17e-1797345986
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+Server: cloudflare
+Content-Encoding: gzip
+CF-RAY: a6a63cdd5e2355e2-BOS
+# 5 Set-Cookie header(s) redacted at capture

@@ -1,0 +1,30 @@
+# https://greenheadlobster.com/product/live-lobsters/
+HTTP 200
+Date: Tue, 01 Dec 2026 14:49:01 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+link: <https://greenheadlobster.com/wp-json/>; rel="https://api.w.org/"
+link: <https://greenheadlobster.com/wp-json/wp/v2/product/2034>; rel="alternate"; title="JSON"; type="application/json"
+link: <https://greenheadlobster.com/?p=2034>; rel=shortlink
+Cache-Control: public, max-age=172800
+expires: Thu, 03 Dec 2026 14:49:01 GMT
+vary: User-Agent
+strict-transport-security: max-age=300;includeSubDomains; preload
+edit: Set-Cookie (.*) "$1;HttpOnly;Secure"
+x-frame-options: sameorigin
+setifempty: Referrer-Policy: same-origin
+x-xss-protection: 1; mode=block
+x-permitted-cross-domain-policies: none
+referrer-policy: no-referrer
+x-content-type-options: nosniff
+alt-svc: h3=":443"; ma=86400
+x-turbo-charged-by: LiteSpeed
+cf-cache-status: DYNAMIC
+Server-Timing: cfCacheStatus;desc="DYNAMIC"
+Server-Timing: cfEdge;dur=5,cfOrigin;dur=964
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=uK7otdedIDq2Rtmbnl32SJg99O9UQXN08FLA8WhEgdcDhxa%2Bqoi%2BulR9oOrOk37NrtjgJmGyWIBAsPB3QQ8aehXLZWn6OPpocZfhkSwvGmix2iEI5gzoeb6%2BUncB77B6tooO%2FPS3z%2B0cPjeGm5u97%2Bdpwg%3D%3D"}]}
+Nel: {"report_to":"cf-nel","success_fraction":0.0,"max_age":604800}
+Content-Encoding: gzip
+Server: cloudflare
+CF-RAY: a632e5638b666cae-BOS

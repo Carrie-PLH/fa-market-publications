@@ -1,0 +1,16 @@
+# https://harborfish.com/product-category/all/lobster/
+HTTP 200
+Server: nginx
+Date: Tue, 15 Dec 2026 14:45:18 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Vary: Accept-Encoding
+X-Cache-Enabled: True
+Link: <https://harborfish.com/wp-json/>; rel="https://api.w.org/"
+Link: <https://harborfish.com/wp-json/wp/v2/product_cat/11>; rel="alternate"; title="JSON"; type="application/json"
+X-Httpd-Modphp: 1
+Host-Header: 8441280b0c35cbc1147f8ba998a563a7
+X-Proxy-Cache: HIT
+X-CDN-C: static
+Content-Encoding: gzip

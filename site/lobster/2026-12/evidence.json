@@ -1,0 +1,136 @@
+{
+ "issue": "2026-12",
+ "run_id": "2026-12-16T184151Z",
+ "captures": [
+  {
+   "source_id": "bls",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "WPU02230503",
+   "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPU02230503",
+   "fetched_at": "2026-12-16T18:42:02+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/bls/WPU02230503.json",
+   "sha256": "0f308d61ee7080465abedb98bf636fc76ecf02b229780eb8f1d2b2c32887c7ac",
+   "status": "OK"
+  },
+  {
+   "source_id": "bls",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "WPU0223",
+   "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPU0223",
+   "fetched_at": "2026-12-16T18:42:04+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/bls/WPU0223.json",
+   "sha256": "09e28f7798d5f8829477f32ee57c64bb9ae550718ca182f68ae15c17efc6a497",
+   "status": "OK"
+  },
+  {
+   "source_id": "bls",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "WPUFD4111",
+   "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPUFD4111",
+   "fetched_at": "2026-12-16T18:42:06+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/bls/WPUFD4111.json",
+   "sha256": "4e71a51053ca75abd373869aafcbdf560b474653feeb8cd246009249de4760e5",
+   "status": "OK"
+  },
+  {
+   "source_id": "bls",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "CUUR0000SEFV",
+   "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SEFV",
+   "fetched_at": "2026-12-16T18:42:09+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/bls/CUUR0000SEFV.json",
+   "sha256": "270f8b5350e9857d779fd7c54ad1f383ce421be33a3ef02c2f9c314cda82faf2",
+   "status": "OK"
+  },
+  {
+   "source_id": "bls",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "CUUR0000SAF11",
+   "url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SAF11",
+   "fetched_at": "2026-12-16T18:42:11+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/bls/CUUR0000SAF11.json",
+   "sha256": "3ad4df33b84834a646c77e912e43f163786543e8a71126cee69f358f03af1eff",
+   "status": "OK"
+  },
+  {
+   "source_id": "maine_dmr_landings",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "pdf",
+   "url": "https://www.maine.gov/dmr/sites/maine.gov.dmr/files/inline-files/LobByCntyMoZone.pdf",
+   "fetched_at": "2026-12-16T18:41:51+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/maine_dmr_landings/pdf.pdf",
+   "sha256": "3bff08eeef50efc9788ffaa1e4198548c6edc5ed6ab0e8fdcacc082738928280",
+   "status": "OK"
+  },
+  {
+   "source_id": "noaa_foss_trade",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "trade_2026",
+   "url": "https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/?q={\"hts_number\":\"0306320010\",\"source\":\"IMP\",\"year\":\"2026\"}&limit=2000",
+   "fetched_at": "2026-12-16T18:41:53+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/noaa_foss_trade/trade_2026.json",
+   "sha256": "ccc45bdf0312760a56674b717b22d39d62e7d8936bbda56e387f9918ae9c6d2b",
+   "status": "OK"
+  },
+  {
+   "source_id": "noaa_foss_trade",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "trade_2027",
+   "url": "https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/?q={\"hts_number\":\"0306320010\",\"source\":\"IMP\",\"year\":\"2027\"}&limit=2000",
+   "fetched_at": "2026-12-16T18:41:56+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/noaa_foss_trade/trade_2027.json",
+   "sha256": "8c082332ec3bbb91b9ee712e5b4fc921b6851e458ba58330e31deb9f4afcb1fb",
+   "status": "OK"
+  },
+  {
+   "source_id": "noaa_foss_trade",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "trade_2025",
+   "url": "https://apps-st.fisheries.noaa.gov/ods/foss/trade_data/?q={\"hts_number\":\"0306320010\",\"source\":\"IMP\",\"year\":\"2025\"}&limit=2000",
+   "fetched_at": "2026-12-16T18:41:59+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/noaa_foss_trade/trade_2025.json",
+   "sha256": "e67ea142957a28417c8069293e0add8aad06bccfda154dd7d3e0968cb919e646",
+   "status": "OK"
+  },
+  {
+   "source_id": "usda_ers_fpo",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "landing",
+   "url": "https://www.ers.usda.gov/data-products/food-price-outlook",
+   "fetched_at": "2026-12-16T18:42:13+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/usda_ers_fpo/landing.html",
+   "sha256": "784397c11f47f401152075c61d85c2ee0559a87b701c7f0081a482ea45c5733e",
+   "status": "OK"
+  },
+  {
+   "source_id": "usda_ers_fpo",
+   "run_id": "2026-12-16T184151Z",
+   "role": "issue run",
+   "fetch": "cpi_csv",
+   "url": "https://www.ers.usda.gov/media/6460/changes-in-consumer-price-indexes-2024-through-2027.csv?v=78129",
+   "fetched_at": "2026-12-16T18:42:15+00:00",
+   "path": "lobster/captures/2026-12-16T184151Z/usda_ers_fpo/cpi_csv.csv",
+   "sha256": "2b8d0f94668bb3fa10383206a8e47829ae99838bf9c3d012d07a124f7dfb3495",
+   "status": "OK"
+  }
+ ],
+ "retail_record": {
+  "kind": "local",
+  "name": "Field Assembly observation record (Maine lobster, consumer direct-ship and counter), lobster/observations/",
+  "file": "lobster/observations/data/observations.jsonl",
+  "sha256": "2dec973c89ff3e402ee0817a73d33907ce8c641251a44707092a058e1bd33d4d",
+  "git_commit": "29bb457c1027df4d33a30cde15156099faadba44",
+  "observations_used": 942,
+  "note": "Field Assembly's own observation record, kept in this repository and anchored with it; the captures and screenshots behind these rows are published under evidence/."
+ }
+}
