@@ -87,4 +87,6 @@ Method: every figure in this issue appears in `numbers.json`, regenerated from t
 
 Corrections: none.
 
+Source revision noted. Version 1.1, revised December 16, 2026. The Bureau of Labor Statistics has revised two producer price indexes this issue reported; the text and table above are as published in version 1.0. The larger change is to the seafood index. This issue gave the preliminary October 2026 value, 545.5. The file retained by run `2026-12-16T184151Z` gives 533.5, which is 13.2% above October 2025 where this issue said 15.7%, and 26.5% above October 2024 where it said 29.4%. The index is still higher on both comparisons. A supplier who cites 15.7% for October is citing the first-published figure, which BLS has since replaced. The October index for finished consumer foods moved from 287.9 to 288.0: still 0.9% higher on the year, and 4.8% over two years where this issue said 4.7%. The September lobster index has not been revised. This is a revision by the source, not a change in how this record read it; the earlier file is retained and listed in `evidence.json`, and the later one is listed in the December issue's.
+
 Next issue: after the Bureau of Labor Statistics releases November producer price indexes.

@@ -101,4 +101,6 @@ Method: every figure in this issue appears in `numbers.json`, regenerated from t
 
 Corrections: none.
 
+Source revision noted. Version 1.1, revised December 16, 2026. The Bureau of Labor Statistics has revised one producer price index this issue reported; the text and table above are as published in version 1.0. This issue gave the preliminary October 2026 index for natural cheese as 166.9. The file retained by run `2026-12-16T201803Z` gives 167.1, which is 5.2% below October 2025 where this issue said 5.3%. The fall against October 2024 is still 10.6%. This is a revision by the source, not a change in how this record read it; the earlier file is retained and listed in `evidence.json`, and the later one is listed in the December issue's.
+
 Next issue: after the Bureau of Labor Statistics releases November producer price indexes.

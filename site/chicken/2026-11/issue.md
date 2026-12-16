@@ -119,4 +119,6 @@ Method: every figure in this issue appears in `numbers.json`, regenerated from t
 
 Corrections: none to this record's own figures. One source revision bears on the last issue: BLS has revised the September 2026 producer price index for slaughter chickens upward since Issue 1 quoted its preliminary value, as the uncertainty section sets out. A note stating the revised value is appended to Issue 1 as version 1.1, dated November 16, 2026.
 
+Source revision noted. Version 1.1, revised December 16, 2026. The Bureau of Labor Statistics has revised one producer price index this issue reported; the text and table above are as published in version 1.0. This issue gave the preliminary October 2026 index for young chickens, whole and in parts, as 188.1. The file retained by run `2026-12-16T201649Z` gives 187.3, which is 1.6% above October 2025 where this issue said 2.1%, and 8.2% below October 2024 where it said 7.8%. The direction is the same on both comparisons. The October slaughter chicken index has not been revised. This is a revision by the source, not a change in how this record read it; the earlier file is retained and listed in `evidence.json`, and the later one is listed in the December issue's.
+
 Next issue: after the Bureau of Labor Statistics releases November producer price indexes.
