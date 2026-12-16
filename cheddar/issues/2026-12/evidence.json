@@ -1,6 +1,6 @@
 {
  "issue": "2026-12",
- "run_id": "2026-12-16T184422Z",
+ "run_id": "2026-12-16T201803Z",
  "captures": [
   {
    "source_id": "ams_dmn_cheese",
@@ -192,7 +192,7 @@
   {
    "source_id": "ams_dmn_cheese",
    "run_id": "2026-12-16T184422Z",
-   "role": "issue run",
+   "role": "accumulated history",
    "fetch": "pdf",
    "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
    "fetched_at": "2026-12-16T18:44:32+00:00",
@@ -201,68 +201,79 @@
    "status": "OK"
   },
   {
+   "source_id": "ams_dmn_cheese",
+   "run_id": "2026-12-16T201803Z",
+   "role": "issue run",
+   "fetch": "pdf",
+   "url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "fetched_at": "2026-12-16T20:18:13+00:00",
+   "path": "cheddar/captures/2026-12-16T201803Z/ams_dmn_cheese/pdf.pdf",
+   "sha256": "12d608f9aabc33da7c6220595b5460a1384827a6c563080d31f3447b7e528a03",
+   "status": "OK"
+  },
+  {
    "source_id": "bls",
-   "run_id": "2026-12-16T184422Z",
+   "run_id": "2026-12-16T201803Z",
    "role": "issue run",
    "fetch": "series",
    "url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
-   "fetched_at": "2026-12-16T18:44:22+00:00",
-   "path": null,
-   "sha256": null,
-   "status": "FAILED"
+   "fetched_at": "2026-12-16T20:18:03+00:00",
+   "path": "cheddar/captures/2026-12-16T201803Z/bls/series.json",
+   "sha256": "68fb4c55e1b5970a4c57b854b1d1b2dc8c447ddc673b9663f2c36d830b40dd5d",
+   "status": "OK"
   },
   {
    "source_id": "ndpsr_barrel",
-   "run_id": "2026-12-16T184422Z",
+   "run_id": "2026-12-16T201803Z",
    "role": "issue run",
    "fetch": "json",
    "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2993/500%20Pound%20Barrel%20Cheddar%20Cheese%20Prices%2C%20Sales%2C%20and%20Moisture%20Content",
-   "fetched_at": "2026-12-16T18:44:30+00:00",
-   "path": "cheddar/captures/2026-12-16T184422Z/ndpsr_barrel/json.json",
-   "sha256": "5801f142b519939e295fcedd70e9b670739fc00b4a7ece3a70bd837acc5c9c65",
+   "fetched_at": "2026-12-16T20:18:11+00:00",
+   "path": "cheddar/captures/2026-12-16T201803Z/ndpsr_barrel/json.json",
+   "sha256": "59e1279c85bccc655ae7cba433946d741617763e946eab1905b27691a64bbaf4",
    "status": "OK"
   },
   {
    "source_id": "ndpsr_block",
-   "run_id": "2026-12-16T184422Z",
+   "run_id": "2026-12-16T201803Z",
    "role": "issue run",
    "fetch": "json",
    "url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2993/40%20Pound%20Block%20Cheddar%20Cheese%20Prices%20and%20Sales",
-   "fetched_at": "2026-12-16T18:44:24+00:00",
-   "path": "cheddar/captures/2026-12-16T184422Z/ndpsr_block/json.json",
-   "sha256": "7f30be93f8f66cccd64ed4a23d53b6f908a22e09e9fa646b2727766473d15b60",
+   "fetched_at": "2026-12-16T20:18:06+00:00",
+   "path": "cheddar/captures/2026-12-16T201803Z/ndpsr_block/json.json",
+   "sha256": "858d90e42b62d815130db5b9c4d16377503b04aa47ed43d3e1e6a42430859570",
    "status": "OK"
   },
   {
    "source_id": "ndpsr_block",
-   "run_id": "2026-12-16T184422Z",
+   "run_id": "2026-12-16T201803Z",
    "role": "issue run",
    "fetch": "pdf",
    "url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
-   "fetched_at": "2026-12-16T18:44:27+00:00",
-   "path": "cheddar/captures/2026-12-16T184422Z/ndpsr_block/pdf.pdf",
-   "sha256": "378395034c736817f285a60ff77589843b6d78f407d07cd8fc221252a5b00586",
+   "fetched_at": "2026-12-16T20:18:08+00:00",
+   "path": "cheddar/captures/2026-12-16T201803Z/ndpsr_block/pdf.pdf",
+   "sha256": "846064d8213e7076ee41b43502d7d1bc6a8824a80ba3c7d72be02b52cb5317b1",
    "status": "OK"
   },
   {
    "source_id": "usda_ers_fpo",
-   "run_id": "2026-12-16T184422Z",
+   "run_id": "2026-12-16T201803Z",
    "role": "issue run",
    "fetch": "landing",
    "url": "https://www.ers.usda.gov/data-products/food-price-outlook",
-   "fetched_at": "2026-12-16T18:44:35+00:00",
-   "path": "cheddar/captures/2026-12-16T184422Z/usda_ers_fpo/landing.html",
+   "fetched_at": "2026-12-16T20:18:16+00:00",
+   "path": "cheddar/captures/2026-12-16T201803Z/usda_ers_fpo/landing.html",
    "sha256": "91e46cca404abe1e3e330d804e2db0adb777bafc0d352880b192617ebc00a2c9",
    "status": "OK"
   },
   {
    "source_id": "usda_ers_fpo",
-   "run_id": "2026-12-16T184422Z",
+   "run_id": "2026-12-16T201803Z",
    "role": "issue run",
    "fetch": "cpi_csv",
    "url": "https://www.ers.usda.gov/media/6460/changes-in-consumer-price-indexes-2024-through-2027.csv?v=29655",
-   "fetched_at": "2026-12-16T18:44:37+00:00",
-   "path": "cheddar/captures/2026-12-16T184422Z/usda_ers_fpo/cpi_csv.csv",
+   "fetched_at": "2026-12-16T20:18:18+00:00",
+   "path": "cheddar/captures/2026-12-16T201803Z/usda_ers_fpo/cpi_csv.csv",
    "sha256": "2b8d0f94668bb3fa10383206a8e47829ae99838bf9c3d012d07a124f7dfb3495",
    "status": "OK"
   }

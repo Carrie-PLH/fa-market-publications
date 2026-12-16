@@ -3,12 +3,12 @@
   "ams_dmn_cheese"
  ],
  "block_less_cme_usd_per_lb": {
-  "cme_week_ending": "2026-12-04",
-  "cme_weekly_average": 1.5555,
+  "cme_week_ending": "2026-12-11",
+  "cme_weekly_average": 1.5215,
   "derived": "Mandatory-reported 40-pound block weighted average less the CME 40-pound block weekly average. Two different measures of the block market, subtracted; not a margin. The two series do not share a week-ending day: the mandatory report's week ends Saturday and the CME reprint's week ends the Friday before, so the nearest week within four days is paired, as the data dictionary states, and the offset in days is recorded with the figure.",
-  "mandatory_reported": 1.62,
-  "value": 0.0645,
-  "week_ending": "2026-12-05",
+  "mandatory_reported": 1.5948,
+  "value": 0.0733,
+  "week_ending": "2026-12-12",
   "week_offset_days": -1
  },
  "cme_barrels_weekly_avg": {
@@ -89,9 +89,27 @@
   "weeks_in_record": 12,
   "yoy_pct": null
  },
- "computed_at": "2026-12-16T18:44:40+00:00",
- "cpi_cheese": null,
- "cpi_food_away_from_home": null,
+ "computed_at": "2026-12-16T20:18:22+00:00",
+ "cpi_cheese": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 258.555,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 264.824,
+  "value": 255.417,
+  "vs_two_years_pct": -3.6,
+  "yoy_pct": -1.2
+ },
+ "cpi_food_away_from_home": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 387.202,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 373.53,
+  "value": 402.163,
+  "vs_two_years_pct": 7.7,
+  "yoy_pct": 3.9
+ },
  "ers_food_price_outlook": {
   "All food \u2014 Lower bound of forecast interval 2027": -0.7,
   "All food \u2014 Upper bound of forecast interval 2027": 6.9,
@@ -109,61 +127,88 @@
  },
  "ndpsr_block_40lb": {
   "label": "Cheddar, 40-pound block, mandatory reported",
-  "period": "2026-12-05",
-  "prior_year_4wk_avg": 1.6916,
-  "prior_year_period": "2025-12-06",
-  "prior_year_value": 1.6048,
-  "trailing_4wk_avg": 1.6696,
+  "period": "2026-12-12",
+  "prior_year_4wk_avg": 1.6313,
+  "prior_year_period": "2025-12-13",
+  "prior_year_value": 1.5451,
+  "trailing_4wk_avg": 1.6398,
   "trailing_4wk_basis": "simple average of 4 weekly values",
   "trailing_4wk_values": [
-   1.7137,
    1.6956,
    1.6489,
-   1.62
+   1.62,
+   1.5948
   ],
   "trailing_4wk_weeks": [
-   "2026-11-14",
    "2026-11-21",
    "2026-11-28",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-12"
   ],
-  "trailing_4wk_yoy_pct": -1.3,
+  "trailing_4wk_yoy_pct": 0.5,
   "unit": "USD per lb",
-  "value": 1.62,
-  "yoy_pct": 0.9
+  "value": 1.5948,
+  "yoy_pct": 3.2
  },
  "ndpsr_block_40lb_sales": {
   "label": "Cheddar, 40-pound block, pounds sold",
-  "period": "2026-12-05",
-  "prior_year_4wk_avg": 11950539.5,
-  "prior_year_period": "2025-12-06",
-  "prior_year_value": 13094977.0,
-  "trailing_4wk_avg": 9650133.25,
+  "period": "2026-12-12",
+  "prior_year_4wk_avg": 11631605.75,
+  "prior_year_period": "2025-12-13",
+  "prior_year_value": 10880650.0,
+  "trailing_4wk_avg": 9625135.25,
   "trailing_4wk_basis": "simple average of 4 weekly values",
   "trailing_4wk_values": [
-   11940434.0,
    8815048.0,
    7669502.0,
-   10175549.0
+   10175549.0,
+   11840442.0
   ],
   "trailing_4wk_weeks": [
-   "2026-11-14",
    "2026-11-21",
    "2026-11-28",
-   "2026-12-05"
+   "2026-12-05",
+   "2026-12-12"
   ],
-  "trailing_4wk_yoy_pct": -19.2,
+  "trailing_4wk_yoy_pct": -17.3,
   "unit": "lb",
-  "value": 10175549.0,
-  "yoy_pct": -22.3
+  "value": 11840442.0,
+  "yoy_pct": 8.8
  },
- "ppi_natural_cheese": null,
- "retail_american_processed_usd_per_lb": null,
- "retail_cheddar_usd_per_lb": null,
+ "ppi_natural_cheese": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 175.822,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 181.592,
+  "value": 172.158,
+  "vs_two_years_pct": -5.2,
+  "yoy_pct": -2.1
+ },
+ "retail_american_processed_usd_per_lb": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 4.725,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 4.941,
+  "value": 4.776,
+  "vs_two_years_pct": -3.3,
+  "yoy_pct": 1.1
+ },
+ "retail_cheddar_usd_per_lb": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 5.636,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 5.676,
+  "value": 5.783,
+  "vs_two_years_pct": 1.9,
+  "yoy_pct": 2.6
+ },
  "retail_reference": {
   "record": null,
   "sellers": []
  },
- "run_id": "2026-12-16T184422Z",
+ "run_id": "2026-12-16T201803Z",
  "title": "Cheddar Check"
 }
