@@ -1,0 +1,190 @@
+measure,value,kind
+ams_report_period,2026-11,source-reported or period label
+broiler_slaughter.avg_live_weight_lb,6.59,source-reported or period label
+broiler_slaughter.avg_live_weight_lb_year_ago_as_reported,6.64,source-reported or period label
+broiler_slaughter.avg_live_weight_yoy_pct_derived,-0.8,calculated
+broiler_slaughter.by_weight_class_thousand_head.4_25_lb_and_down,26559.0,source-reported or period label
+broiler_slaughter.by_weight_class_thousand_head.4_26_6_25_lb,48109.0,source-reported or period label
+broiler_slaughter.by_weight_class_thousand_head.6_26_7_75_lb,48091.0,source-reported or period label
+broiler_slaughter.by_weight_class_thousand_head.7_76_lb_and_up,45255.0,source-reported or period label
+broiler_slaughter.head_thousand,168014.0,source-reported or period label
+broiler_slaughter.head_thousand_year_ago_as_reported,173347.0,source-reported or period label
+broiler_slaughter.record_based_yoy_available,False,source-reported or period label
+broiler_slaughter.week_ending,2026-12-05,source-reported or period label
+broiler_slaughter.weeks_in_record,13,source-reported or period label
+broiler_slaughter.year_to_date_head_thousand,8293875.0,source-reported or period label
+broiler_slaughter.year_to_date_head_thousand_prior_year,8206121.0,source-reported or period label
+broiler_slaughter.year_to_date_pct_derived,1.1,calculated
+broiler_slaughter.yoy_pct_derived,-3.1,calculated
+cpi_chicken.period,2026-11,source-reported or period label
+cpi_chicken.prior_year_period,2025-11,source-reported or period label
+cpi_chicken.prior_year_value,199.458,source-reported or period label
+cpi_chicken.two_years_back_period,2024-11,source-reported or period label
+cpi_chicken.two_years_back_value,196.818,source-reported or period label
+cpi_chicken.value,200.261,source-reported or period label
+cpi_chicken.vs_two_years_pct,1.7,calculated
+cpi_chicken.yoy_pct,0.4,calculated
+cpi_food_away_from_home.period,2026-11,source-reported or period label
+cpi_food_away_from_home.prior_year_period,2025-11,source-reported or period label
+cpi_food_away_from_home.prior_year_value,387.202,source-reported or period label
+cpi_food_away_from_home.two_years_back_period,2024-11,source-reported or period label
+cpi_food_away_from_home.two_years_back_value,373.53,source-reported or period label
+cpi_food_away_from_home.value,402.163,source-reported or period label
+cpi_food_away_from_home.vs_two_years_pct,7.7,calculated
+cpi_food_away_from_home.yoy_pct,3.9,calculated
+ers_food_price_outlook.All food — Lower bound of forecast interval 2027,-0.7,source-reported or period label
+ers_food_price_outlook.All food — Upper bound of forecast interval 2027,6.9,source-reported or period label
+ers_food_price_outlook.Food away from home — Lower bound of forecast interval 2027,1.6,source-reported or period label
+ers_food_price_outlook.Food away from home — Upper bound of forecast interval 2027,5.5,source-reported or period label
+"ers_food_price_outlook.Meats, poultry, and fish — Lower bound of forecast interval 2027",-3.6,source-reported or period label
+"ers_food_price_outlook.Meats, poultry, and fish — Upper bound of forecast interval 2027",9.8,source-reported or period label
+ers_food_price_outlook.Poultry — Lower bound of forecast interval 2027,-5.1,source-reported or period label
+ers_food_price_outlook.Poultry — Upper bound of forecast interval 2027,7.4,source-reported or period label
+ers_retail_broiler_composite.period,2026-11,source-reported or period label
+ers_retail_broiler_composite.prior_year_period,2025-11,source-reported or period label
+ers_retail_broiler_composite.prior_year_value,244.7,source-reported or period label
+ers_retail_broiler_composite.two_years_back_period,2024-11,source-reported or period label
+ers_retail_broiler_composite.two_years_back_value,242.3,source-reported or period label
+ers_retail_broiler_composite.value,239.1,source-reported or period label
+ers_retail_broiler_composite.vs_two_years_pct,-1.3,calculated
+ers_retail_broiler_composite.yoy_pct,-2.3,calculated
+ers_wholesale_broiler_composite.period,2026-11,source-reported or period label
+ers_wholesale_broiler_composite.prior_year_period,2025-11,source-reported or period label
+ers_wholesale_broiler_composite.prior_year_value,80.2,source-reported or period label
+ers_wholesale_broiler_composite.two_years_back_period,2024-11,source-reported or period label
+ers_wholesale_broiler_composite.two_years_back_value,121.3,source-reported or period label
+ers_wholesale_broiler_composite.value,93.8,source-reported or period label
+ers_wholesale_broiler_composite.vs_two_years_pct,-22.7,calculated
+ers_wholesale_broiler_composite.yoy_pct,17.0,calculated
+ers_wholesale_retail_broiler_spread.period,2026-11,source-reported or period label
+ers_wholesale_retail_broiler_spread.prior_year_period,2025-11,source-reported or period label
+ers_wholesale_retail_broiler_spread.prior_year_value,164.5,source-reported or period label
+ers_wholesale_retail_broiler_spread.two_years_back_period,2024-11,source-reported or period label
+ers_wholesale_retail_broiler_spread.two_years_back_value,121.0,source-reported or period label
+ers_wholesale_retail_broiler_spread.value,145.3,source-reported or period label
+ers_wholesale_retail_broiler_spread.vs_two_years_pct,20.1,calculated
+ers_wholesale_retail_broiler_spread.yoy_pct,-11.7,calculated
+ppi_slaughter_chickens.period,2026-11,source-reported or period label
+ppi_slaughter_chickens.prior_year_period,2025-11,source-reported or period label
+ppi_slaughter_chickens.prior_year_value,296.452,source-reported or period label
+ppi_slaughter_chickens.two_years_back_period,2024-11,source-reported or period label
+ppi_slaughter_chickens.two_years_back_value,367.438,source-reported or period label
+ppi_slaughter_chickens.value,332.066,source-reported or period label
+ppi_slaughter_chickens.vs_two_years_pct,-9.6,calculated
+ppi_slaughter_chickens.yoy_pct,12.0,calculated
+ppi_young_chickens_processed.period,2026-11,source-reported or period label
+ppi_young_chickens_processed.prior_year_period,2025-11,source-reported or period label
+ppi_young_chickens_processed.prior_year_value,183.071,source-reported or period label
+ppi_young_chickens_processed.two_years_back_period,2024-11,source-reported or period label
+ppi_young_chickens_processed.two_years_back_value,202.815,source-reported or period label
+ppi_young_chickens_processed.value,184.72,source-reported or period label
+ppi_young_chickens_processed.vs_two_years_pct,-8.9,calculated
+ppi_young_chickens_processed.yoy_pct,0.9,calculated
+retail_boneless_breast_usd_per_lb.period,2026-11,source-reported or period label
+retail_boneless_breast_usd_per_lb.prior_year_period,2025-11,source-reported or period label
+retail_boneless_breast_usd_per_lb.prior_year_value,4.15,source-reported or period label
+retail_boneless_breast_usd_per_lb.two_years_back_period,2024-11,source-reported or period label
+retail_boneless_breast_usd_per_lb.two_years_back_value,4.011,source-reported or period label
+retail_boneless_breast_usd_per_lb.value,4.021,source-reported or period label
+retail_boneless_breast_usd_per_lb.vs_two_years_pct,0.2,calculated
+retail_boneless_breast_usd_per_lb.yoy_pct,-3.1,calculated
+retail_legs_bone_in_usd_per_lb.period,2026-11,source-reported or period label
+retail_legs_bone_in_usd_per_lb.prior_year_period,2025-11,source-reported or period label
+retail_legs_bone_in_usd_per_lb.prior_year_value,1.795,source-reported or period label
+retail_legs_bone_in_usd_per_lb.two_years_back_period,2024-11,source-reported or period label
+retail_legs_bone_in_usd_per_lb.two_years_back_value,1.77,source-reported or period label
+retail_legs_bone_in_usd_per_lb.value,1.698,source-reported or period label
+retail_legs_bone_in_usd_per_lb.vs_two_years_pct,-4.1,calculated
+retail_legs_bone_in_usd_per_lb.yoy_pct,-5.4,calculated
+retail_whole_chicken_usd_per_lb.period,2026-11,source-reported or period label
+retail_whole_chicken_usd_per_lb.prior_year_period,2025-11,source-reported or period label
+retail_whole_chicken_usd_per_lb.prior_year_value,2.044,source-reported or period label
+retail_whole_chicken_usd_per_lb.two_years_back_period,2024-11,source-reported or period label
+retail_whole_chicken_usd_per_lb.two_years_back_value,2.076,source-reported or period label
+retail_whole_chicken_usd_per_lb.value,2.014,source-reported or period label
+retail_whole_chicken_usd_per_lb.vs_two_years_pct,-3.0,calculated
+retail_whole_chicken_usd_per_lb.yoy_pct,-1.5,calculated
+wholesale_breast_bs.label,Wholesale boneless skinless breast,source-reported or period label
+wholesale_breast_bs.period,2026-11,source-reported or period label
+wholesale_breast_bs.prior_period,2026-10,source-reported or period label
+wholesale_breast_bs.prior_period_value,115.49,source-reported or period label
+wholesale_breast_bs.prior_year_period,2025-11,source-reported or period label
+wholesale_breast_bs.prior_year_value,,source-reported or period label
+wholesale_breast_bs.two_years_back_period,2024-11,source-reported or period label
+wholesale_breast_bs.two_years_back_value,,source-reported or period label
+wholesale_breast_bs.unit,cents per lb,source-reported or period label
+wholesale_breast_bs.value,113.7,source-reported or period label
+wholesale_breast_bs.volume_thousand_lb,7374.0,source-reported or period label
+wholesale_breast_bs.vs_prior_period_pct,-1.5,calculated
+wholesale_breast_bs.vs_two_years_pct,,calculated
+wholesale_breast_bs.yoy_pct,,calculated
+wholesale_drumsticks.label,Wholesale drumsticks,source-reported or period label
+wholesale_drumsticks.period,2026-11,source-reported or period label
+wholesale_drumsticks.prior_period,2026-10,source-reported or period label
+wholesale_drumsticks.prior_period_value,56.11,source-reported or period label
+wholesale_drumsticks.prior_year_period,2025-11,source-reported or period label
+wholesale_drumsticks.prior_year_value,,source-reported or period label
+wholesale_drumsticks.two_years_back_period,2024-11,source-reported or period label
+wholesale_drumsticks.two_years_back_value,,source-reported or period label
+wholesale_drumsticks.unit,cents per lb,source-reported or period label
+wholesale_drumsticks.value,57.44,source-reported or period label
+wholesale_drumsticks.volume_thousand_lb,5434.0,source-reported or period label
+wholesale_drumsticks.vs_prior_period_pct,2.4,calculated
+wholesale_drumsticks.vs_two_years_pct,,calculated
+wholesale_drumsticks.yoy_pct,,calculated
+wholesale_leg_quarters.label,"Wholesale leg quarters, bulk",source-reported or period label
+wholesale_leg_quarters.period,2026-11,source-reported or period label
+wholesale_leg_quarters.prior_period,2026-10,source-reported or period label
+wholesale_leg_quarters.prior_period_value,53.28,source-reported or period label
+wholesale_leg_quarters.prior_year_period,2025-11,source-reported or period label
+wholesale_leg_quarters.prior_year_value,,source-reported or period label
+wholesale_leg_quarters.two_years_back_period,2024-11,source-reported or period label
+wholesale_leg_quarters.two_years_back_value,,source-reported or period label
+wholesale_leg_quarters.unit,cents per lb,source-reported or period label
+wholesale_leg_quarters.value,53.02,source-reported or period label
+wholesale_leg_quarters.volume_thousand_lb,5103.0,source-reported or period label
+wholesale_leg_quarters.vs_prior_period_pct,-0.5,calculated
+wholesale_leg_quarters.vs_two_years_pct,,calculated
+wholesale_leg_quarters.yoy_pct,,calculated
+wholesale_tenderloins.label,Wholesale tenderloins,source-reported or period label
+wholesale_tenderloins.period,2026-11,source-reported or period label
+wholesale_tenderloins.prior_period,2026-10,source-reported or period label
+wholesale_tenderloins.prior_period_value,112.65,source-reported or period label
+wholesale_tenderloins.prior_year_period,2025-11,source-reported or period label
+wholesale_tenderloins.prior_year_value,,source-reported or period label
+wholesale_tenderloins.two_years_back_period,2024-11,source-reported or period label
+wholesale_tenderloins.two_years_back_value,,source-reported or period label
+wholesale_tenderloins.unit,cents per lb,source-reported or period label
+wholesale_tenderloins.value,112.76,source-reported or period label
+wholesale_tenderloins.volume_thousand_lb,3634.0,source-reported or period label
+wholesale_tenderloins.vs_prior_period_pct,0.1,calculated
+wholesale_tenderloins.vs_two_years_pct,,calculated
+wholesale_tenderloins.yoy_pct,,calculated
+wholesale_whole_bird_composite.label,Wholesale national composite whole bird,source-reported or period label
+wholesale_whole_bird_composite.period,2026-11,source-reported or period label
+wholesale_whole_bird_composite.prior_period,2026-10,source-reported or period label
+wholesale_whole_bird_composite.prior_period_value,117.11,source-reported or period label
+wholesale_whole_bird_composite.prior_year_period,2025-11,source-reported or period label
+wholesale_whole_bird_composite.prior_year_value,,source-reported or period label
+wholesale_whole_bird_composite.two_years_back_period,2024-11,source-reported or period label
+wholesale_whole_bird_composite.two_years_back_value,,source-reported or period label
+wholesale_whole_bird_composite.unit,cents per lb,source-reported or period label
+wholesale_whole_bird_composite.value,118.36,source-reported or period label
+wholesale_whole_bird_composite.volume_thousand_lb,26250.0,source-reported or period label
+wholesale_whole_bird_composite.vs_prior_period_pct,1.1,calculated
+wholesale_whole_bird_composite.vs_two_years_pct,,calculated
+wholesale_whole_bird_composite.yoy_pct,,calculated
+wholesale_wings_whole.label,Wholesale whole wings,source-reported or period label
+wholesale_wings_whole.period,2026-11,source-reported or period label
+wholesale_wings_whole.prior_period,2026-10,source-reported or period label
+wholesale_wings_whole.prior_period_value,109.62,source-reported or period label
+wholesale_wings_whole.prior_year_period,2025-11,source-reported or period label
+wholesale_wings_whole.prior_year_value,,source-reported or period label
+wholesale_wings_whole.two_years_back_period,2024-11,source-reported or period label
+wholesale_wings_whole.two_years_back_value,,source-reported or period label
+wholesale_wings_whole.unit,cents per lb,source-reported or period label
+wholesale_wings_whole.value,107.07,source-reported or period label
+wholesale_wings_whole.volume_thousand_lb,1906.0,source-reported or period label
+wholesale_wings_whole.vs_prior_period_pct,-2.3,calculated
+wholesale_wings_whole.vs_two_years_pct,,calculated
+wholesale_wings_whole.yoy_pct,,calculated

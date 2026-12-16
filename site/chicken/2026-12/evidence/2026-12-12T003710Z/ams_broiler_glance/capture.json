@@ -1,0 +1,25 @@
+{
+ "captured_at": "2026-12-12T00:37:25+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 143447,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-12T00:37:25+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/ams_2740.pdf",
+   "headers_path": "chicken/captures/2026-12-12T003710Z/ams_broiler_glance/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "chicken/captures/2026-12-12T003710Z/ams_broiler_glance/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/ams_2740.pdf",
+   "sha256": "0b00bce1d0d52b05583d5c3e795785b16aab208464103573f86e8f3f13381e78",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL MARKET REPORT (daily narrative; retained, not parsed)",
+ "run_id": "2026-12-12T003710Z",
+ "source_id": "ams_broiler_glance",
+ "source_name": "USDA AMS: National Broiler Market At-a-Glance (PDF, report 2740)",
+ "status": "OK"
+}
