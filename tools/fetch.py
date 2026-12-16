@@ -117,6 +117,13 @@ def resolve_secrets(obj, used):
         name = obj[len(SECRET_PREFIX):]
         val = os.environ.get(name)
         if not val:
+            # Fall back to ~/.fa/<name lowercased> (BLS_API_KEY -> ~/.fa/bls_api_key), the file the
+            # weekly capture exports from. On 2026-12-16 a forced run from a shell without the
+            # variable failed four titles' BLS fetches and the drafts were built without BLS.
+            kf = Path.home() / ".fa" / name.lower()
+            if kf.is_file():
+                val = kf.read_text().strip()
+        if not val:
             raise RuntimeError(f"environment variable {name} is not set")
         used.add(name)
         return val
