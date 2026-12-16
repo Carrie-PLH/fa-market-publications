@@ -1,0 +1,245 @@
+{
+ "accumulated_sources": [],
+ "computed_at": "2026-12-16T18:44:16+00:00",
+ "cpi_food_away_from_home": null,
+ "cpi_pork": null,
+ "cutout_carcass": {
+  "label": "Pork carcass cutout",
+  "period": "2026-12-11",
+  "prior_year_4wk_avg": 96.125,
+  "prior_year_period": "2025-12-12",
+  "prior_year_value": 97.52,
+  "trailing_4wk_avg": 69.9525,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   70.83,
+   68.72,
+   70.29,
+   69.97
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "trailing_4wk_yoy_pct": -27.2,
+  "unit": "USD per cwt",
+  "value": 69.97,
+  "yoy_pct": -28.3
+ },
+ "ers_food_price_outlook": {
+  "All food \u2014 Lower bound of forecast interval 2027": -0.7,
+  "All food \u2014 Upper bound of forecast interval 2027": 6.9,
+  "Food away from home \u2014 Lower bound of forecast interval 2027": 1.6,
+  "Food away from home \u2014 Upper bound of forecast interval 2027": 5.5,
+  "Meats \u2014 Lower bound of forecast interval 2027": -7.9,
+  "Meats \u2014 Upper bound of forecast interval 2027": 9.4,
+  "Meats, poultry, and fish \u2014 Lower bound of forecast interval 2027": -3.6,
+  "Meats, poultry, and fish \u2014 Upper bound of forecast interval 2027": 9.8,
+  "Pork \u2014 Lower bound of forecast interval 2027": -8.1,
+  "Pork \u2014 Upper bound of forecast interval 2027": 7.4
+ },
+ "hogs_all": {
+  "period": "2026-09",
+  "prior_year_period": "2025-09",
+  "prior_year_value": 75438.0,
+  "two_years_back_period": "2024-09",
+  "two_years_back_value": null,
+  "value": 74302.0,
+  "vs_two_years_pct": null,
+  "yoy_pct": -1.5
+ },
+ "hogs_breeding": {
+  "period": "2026-09",
+  "prior_year_period": "2025-09",
+  "prior_year_value": 5936.0,
+  "two_years_back_period": "2024-09",
+  "two_years_back_value": null,
+  "value": 5875.0,
+  "vs_two_years_pct": null,
+  "yoy_pct": -1.0
+ },
+ "hogs_market": {
+  "period": "2026-09",
+  "prior_year_period": "2025-09",
+  "prior_year_value": 69502.0,
+  "two_years_back_period": "2024-09",
+  "two_years_back_value": null,
+  "value": 68427.0,
+  "vs_two_years_pct": null,
+  "yoy_pct": -1.5
+ },
+ "hogs_market_180_lb_and_over": {
+  "period": "2026-09",
+  "prior_year_period": "2025-09",
+  "prior_year_value": 12650.0,
+  "two_years_back_period": "2024-09",
+  "two_years_back_value": null,
+  "value": 12443.0,
+  "vs_two_years_pct": null,
+  "yoy_pct": -1.6
+ },
+ "issue": "2026-12",
+ "ppi_pork_fresh_frozen": null,
+ "ppi_slaughter_hogs": null,
+ "primal_belly": {
+  "label": "Pork belly primal",
+  "period": "2026-12-11",
+  "prior_year_4wk_avg": 133.95,
+  "prior_year_period": "2025-12-12",
+  "prior_year_value": 128.69,
+  "trailing_4wk_avg": 73.9675,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   73.56,
+   67.24,
+   79.61,
+   75.46
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "trailing_4wk_yoy_pct": -44.8,
+  "unit": "USD per cwt",
+  "value": 75.46,
+  "yoy_pct": -41.4
+ },
+ "primal_butt": {
+  "label": "Pork butt primal",
+  "period": "2026-12-11",
+  "prior_year_4wk_avg": 110.18,
+  "prior_year_period": "2025-12-12",
+  "prior_year_value": 111.11,
+  "trailing_4wk_avg": 97.51,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   100.49,
+   98.24,
+   96.56,
+   94.75
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "trailing_4wk_yoy_pct": -11.5,
+  "unit": "USD per cwt",
+  "value": 94.75,
+  "yoy_pct": -14.7
+ },
+ "primal_ham": {
+  "label": "Pork ham primal",
+  "period": "2026-12-11",
+  "prior_year_4wk_avg": 91.3775,
+  "prior_year_period": "2025-12-12",
+  "prior_year_value": 100.11,
+  "trailing_4wk_avg": 64.31,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   64.61,
+   61.84,
+   63.88,
+   66.91
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "trailing_4wk_yoy_pct": -29.6,
+  "unit": "USD per cwt",
+  "value": 66.91,
+  "yoy_pct": -33.2
+ },
+ "primal_largest_yoy_move": "primal_belly",
+ "primal_loin": {
+  "label": "Pork loin primal",
+  "period": "2026-12-11",
+  "prior_year_4wk_avg": 84.4675,
+  "prior_year_period": "2025-12-12",
+  "prior_year_value": 84.45,
+  "trailing_4wk_avg": 67.835,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   69.8,
+   68.65,
+   67.11,
+   65.78
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "trailing_4wk_yoy_pct": -19.7,
+  "unit": "USD per cwt",
+  "value": 65.78,
+  "yoy_pct": -22.1
+ },
+ "primal_picnic": {
+  "label": "Pork picnic primal",
+  "period": "2026-12-11",
+  "prior_year_4wk_avg": 78.1925,
+  "prior_year_period": "2025-12-12",
+  "prior_year_value": 78.73,
+  "trailing_4wk_avg": 53.3575,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   53.65,
+   54.43,
+   51.99,
+   53.36
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "trailing_4wk_yoy_pct": -31.8,
+  "unit": "USD per cwt",
+  "value": 53.36,
+  "yoy_pct": -32.2
+ },
+ "primal_rib": {
+  "label": "Pork rib primal",
+  "period": "2026-12-11",
+  "prior_year_4wk_avg": 153.8025,
+  "prior_year_period": "2025-12-12",
+  "prior_year_value": 155.81,
+  "trailing_4wk_avg": 131.72,
+  "trailing_4wk_basis": "simple average of 4 weekly values",
+  "trailing_4wk_values": [
+   129.37,
+   133.12,
+   132.12,
+   132.27
+  ],
+  "trailing_4wk_weeks": [
+   "2026-11-20",
+   "2026-11-27",
+   "2026-12-04",
+   "2026-12-11"
+  ],
+  "trailing_4wk_yoy_pct": -14.4,
+  "unit": "USD per cwt",
+  "value": 132.27,
+  "yoy_pct": -15.1
+ },
+ "retail_bacon_usd_per_lb": null,
+ "retail_pork_chops_usd_per_lb": null,
+ "retail_reference": {
+  "record": null,
+  "sellers": []
+ },
+ "run_id": "2026-12-16T184357Z",
+ "title": "Pork Monitor"
+}
