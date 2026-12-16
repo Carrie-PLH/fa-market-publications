@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "file_count": 2980,
+  "id": "2026-12-16T184218Z",
+  "manifest_file": "manifests/2026-12-16T184218Z.txt",
+  "manifest_sha256": "1e8b06e873829fcf80d7448bbc7e6807d5edfaa30df7b45c63108617278fcd46",
+  "note": "routine lobster: 2026-12 numbers computed from 2026-12-16T184151Z",
+  "paths": [
+   "lobster/captures",
+   "lobster/data",
+   "lobster/issues",
+   "lobster/observations/captures",
+   "lobster/observations/data",
+   "egg-butter/captures",
+   "egg-butter/data",
+   "egg-butter/issues",
+   "chicken/captures",
+   "chicken/data",
+   "chicken/issues",
+   "beef/captures",
+   "beef/data",
+   "beef/issues",
+   "pork/captures",
+   "pork/data",
+   "pork/issues",
+   "cheddar/captures",
+   "cheddar/data",
+   "cheddar/issues"
+  ],
+  "prev_entry_sha256": "a1b9220f74b738485dd58270cf749a84f45a9e2ffc09ddfb4a66ad1a2c64b4ff",
+  "repo": "fa-market-publications",
+  "utc": "2026-12-16T18:42:18+00:00"
+ },
+ "entry_sha256": "9d5a8f56e248274a9ed73a70851ec4e199a8e073e16c76dfcae87a09aa02d4c3"
+}

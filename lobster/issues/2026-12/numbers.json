@@ -1,0 +1,420 @@
+{
+ "accumulated_sources": [],
+ "computed_at": "2026-12-16T18:42:18+00:00",
+ "cpi_food_at_home": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 313.954,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 307.972,
+  "value": 323.57,
+  "vs_two_years_pct": 5.1,
+  "yoy_pct": 3.1
+ },
+ "cpi_food_away_from_home": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 387.202,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 373.53,
+  "value": 402.163,
+  "vs_two_years_pct": 7.7,
+  "yoy_pct": 3.9
+ },
+ "dmr_annual": {
+  "2015": {
+   "pounds": 122663391.0,
+   "usd_per_lb": 4.1,
+   "value_usd": 502450308.0
+  },
+  "2016": {
+   "pounds": 132604691.0,
+   "usd_per_lb": 4.08,
+   "value_usd": 540671928.0
+  },
+  "2017": {
+   "pounds": 112101211.0,
+   "usd_per_lb": 3.92,
+   "value_usd": 438976768.0
+  },
+  "2018": {
+   "pounds": 121039987.0,
+   "usd_per_lb": 4.05,
+   "value_usd": 490596147.0
+  },
+  "2019": {
+   "pounds": 102251476.0,
+   "usd_per_lb": 4.82,
+   "value_usd": 493125879.0
+  },
+  "2020": {
+   "pounds": 97954590.0,
+   "usd_per_lb": 4.21,
+   "value_usd": 412629230.0
+  },
+  "2021": {
+   "pounds": 110704228.0,
+   "usd_per_lb": 6.71,
+   "value_usd": 742989020.0
+  },
+  "2022": {
+   "pounds": 98985320.0,
+   "usd_per_lb": 3.97,
+   "value_usd": 393277277.0
+  },
+  "2023": {
+   "pounds": 96965543.0,
+   "usd_per_lb": 4.97,
+   "value_usd": 482061884.0
+  },
+  "2024": {
+   "pounds": 87279523.0,
+   "usd_per_lb": 6.15,
+   "value_usd": 536466702.0
+  },
+  "2025": {
+   "pounds": 78826683.0,
+   "usd_per_lb": 5.85,
+   "value_usd": 461384405.0
+  }
+ },
+ "dmr_ex_vessel_september": {
+  "2020": 4.2893,
+  "2021": 6.9783,
+  "2022": 3.709,
+  "2023": 4.991,
+  "2024": 6.2815,
+  "2025": 6.1507,
+  "yoy_pct": -2.1
+ },
+ "dmr_landings_decline": {
+  "change_pct": -40.6,
+  "latest_is_preliminary": true,
+  "latest_pounds": 78826683.0,
+  "latest_year": "2025",
+  "peak_pounds": 132604691.0,
+  "peak_year": "2016"
+ },
+ "dmr_latest_period": "2025-12",
+ "ers_food_price_outlook": {
+  "Fish and seafood \u2014 Lower bound of forecast interval 2027": -2.2,
+  "Fish and seafood \u2014 Upper bound of forecast interval 2027": 7.0
+ },
+ "issue": "2026-12",
+ "noaa_import_kilos_portland": {
+  "period": "2026-10",
+  "prior_year_period": "2025-10",
+  "prior_year_value": 606917.0,
+  "two_years_back_period": "2024-10",
+  "two_years_back_value": null,
+  "value": 146844.0,
+  "vs_two_years_pct": null,
+  "yoy_pct": -75.8
+ },
+ "noaa_import_kilos_portland_ytd": {
+  "2025": 17674644.0,
+  "2026": 14347428.0,
+  "change_pct": -18.8,
+  "through_month": "10"
+ },
+ "noaa_import_unit_value_portland": {
+  "period": "2026-10",
+  "prior_year_period": "2025-10",
+  "prior_year_value": 9.7302,
+  "two_years_back_period": "2024-10",
+  "two_years_back_value": null,
+  "value": 9.3475,
+  "vs_two_years_pct": null,
+  "yoy_pct": -3.9
+ },
+ "ppi_finished_consumer_foods": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 287.211,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 283.751,
+  "value": 288.806,
+  "vs_two_years_pct": 1.8,
+  "yoy_pct": 0.6
+ },
+ "ppi_lobsters": {
+  "period": "2026-09",
+  "prior_year_period": "2025-09",
+  "prior_year_value": 201.466,
+  "two_years_back_period": "2024-09",
+  "two_years_back_value": 203.719,
+  "value": 198.779,
+  "vs_two_years_pct": -2.4,
+  "yoy_pct": -1.3
+ },
+ "ppi_lobsters_not_published": [
+  {
+   "declared": "2026-11-16",
+   "period": "2026-10",
+   "release_series": "WPU0223",
+   "release_series_value": 533.518,
+   "series_id": "WPU02230503"
+  },
+  {
+   "declared": "2026-12-16",
+   "period": "2026-11",
+   "release_series": "WPU0223",
+   "release_series_value": 524.424,
+   "series_id": "WPU02230503"
+  }
+ ],
+ "ppi_lobsters_winter_peak": {
+  "2025": {
+   "period": "2025-03",
+   "value": 315.397
+  },
+  "2026": {
+   "period": "2026-03",
+   "value": 334.154
+  },
+  "change_pct": 5.9
+ },
+ "ppi_seafood": {
+  "period": "2026-11",
+  "prior_year_period": "2025-11",
+  "prior_year_value": 470.087,
+  "two_years_back_period": "2024-11",
+  "two_years_back_value": 447.399,
+  "value": 524.424,
+  "vs_two_years_pct": 17.2,
+  "yoy_pct": 11.6
+ },
+ "retail_reference": {
+  "capture_dates": [
+   "2026-12-01",
+   "2026-12-15"
+  ],
+  "changed": 19,
+  "changes": [
+   {
+    "change_pct": -3.7,
+    "from": 23.99,
+    "seller": "D",
+    "series": "live|soft|1.50|per_pack|q1",
+    "to": 23.1
+   },
+   {
+    "change_pct": 14.8,
+    "from": 134.99,
+    "seller": "B",
+    "series": "live|unspecified|1.00|per_pack|q2",
+    "to": 154.99
+   },
+   {
+    "change_pct": 11.4,
+    "from": 174.99,
+    "seller": "B",
+    "series": "live|unspecified|1.00|per_pack|q4",
+    "to": 194.99
+   },
+   {
+    "change_pct": 10.4,
+    "from": 239.99,
+    "seller": "B",
+    "series": "live|unspecified|1.00|per_pack|q6",
+    "to": 264.99
+   },
+   {
+    "change_pct": 12.5,
+    "from": 399.99,
+    "seller": "B",
+    "series": "live|unspecified|1.00|per_pack|q12",
+    "to": 449.99
+   },
+   {
+    "change_pct": 12.1,
+    "from": 579.99,
+    "seller": "B",
+    "series": "live|unspecified|1.00|per_pack|q20",
+    "to": 649.99
+   },
+   {
+    "change_pct": 11.9,
+    "from": 669.99,
+    "seller": "B",
+    "series": "live|unspecified|1.00|per_pack|q24",
+    "to": 749.99
+   },
+   {
+    "change_pct": 11.8,
+    "from": 804.99,
+    "seller": "B",
+    "series": "live|unspecified|1.00|per_pack|q30",
+    "to": 899.99
+   },
+   {
+    "change_pct": 10.0,
+    "from": 149.99,
+    "seller": "B",
+    "series": "live|unspecified|1.25|per_pack|q2",
+    "to": 164.99
+   },
+   {
+    "change_pct": 25.0,
+    "from": 199.99,
+    "seller": "B",
+    "series": "live|unspecified|1.25|per_pack|q4",
+    "to": 249.99
+   },
+   {
+    "change_pct": 10.7,
+    "from": 279.99,
+    "seller": "B",
+    "series": "live|unspecified|1.25|per_pack|q6",
+    "to": 309.99
+   },
+   {
+    "change_pct": 11.3,
+    "from": 484.99,
+    "seller": "B",
+    "series": "live|unspecified|1.25|per_pack|q12",
+    "to": 539.99
+   },
+   {
+    "change_pct": 12.6,
+    "from": 714.99,
+    "seller": "B",
+    "series": "live|unspecified|1.25|per_pack|q20",
+    "to": 804.99
+   },
+   {
+    "change_pct": 12.0,
+    "from": 834.99,
+    "seller": "B",
+    "series": "live|unspecified|1.25|per_pack|q24",
+    "to": 934.99
+   },
+   {
+    "change_pct": 12.5,
+    "from": 159.99,
+    "seller": "B",
+    "series": "live|unspecified|1.50|per_pack|q2",
+    "to": 179.99
+   },
+   {
+    "change_pct": 10.0,
+    "from": 249.99,
+    "seller": "B",
+    "series": "live|unspecified|1.50|per_pack|q4",
+    "to": 274.99
+   },
+   {
+    "change_pct": 11.3,
+    "from": 309.99,
+    "seller": "B",
+    "series": "live|unspecified|1.50|per_pack|q6",
+    "to": 344.99
+   },
+   {
+    "change_pct": 12.6,
+    "from": 554.99,
+    "seller": "B",
+    "series": "live|unspecified|1.50|per_pack|q12",
+    "to": 624.99
+   },
+   {
+    "change_pct": 12.5,
+    "from": 839.99,
+    "seller": "B",
+    "series": "live|unspecified|1.50|per_pack|q20",
+    "to": 944.99
+   }
+  ],
+  "comparable_series_by_seller": {
+   "A": 3,
+   "B": 18,
+   "C": 22,
+   "D": 6,
+   "E": 5,
+   "F": 77,
+   "G": 17,
+   "H": 4
+  },
+  "flat": 133,
+  "implied_usd_per_lb_at_min_weight": [
+   15.12,
+   15.6
+  ],
+  "live_series_with_2_or_more_observations": 152,
+  "median_last": 19.2,
+  "range_last": [
+   18.9,
+   19.5
+  ],
+  "record": {
+   "file": "lobster/observations/data/observations.jsonl",
+   "git_commit": "29bb457c1027df4d33a30cde15156099faadba44",
+   "kind": "local",
+   "name": "Field Assembly observation record (Maine lobster, consumer direct-ship and counter), lobster/observations/",
+   "note": "Field Assembly's own observation record, kept in this repository and anchored with it; the captures and screenshots behind these rows are published under evidence/.",
+   "observations_used": 942,
+   "sha256": "2dec973c89ff3e402ee0817a73d33907ce8c641251a44707092a058e1bd33d4d"
+  },
+  "record_start": "2026-09-26",
+  "records": [
+   {
+    "file": "lobster/observations/data/observations.jsonl",
+    "git_commit": "29bb457c1027df4d33a30cde15156099faadba44",
+    "kind": "local",
+    "name": "Field Assembly observation record (Maine lobster, consumer direct-ship and counter), lobster/observations/",
+    "note": "Field Assembly's own observation record, kept in this repository and anchored with it; the captures and screenshots behind these rows are published under evidence/.",
+    "observations_used": 942,
+    "sha256": "2dec973c89ff3e402ee0817a73d33907ce8c641251a44707092a058e1bd33d4d"
+   }
+  ],
+  "reference_series": {
+   "metric": "per_lobster",
+   "product_category": "live",
+   "quantity": 1,
+   "shell_type": "hard",
+   "size_class": "1.25"
+  },
+  "sellers": [
+   {
+    "change_pct": 0.0,
+    "first": 18.9,
+    "last": 18.9,
+    "observations": [
+     {
+      "availability": "IN_STOCK",
+      "date": "2026-12-01",
+      "usd_per_lobster": 18.9
+     },
+     {
+      "availability": "IN_STOCK",
+      "date": "2026-12-15",
+      "usd_per_lobster": 18.9
+     }
+    ],
+    "seller": "D"
+   },
+   {
+    "change_pct": 0.0,
+    "first": 19.5,
+    "last": 19.5,
+    "observations": [
+     {
+      "availability": "IN_STOCK",
+      "date": "2026-12-01",
+      "usd_per_lobster": 19.5
+     },
+     {
+      "availability": "IN_STOCK",
+      "date": "2026-12-15",
+      "usd_per_lobster": 19.5
+     }
+    ],
+    "seller": "G"
+   }
+  ],
+  "sellers_observed": 8,
+  "sellers_with_comparable_series": 8
+ },
+ "run_id": "2026-12-16T184151Z",
+ "title": "Lobster Monitor"
+}
