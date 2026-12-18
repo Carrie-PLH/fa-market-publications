@@ -1,0 +1,81 @@
+{
+ "captured_at": "2026-12-18T23:04:45+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 3466,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-18T23:04:45+00:00",
+   "final_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPU02230503",
+   "headers_path": "lobster/captures/2026-12-18T230436Z/bls/WPU02230503.headers.txt",
+   "http_status": 200,
+   "name": "WPU02230503",
+   "path": "lobster/captures/2026-12-18T230436Z/bls/WPU02230503.json",
+   "requested_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPU02230503",
+   "sha256": "636bc911bfa4e3694788c442b1a8730ee50c302266d0ea4e4a7b5c4e4a011dbd",
+   "status": "OK"
+  },
+  {
+   "bytes": 3887,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-18T23:04:48+00:00",
+   "final_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPU0223",
+   "headers_path": "lobster/captures/2026-12-18T230436Z/bls/WPU0223.headers.txt",
+   "http_status": 200,
+   "name": "WPU0223",
+   "path": "lobster/captures/2026-12-18T230436Z/bls/WPU0223.json",
+   "requested_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPU0223",
+   "sha256": "12b77ec0e68bbfb5edd935a4138ae4b0a6cc878008950ff6016e38e6c4141931",
+   "status": "OK"
+  },
+  {
+   "bytes": 3889,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-18T23:04:50+00:00",
+   "final_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPUFD4111",
+   "headers_path": "lobster/captures/2026-12-18T230436Z/bls/WPUFD4111.headers.txt",
+   "http_status": 200,
+   "name": "WPUFD4111",
+   "path": "lobster/captures/2026-12-18T230436Z/bls/WPUFD4111.json",
+   "requested_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/WPUFD4111",
+   "sha256": "5ffa0c76aad2756dac6bb10967f0a5264b7e50d3c1e693fac0c133ad040f83cd",
+   "status": "OK"
+  },
+  {
+   "bytes": 3470,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-18T23:04:52+00:00",
+   "final_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SEFV",
+   "headers_path": "lobster/captures/2026-12-18T230436Z/bls/CUUR0000SEFV.headers.txt",
+   "http_status": 200,
+   "name": "CUUR0000SEFV",
+   "path": "lobster/captures/2026-12-18T230436Z/bls/CUUR0000SEFV.json",
+   "requested_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SEFV",
+   "sha256": "6259270d64bf8e7e91738352b1d831ea9f6324d092e38aabaa4c2e92b641aa5a",
+   "status": "OK"
+  },
+  {
+   "bytes": 3471,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-18T23:04:54+00:00",
+   "final_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SAF11",
+   "headers_path": "lobster/captures/2026-12-18T230436Z/bls/CUUR0000SAF11.headers.txt",
+   "http_status": 200,
+   "name": "CUUR0000SAF11",
+   "path": "lobster/captures/2026-12-18T230436Z/bls/CUUR0000SAF11.json",
+   "requested_url": "https://api.bls.gov/publicAPI/v1/timeseries/data/CUUR0000SAF11",
+   "sha256": "be96dcd8181eebaf37c35144fee41cc6185732f292ce559662d7231919f38447",
+   "status": "OK"
+  }
+ ],
+ "label": "FOOD-COST INDICATOR (index, not a lobster price)",
+ "run_id": "2026-12-18T230436Z",
+ "source_id": "bls",
+ "source_name": "U.S. Bureau of Labor Statistics: PPI and CPI series (public API v1)",
+ "status": "OK"
+}
