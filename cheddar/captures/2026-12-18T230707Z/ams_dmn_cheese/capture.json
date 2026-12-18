@@ -1,0 +1,25 @@
+{
+ "captured_at": "2026-12-18T23:07:17+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 1795007,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-18T23:07:17+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "headers_path": "cheddar/captures/2026-12-18T230707Z/ams_dmn_cheese/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "cheddar/captures/2026-12-18T230707Z/ams_dmn_cheese/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/dywweeklyreport.pdf",
+   "sha256": "2f8fdb3fe543ab1e2f18e581c533a2d7a71d48b65222f285dd3485b9cec5d3ef",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL MARKET REPORT (CME cheese cash market as reprinted by USDA)",
+ "run_id": "2026-12-18T230707Z",
+ "source_id": "ams_dmn_cheese",
+ "source_name": "USDA AMS: Dairy Market News weekly report, CME cheese (PDF)",
+ "status": "OK"
+}

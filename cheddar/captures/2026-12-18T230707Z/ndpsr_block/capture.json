@@ -1,0 +1,39 @@
+{
+ "captured_at": "2026-12-18T23:07:09+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 2849408,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2026-12-18T23:07:09+00:00",
+   "final_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2993/40%20Pound%20Block%20Cheddar%20Cheese%20Prices%20and%20Sales",
+   "headers_path": "cheddar/captures/2026-12-18T230707Z/ndpsr_block/json.headers.txt",
+   "http_status": 200,
+   "name": "json",
+   "path": "cheddar/captures/2026-12-18T230707Z/ndpsr_block/json.json",
+   "requested_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2993/40%20Pound%20Block%20Cheddar%20Cheese%20Prices%20and%20Sales",
+   "sha256": "858d90e42b62d815130db5b9c4d16377503b04aa47ed43d3e1e6a42430859570",
+   "status": "OK"
+  },
+  {
+   "bytes": 406544,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2026-12-18T23:07:12+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+   "headers_path": "cheddar/captures/2026-12-18T230707Z/ndpsr_block/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "cheddar/captures/2026-12-18T230707Z/ndpsr_block/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf",
+   "sha256": "846064d8213e7076ee41b43502d7d1bc6a8824a80ba3c7d72be02b52cb5317b1",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (weekly weighted-average wholesale price under mandatory reporting, USD per lb)",
+ "run_id": "2026-12-18T230707Z",
+ "source_id": "ndpsr_block",
+ "source_name": "USDA AMS: National Dairy Products Sales Report, 40-pound block cheddar (Datamart report 2993)",
+ "status": "OK"
+}
