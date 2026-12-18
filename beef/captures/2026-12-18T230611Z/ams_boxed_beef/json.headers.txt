@@ -1,0 +1,21 @@
+# https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2461/Weekly%20Average%20Cutout%20Values
+HTTP 200
+X-Frame-Options: SAMEORIGIN
+X-Content-Type-Options: nosniff
+Content-Type: application/json
+Vary: Accept-Encoding
+Content-Encoding: gzip
+Expires: Fri, 18 Dec 2026 23:06:14 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Fri, 18 Dec 2026 23:06:14 GMT
+Content-Length: 36306
+Connection: close
+Server-Timing: cdn-cache; desc=MISS
+Server-Timing: edge; dur=45
+Server-Timing: origin; dur=246
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains
+Akamai-GRN: 0.22674d68.1797635173.7e42c56
+Server-Timing: ak_p; desc="1797635173841_1749903138_132394070_29055_17186_17_46_-";dur=1
+# 3 Set-Cookie header(s) redacted at capture
