@@ -1,0 +1,50 @@
+NW_PY002
+Des Moines, IA          Thu. Dec 17, 2026          USDA Market News
+
+BROILER/FRYER: Weekly Young Chickens Slaughtered Under Federal Inspection (Thur)
+                            Week ending  12-Dec-26
+(Preliminary)
+                ---------------------------Thousands--------------------------
+                     A           B           C           D
+                   4.25 lbs     4.26 -      6.26 -     7.76 lbs
+                    & down     6.25 lbs    7.75 lbs      & up      Total
+
+
+Head                  26,734      51,697      50,462      39,609     168,502
+Avg Live Wgt            3.74        5.02        7.11        9.29        6.45
+% of total /1            16%         31%         30%         24%        100%
+
+Comparisons
+
+Last week             26,559      48,109      48,091      45,255     168,014
+Avg Live Wgt            3.91        5.07        7.07        9.27        6.59
+% of total /1            16%         29%         29%         27%        100%
+
+Year Ago 2/           23,979      53,431      47,254      46,814     171,478
+Avg Live Wgt            3.81        5.07        6.99        9.42        6.61
+% of total /1            14%         31%         28%         27%        100%
+
+To date/2026*      1,267,627   2,423,793   2,447,630   2,323,327   8,462,377
+To date/2025*      1,273,062   2,365,065   2,304,687   2,434,785   8,377,599
+% Change YTD              0%          2%          6%         -5%          1%
+
+/1 May not total to 100% due to rounding.
+/2 Comparable week.
+*Note: Year to-date totals reflect comparable time periods.
+
+Weight Class Description:
+(A) This size product is normally marketed bone-in into fast food and food
+    service sectors and may include Cornish hens.
+(B) This size product is normally marketed into the retail grocery sector in
+    tray pack or bagged forms.
+(C) This size product is normally marketed either into the retail grocery
+    sector in tray pack and IQF form or is further processed and marketed
+    into various sectors.
+(D) This size product is normally marketed deboned or as roasters or roasting
+    chicken.
+
+SOURCE: USDA Livestock, Poultry & Grain Market News
+        Des Moines, IA     515.284.4460  email: desm.lpgmn@ams.usda.gov
+        http://www.ams.usda.gov/market-news/livestock-poultry-grain
+
+Prepared: 17-Dec-26 09:41 AM C NBS
