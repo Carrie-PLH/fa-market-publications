@@ -10,7 +10,7 @@ What counts as an asserted figure:
 
   In a table row, only the value cells. The first cell names the measure and
   the last names the source, and both carry numbers that are labels rather
-  than claims: "40-pound block", "1,000 head", "600-900 lb", "report 2461".
+  than claims: "40-pound block", "1,000 head", "600-900", "report 2461".
 
   In prose, only a number carrying a unit: a percent sign, a currency symbol,
   or a following unit word. A bare number in prose is usually a year, a count

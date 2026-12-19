@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "file_count": 3359,
+  "id": "2026-12-19T135721Z",
+  "manifest_file": "manifests/2026-12-19T135721Z.txt",
+  "manifest_sha256": "b6b7fc91bd0e62bfe4389462745a94dbb8b0c1897d2edb491243efce727c3967",
+  "note": "label repair: cheddar CME gap wording, beef cutout unit dropped (owner 2026-12-19)",
+  "paths": [
+   "lobster/captures",
+   "lobster/data",
+   "lobster/issues",
+   "lobster/observations/captures",
+   "lobster/observations/data",
+   "egg-butter/captures",
+   "egg-butter/data",
+   "egg-butter/issues",
+   "chicken/captures",
+   "chicken/data",
+   "chicken/issues",
+   "beef/captures",
+   "beef/data",
+   "beef/issues",
+   "pork/captures",
+   "pork/data",
+   "pork/issues",
+   "cheddar/captures",
+   "cheddar/data",
+   "cheddar/issues"
+  ],
+  "prev_entry_sha256": "8cf458442e9fcaeba1f68806e1639ed9f4d9a50ac4a147b0cc28400393388a82",
+  "repo": "fa-market-publications",
+  "utc": "2026-12-19T13:57:21+00:00"
+ },
+ "entry_sha256": "ff5a13411b73d08aef919e05d67d8fff03f615aba175c78abf1e44c6a8257483"
+}

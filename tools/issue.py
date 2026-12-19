@@ -687,9 +687,9 @@ def _weekly(sm, sid, label, unit):
 
 BEEF_WEEKLY = [
     ("cutout_choice", "ams_boxed_beef_choice_600_900_usd_per_cwt",
-     "Boxed beef cutout, Choice 600-900 lb"),
+     "Boxed beef cutout, Choice 600-900"),
     ("cutout_select", "ams_boxed_beef_select_600_900_usd_per_cwt",
-     "Boxed beef cutout, Select 600-900 lb"),
+     "Boxed beef cutout, Select 600-900"),
     ("fed_cattle_dressed", "ams_fed_cattle_usd_per_cwt_dressed",
      "Fed cattle, steer and heifer, dressed"),
     ("fed_cattle_live", "ams_fed_cattle_usd_per_cwt_live",
@@ -746,7 +746,7 @@ def compute_beef(n, sm, t, cfg_t, a):
             "prior_year_period": c["prior_year_period"],
             "prior_year_value": sp_prior,
             "yoy_pct": pct(sp_prior, sp_value),
-            "derived": "Choice 600-900 lb cutout less Select 600-900 lb cutout, same week"}
+            "derived": "Choice 600-900 cutout less Select 600-900 cutout, same week"}
     else:
         n["choice_select_spread_usd_per_cwt"] = None
     pair = _cutout_cattle_pair(sm.get("ams_boxed_beef_choice_600_900_usd_per_cwt", {}),
@@ -819,8 +819,8 @@ def _weekly_rows(L, n, keys, unit_label, source):
 
 def numbers_md_beef(n):
     L = ["| Measure | Latest | Same period, prior year | Change | Source |", "|---|---|---|---|---|"]
-    _weekly_rows(L, n, [("cutout_choice", "Boxed beef cutout, Choice 600-900 lb"),
-                        ("cutout_select", "Boxed beef cutout, Select 600-900 lb")],
+    _weekly_rows(L, n, [("cutout_choice", "Boxed beef cutout, Choice 600-900"),
+                        ("cutout_select", "Boxed beef cutout, Select 600-900")],
                  "$/cwt", "USDA AMS report 2461")
     sp = n.get("choice_select_spread_usd_per_cwt")
     if sp:
@@ -1010,6 +1010,44 @@ def compute_cheddar(n, sm, t, cfg_t, a):
     n["retail_reference"] = {"record": None, "sellers": []}
 
 
+def _trailing_4wk_label(base, x):
+    """Name the trailing average honestly when the weeks held are not consecutive.
+
+    The four weeks averaged are whatever four the record holds, which is not the
+    same as the four weeks before the latest one when a weekly report was never
+    captured. Saying "trailing 4-week" in that case claims a span the record does
+    not hold, so the label names the gap and the issue's own table does too.
+    `trailing_4wk_weeks` carries the dates, so this is read off the figures
+    rather than written by hand per issue.
+    """
+    from datetime import date, timedelta
+
+    weeks = x.get("trailing_4wk_weeks") or []
+    missing = []
+    if len(weeks) > 1:
+        try:
+            ds = [date.fromisoformat(w) for w in weeks]
+        except (TypeError, ValueError):
+            ds = []
+        for earlier, later in zip(ds, ds[1:]):
+            gap = (later - earlier).days
+            if gap > 7:
+                d = earlier + timedelta(days=7)
+                while d < later:
+                    missing.append(d)
+                    d += timedelta(days=7)
+    if not missing:
+        return f"{base}, trailing 4-week average ($/lb)"
+    names = ", ".join(f"{d:%b} {d.day}" for d in missing)
+    plural = "s" if len(missing) > 1 else ""
+    # The issue's own table names this row without the redundant "weekly
+    # average", and the two tables describe the same number, so match it.
+    stem = base[: -len(", weekly average")] if base.endswith(", weekly average") else base
+    return (f"{stem}, simple average of the latest four weeks held "
+            f"($/lb; the week{plural} ending {names} "
+            f"{'are' if plural else 'is'} missing)")
+
+
 def numbers_md_cheddar(n):
     L = ["| Measure | Latest | Same period, prior year | Change | Source |", "|---|---|---|---|---|"]
     b = n.get("ndpsr_block_40lb")
@@ -1038,7 +1076,7 @@ def numbers_md_cheddar(n):
                  f"{fp(x.get('yoy_pct'))} | CME via USDA AMS Dairy Market News |")
         if x.get("trailing_4wk_avg") is not None:
             base = label.replace(" ($/lb)", "")
-            L.append(f"| {base}, trailing 4-week average ($/lb) | {fm(x['trailing_4wk_avg'], 4)} | "
+            L.append(f"| {_trailing_4wk_label(base, x)} | {fm(x['trailing_4wk_avg'], 4)} | "
                      f"{fm(x.get('prior_year_4wk_avg'), 4)} | {fp(x.get('trailing_4wk_yoy_pct'))} "
                      f"| CME via USDA AMS Dairy Market News |")
     d = n.get("block_less_cme_usd_per_lb")

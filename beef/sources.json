@@ -62,8 +62,8 @@
     "date_field": "report_date",
     "min_rows": 200,
     "columns": {
-     "choice_600_900_simple_avg": {"id": "ams_boxed_beef_choice_600_900_usd_per_cwt", "title": "USDA AMS: boxed beef cutout, Choice 600-900 lb carcass, weekly simple average (USD per cwt)", "unit": "USD per cwt"},
-     "select_600_900_simple_avg": {"id": "ams_boxed_beef_select_600_900_usd_per_cwt", "title": "USDA AMS: boxed beef cutout, Select 600-900 lb carcass, weekly simple average (USD per cwt)", "unit": "USD per cwt"},
+     "choice_600_900_simple_avg": {"id": "ams_boxed_beef_choice_600_900_usd_per_cwt", "title": "USDA AMS: boxed beef cutout, Choice 600-900, weekly simple average (USD per cwt)", "unit": "USD per cwt"},
+     "select_600_900_simple_avg": {"id": "ams_boxed_beef_select_600_900_usd_per_cwt", "title": "USDA AMS: boxed beef cutout, Select 600-900, weekly simple average (USD per cwt)", "unit": "USD per cwt"},
      "choice_600_750_simple_avg": {"id": "ams_boxed_beef_choice_600_750_usd_per_cwt", "title": "USDA AMS: boxed beef cutout, Choice 600-750 lb carcass, weekly simple average (USD per cwt; series discontinued)", "unit": "USD per cwt"},
      "select_600_750_simple_avg": {"id": "ams_boxed_beef_select_600_750_usd_per_cwt", "title": "USDA AMS: boxed beef cutout, Select 600-750 lb carcass, weekly simple average (USD per cwt; series discontinued)", "unit": "USD per cwt"}
     }
