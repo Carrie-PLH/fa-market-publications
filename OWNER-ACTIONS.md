@@ -24,16 +24,6 @@ As of 2026-12-19.
   editor's call. Still unfilled as of capture run `2026-12-18T230436Z`: the
   series' latest value is September 2026 at 198.779, so November 2026 is now
   missing as well as October.
-- **Methodology pages have drifted from the reports.**
-  `chicken/methodology.md` says report 3649 comes on the first business day
-  where the latest is dated Tuesday, November 3; `egg-butter/methodology.md`
-  and its `sources.json` call the national delivered warehouse price "what a
-  distributor pays" where report 2848 says "Prices to retailers, sales to
-  volume buyers, white eggs in cartons". Neither has been checked against a
-  current capture. The cheddar entity count and the beef "600-900 lb" labels
-  were the other two and were fixed and deployed on 2026-12-19 (commits
-  73bb917, 222187f and 7afe604), the last of which caught the stored
-  numbers.json labels that feed measures.csv.
 
 ## Standing checks
 
