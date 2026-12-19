@@ -23,7 +23,7 @@ cattle_placements.two_years_back_value,,source-reported or period label
 cattle_placements.value,1617.0,source-reported or period label
 cattle_placements.vs_two_years_pct,,calculated
 cattle_placements.yoy_pct,-9.2,calculated
-choice_select_spread_usd_per_cwt.derived,"Choice 600-900 lb cutout less Select 600-900 lb cutout, same week",calculated
+choice_select_spread_usd_per_cwt.derived,"Choice 600-900 cutout less Select 600-900 cutout, same week",calculated
 choice_select_spread_usd_per_cwt.period,2026-10-16,source-reported or period label
 choice_select_spread_usd_per_cwt.prior_year_period,2025-10-17,source-reported or period label
 choice_select_spread_usd_per_cwt.prior_year_value,15.81,source-reported or period label
@@ -45,7 +45,7 @@ cpi_food_away_from_home.two_years_back_value,371.604,source-reported or period l
 cpi_food_away_from_home.value,398.783,source-reported or period label
 cpi_food_away_from_home.vs_two_years_pct,7.3,calculated
 cpi_food_away_from_home.yoy_pct,3.5,calculated
-cutout_choice.label,"Boxed beef cutout, Choice 600-900 lb",source-reported or period label
+cutout_choice.label,"Boxed beef cutout, Choice 600-900",source-reported or period label
 cutout_choice.period,2026-10-16,source-reported or period label
 cutout_choice.prior_year_4wk_avg,368.63,calculated
 cutout_choice.prior_year_period,2025-10-17,source-reported or period label
@@ -66,7 +66,7 @@ cutout_less_dressed_cattle_usd_per_cwt.cutout_value,376.2,source-reported or per
 cutout_less_dressed_cattle_usd_per_cwt.derived,"Choice 600-900 cutout weekly average (report 2461, ""U.S. dollars per 100 pounds"") less the steer and heifer dressed weighted average price, total all grades (report 2700, which prints the price in dollars and states no weight basis). Each cutout week is paired with the report 2700 row dated the Tuesday after the cutout's Friday, which covers the week ending the Sunday between them (""from 2pm Previous Monday to 10am Current Monday""). An arithmetic difference between two reported series, not a statement of any packer's cost or margin.",calculated
 cutout_less_dressed_cattle_usd_per_cwt.pairing,cattle report dated 1 to 4 days after the cutout week's last day,source-reported or period label
 cutout_less_dressed_cattle_usd_per_cwt.value,17.98,source-reported or period label
-cutout_select.label,"Boxed beef cutout, Select 600-900 lb",source-reported or period label
+cutout_select.label,"Boxed beef cutout, Select 600-900",source-reported or period label
 cutout_select.period,2026-10-16,source-reported or period label
 cutout_select.prior_year_4wk_avg,349.8775,calculated
 cutout_select.prior_year_period,2025-10-17,source-reported or period label

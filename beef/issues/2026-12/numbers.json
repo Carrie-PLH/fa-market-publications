@@ -31,7 +31,7 @@
   "yoy_pct": -7.3
  },
  "choice_select_spread_usd_per_cwt": {
-  "derived": "Choice 600-900 lb cutout less Select 600-900 lb cutout, same week",
+  "derived": "Choice 600-900 cutout less Select 600-900 cutout, same week",
   "period": "2026-12-11",
   "prior_year_period": "2025-12-12",
   "prior_year_value": 13.53,
@@ -60,7 +60,7 @@
   "yoy_pct": 3.9
  },
  "cutout_choice": {
-  "label": "Boxed beef cutout, Choice 600-900 lb",
+  "label": "Boxed beef cutout, Choice 600-900",
   "period": "2026-12-11",
   "prior_year_4wk_avg": 365.9575,
   "prior_year_period": "2025-12-12",
@@ -95,7 +95,7 @@
   "value": 13.85
  },
  "cutout_select": {
-  "label": "Boxed beef cutout, Select 600-900 lb",
+  "label": "Boxed beef cutout, Select 600-900",
   "period": "2026-12-11",
   "prior_year_4wk_avg": 351.8575,
   "prior_year_period": "2025-12-12",

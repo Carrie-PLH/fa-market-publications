@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "file_count": 3359,
+  "id": "2026-12-19T140548Z",
+  "manifest_file": "manifests/2026-12-19T140548Z.txt",
+  "manifest_sha256": "5f743fe4076c60dffe7a19ac7008d0fb38bbfae771b01d858669726cfb596d81",
+  "note": "label repair: beef cutout unit dropped from the stored numbers.json labels (owner 2026-12-19)",
+  "paths": [
+   "lobster/captures",
+   "lobster/data",
+   "lobster/issues",
+   "lobster/observations/captures",
+   "lobster/observations/data",
+   "egg-butter/captures",
+   "egg-butter/data",
+   "egg-butter/issues",
+   "chicken/captures",
+   "chicken/data",
+   "chicken/issues",
+   "beef/captures",
+   "beef/data",
+   "beef/issues",
+   "pork/captures",
+   "pork/data",
+   "pork/issues",
+   "cheddar/captures",
+   "cheddar/data",
+   "cheddar/issues"
+  ],
+  "prev_entry_sha256": "e1d00183453fa87880084939cde4ec1c65ac069d7be0b1a624c9a66c7af8a51e",
+  "repo": "fa-market-publications",
+  "utc": "2026-12-19T14:05:48+00:00"
+ },
+ "entry_sha256": "7da2b08e501fa4a43d8502254f6a53d52a2141156908c2048dcbae7a54474938"
+}
