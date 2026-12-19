@@ -31,17 +31,9 @@ As of 2026-12-19.
   distributor pays" where report 2848 says "Prices to retailers, sales to
   volume buyers, white eggs in cartons". Neither has been checked against a
   current capture. The cheddar entity count and the beef "600-900 lb" labels
-  were the other two and were fixed and deployed on 2026-12-19 (commit
-  73bb917).
-- **Earlier beef editions still print the unit in their tables.** The
-  December 2026 table was regenerated without "lb" and `tools/issue.py`,
-  `tools/check.py` and `beef/sources.json` no longer carry it, but the
-  tables published with the September baseline and the October and November
-  editions still read "600-900 lb". They were left as they shipped, on the
-  reasoning that an edition is a dated artifact. Regenerating them is a
-  change to published output and so the editor's call; `beef/methodology.md`
-  says in both places that the report states no unit, so a reader of an older
-  edition is not left without the correction.
+  were the other two and were fixed and deployed on 2026-12-19 (commits
+  73bb917, 222187f and 7afe604), the last of which caught the stored
+  numbers.json labels that feed measures.csv.
 
 ## Standing checks
 
