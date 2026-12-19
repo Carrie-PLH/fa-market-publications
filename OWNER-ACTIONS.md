@@ -11,13 +11,8 @@ being readable.
 
 ## Outstanding
 
-As of 2026-11-16.
+As of 2026-12-19.
 
-- **Read and publish the beef and pork source-revision notes.** Beef Monitor
-  Issue 1 and Pork Monitor Issue 1 each carry an appended note and are version
-  1.1, revised 2026-11-16, in the repository (owner instruction 2026-11-16).
-  No statement of direction changes in either. The live site still shows
-  version 1.0 until the site is rebuilt and deployed.
 - **Decide whether lobster Issue 1 gets a source-revision note.** BLS revised
   the September seafood index (`WPU0223`) from 543.607 to 542.104; Issue 1
   printed 543.6 and +20.1%, which would now print 542.1 and +19.8%. Issue 2
@@ -26,16 +21,40 @@ As of 2026-11-16.
   value for `WPU02230503` on 2026-11-16 and Issue 2 (published that day) says
   so. `config.json` `RUN.lobster.not_published` declares the month; it goes
   inert on its own if BLS fills it in. Whether Issue 2 then gets a note is the
-  editor's call.
+  editor's call. Still unfilled as of capture run `2026-12-18T230436Z`: the
+  series' latest value is September 2026 at 198.779, so November 2026 is now
+  missing as well as October.
+- **The cheddar December numbers table and its page disagree about the CME
+  gap.** The issue page's own table reads "simple average of the latest four
+  weeks held ($/lb; the week ending Nov 27 is missing)", and the issue prose
+  states the gap twice. The downloadable table of the same edition,
+  `cheddar/issues/2026-12/numbers.md` and the copy served at
+  `provisionrecord.com/cheddar/2026-12/numbers.md`, still reads "trailing
+  4-week average" with no note that the four weeks span five calendar weeks.
+  The edition's notes say the rows were relabeled; only the page's table was.
+  The label is written by `numbers_md_cheddar` in `tools/issue.py`, so the fix
+  is there, then regenerate, rebuild `site/` and deploy. A correction to a
+  published edition, so it is the editor's call whether it carries a revision
+  note or is treated as a label repair. Verified live 2026-12-19.
 - **Methodology pages have drifted from the reports.** `cheddar/methodology.md`
-  says 63 reporting entities where the report of 2026-11-12 says 62;
+  says 63 reporting entities, dated to the report of October 21, 2026, where
+  the report captured 2026-12-18 (weeks ending 11/14/2026 to 12/12/2026) says
+  61; the count read 63 through the October captures, 62 from 2026-11-06 to
+  2026-11-27 and 61 from 2026-12-04 on, while the 17 entities reporting
+  40-pound cheddar blocks has not moved;
   `chicken/methodology.md` says report 3649 comes on the first business day
   where the latest is dated Tuesday, November 3; `egg-butter/methodology.md`
   and its `sources.json` call the national delivered warehouse price "what a
   distributor pays" where report 2848 says "Prices to retailers, sales to
   volume buyers, white eggs in cartons"; `beef/sources.json` series titles and
   `tools/issue.py` labels still say "600-900 lb", a unit the report does not
-  state.
+  state. Confirmed against the capture of 2026-12-18: report 2461 heads both
+  columns "Choice 600-900" and "Select 600-900" with no unit, and gives a unit
+  only for the price ("U.S. dollars per 100 pounds"). `beef/methodology.md`
+  already says twice that the report does not state what the range is measured
+  in, so the record contradicts itself: the methodology disclaims the unit and
+  the numbers tables assert it. The December issue's prose writes 600-900
+  without a unit, and its edition notes record the discrepancy.
 
 ## Standing checks
 
