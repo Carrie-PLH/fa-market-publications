@@ -1,9 +1,9 @@
 | Measure | Latest | Same period, prior year | Change | Source |
 |---|---|---|---|---|
-| Boxed beef cutout, Choice 600-900 lb ($/cwt, week ending) | 374.26 (2026-09-18) | 389.44 (2025-09-19) | -3.9% | USDA AMS report 2461 |
-| Boxed beef cutout, Choice 600-900 lb, trailing 4-week average ($/cwt) | 378.33 | 405.12 | -6.6% | USDA AMS report 2461 |
-| Boxed beef cutout, Select 600-900 lb ($/cwt, week ending) | 354.13 (2026-09-18) | 367.91 (2025-09-19) | -3.7% | USDA AMS report 2461 |
-| Boxed beef cutout, Select 600-900 lb, trailing 4-week average ($/cwt) | 356.64 | 381.36 | -6.5% | USDA AMS report 2461 |
+| Boxed beef cutout, Choice 600-900 ($/cwt, week ending) | 374.26 (2026-09-18) | 389.44 (2025-09-19) | -3.9% | USDA AMS report 2461 |
+| Boxed beef cutout, Choice 600-900, trailing 4-week average ($/cwt) | 378.33 | 405.12 | -6.6% | USDA AMS report 2461 |
+| Boxed beef cutout, Select 600-900 ($/cwt, week ending) | 354.13 (2026-09-18) | 367.91 (2025-09-19) | -3.7% | USDA AMS report 2461 |
+| Boxed beef cutout, Select 600-900, trailing 4-week average ($/cwt) | 356.64 | 381.36 | -6.5% | USDA AMS report 2461 |
 | Choice less Select cutout (derived, $/cwt) | 20.13 (2026-09-18) | 21.53 (2025-09-19) | -6.5% | Derived from USDA AMS report 2461 |
 | Fed cattle, steers and heifers, dressed, all grades ($/cwt, weighted average; dated the day the report published, for the week ending the Sunday before) | 357.14 (report 2026-09-22, week ending Sunday 2026-09-20) | 382.07 (report 2025-09-22, week ending Sunday 2025-09-21) | -6.5% | USDA AMS report 2700 |
 | Fed cattle, steers and heifers, dressed, all grades, trailing 4-report average ($/cwt) | 358.37 | 381.46 | -6.1% | USDA AMS report 2700 |

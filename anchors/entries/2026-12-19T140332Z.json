@@ -1,0 +1,35 @@
+{
+ "entry": {
+  "file_count": 3359,
+  "id": "2026-12-19T140332Z",
+  "manifest_file": "manifests/2026-12-19T140332Z.txt",
+  "manifest_sha256": "332679fc9a5987ad6f2b5ab59c0a7a5e1c4eca62ca4016a258f5d538a77f394b",
+  "note": "label repair: beef cutout unit dropped from the Sept baseline, Oct and Nov tables (owner 2026-12-19)",
+  "paths": [
+   "lobster/captures",
+   "lobster/data",
+   "lobster/issues",
+   "lobster/observations/captures",
+   "lobster/observations/data",
+   "egg-butter/captures",
+   "egg-butter/data",
+   "egg-butter/issues",
+   "chicken/captures",
+   "chicken/data",
+   "chicken/issues",
+   "beef/captures",
+   "beef/data",
+   "beef/issues",
+   "pork/captures",
+   "pork/data",
+   "pork/issues",
+   "cheddar/captures",
+   "cheddar/data",
+   "cheddar/issues"
+  ],
+  "prev_entry_sha256": "ff5a13411b73d08aef919e05d67d8fff03f615aba175c78abf1e44c6a8257483",
+  "repo": "fa-market-publications",
+  "utc": "2026-12-19T14:03:32+00:00"
+ },
+ "entry_sha256": "e1d00183453fa87880084939cde4ec1c65ac069d7be0b1a624c9a66c7af8a51e"
+}
