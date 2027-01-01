@@ -1,0 +1,42 @@
+{
+ "captured_at": "2027-01-01T23:14:27+00:00",
+ "errors": [
+  "landing: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)'))",
+  "cpi_csv: RuntimeError(\"cannot follow link from failed fetch 'landing'\")"
+ ],
+ "fetches": [
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)'))",
+   "fetched_at": "2027-01-01T23:14:27+00:00",
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "landing",
+   "path": null,
+   "requested_url": "https://www.ers.usda.gov/data-products/food-price-outlook",
+   "sha256": null,
+   "status": "FAILED"
+  },
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "RuntimeError(\"cannot follow link from failed fetch 'landing'\")",
+   "fetched_at": null,
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "cpi_csv",
+   "path": null,
+   "requested_url": "FOLLOW:landing:re:changes-in-consumer-price-indexes-[0-9]+-through-[0-9]+\\.csv",
+   "sha256": null,
+   "status": "FAILED"
+  }
+ ],
+ "label": "FOOD-COST INDICATOR (official forecast table)",
+ "run_id": "2027-01-01T231409Z",
+ "source_id": "usda_ers_fpo",
+ "source_name": "USDA ERS Food Price Outlook (CPI forecast table)",
+ "status": "FAILED"
+}

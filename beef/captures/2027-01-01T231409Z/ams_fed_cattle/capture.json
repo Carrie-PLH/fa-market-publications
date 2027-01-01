@@ -1,0 +1,39 @@
+{
+ "captured_at": "2027-01-01T23:14:17+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 4931169,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2027-01-01T23:14:17+00:00",
+   "final_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2700/Weighted%20Average",
+   "headers_path": "beef/captures/2027-01-01T231409Z/ams_fed_cattle/json.headers.txt",
+   "http_status": 200,
+   "name": "json",
+   "path": "beef/captures/2027-01-01T231409Z/ams_fed_cattle/json.json",
+   "requested_url": "https://mpr.datamart.ams.usda.gov/services/v1.1/reports/2700/Weighted%20Average",
+   "sha256": "ea4e7a7abaccdaff5a39eb8089796dad98d27438132d053e330e8cf3c72d46f9",
+   "status": "OK"
+  },
+  {
+   "bytes": 447089,
+   "content_type": "application/pdf",
+   "error": null,
+   "fetched_at": "2027-01-01T23:14:19+00:00",
+   "final_url": "https://www.ams.usda.gov/mnreports/ams_2700.pdf",
+   "headers_path": "beef/captures/2027-01-01T231409Z/ams_fed_cattle/pdf.headers.txt",
+   "http_status": 200,
+   "name": "pdf",
+   "path": "beef/captures/2027-01-01T231409Z/ams_fed_cattle/pdf.pdf",
+   "requested_url": "https://www.ams.usda.gov/mnreports/AMS_2700.pdf",
+   "sha256": "49a9f6edcea6b2dc2ad306c742d480d77b78055a0dfc9db2d6c0e331682a9629",
+   "status": "OK"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (weekly weighted-average fed cattle price under mandatory price reporting)",
+ "run_id": "2027-01-01T231409Z",
+ "source_id": "ams_fed_cattle",
+ "source_name": "USDA AMS: National Weekly Fed Cattle Comprehensive (Datamart report 2700)",
+ "status": "OK"
+}
