@@ -1,0 +1,48 @@
+{
+ "captured_at": "2027-01-01T14:46:21+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 453570,
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:46:21+00:00",
+   "final_url": "https://lobsteranywhere.com/shop/live-lobster/",
+   "headers_path": "captures/2027-01-01T144505Z/lobsteranywhere/page.headers.txt",
+   "http_status": 200,
+   "name": "page",
+   "path": "captures/2027-01-01T144505Z/lobsteranywhere/page.html",
+   "requested_url": "https://lobsteranywhere.com/product/live-lobster/",
+   "sha256": "dafd0cdf3e0ae4b1128162bb6a8c4568563bc8a53925e5ce2c80afdee9b1cfbb",
+   "status": "OK"
+  },
+  {
+   "bytes": 36982,
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:46:28+00:00",
+   "final_url": "https://lobsteranywhere.com/wp-json/wc/store/v1/products?search=live%20lobster&per_page=100",
+   "headers_path": "captures/2027-01-01T144505Z/lobsteranywhere/products.headers.txt",
+   "http_status": 200,
+   "name": "products",
+   "path": "captures/2027-01-01T144505Z/lobsteranywhere/products.json",
+   "requested_url": "https://lobsteranywhere.com/wp-json/wc/store/v1/products?search=live%20lobster&per_page=100",
+   "sha256": "a95dce97b6a3135783a2ce937e369a946c4e156f99ce8b58e471de7c35fd16c2",
+   "status": "OK"
+  }
+ ],
+ "label": "PUBLIC RETAIL / DIRECT-SHIP PROXY",
+ "render": {
+  "png": {
+   "bytes": 2301650,
+   "note": "",
+   "path": "captures/2027-01-01T144505Z/lobsteranywhere/page.png",
+   "sha256": "a7b4549e62be46a67151cb949eca5572cb093c6361b77e2ced5846cfdd71746c",
+   "status": "OK"
+  }
+ },
+ "run_id": "2027-01-01T144505Z",
+ "source_id": "lobsteranywhere",
+ "source_name": "LobsterAnywhere (Maine direct-ship)",
+ "status": "OK"
+}

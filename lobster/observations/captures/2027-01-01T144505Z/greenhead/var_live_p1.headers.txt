@@ -1,0 +1,28 @@
+# https://greenheadlobster.com/wp-json/wc/store/v1/products?type=variation&parent=2034&per_page=100&page=1
+HTTP 200
+Date: Fri, 01 Jan 2027 14:48:13 GMT
+Content-Type: application/json; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+X-Robots-Tag: noindex
+Link: <https://greenheadlobster.com/wp-json/>; rel="https://api.w.org/"
+X-Content-Type-Options: nosniff
+Access-Control-Expose-Headers: X-WP-Total, X-WP-TotalPages, Link, Cart-Token
+Access-Control-Allow-Headers: Authorization, X-WP-Nonce, Content-Disposition, Content-MD5, Content-Type, X-HTTP-Method-Override, Cart-Token, Nonce
+X-WP-Total: 22
+X-WP-TotalPages: 1
+Last-Modified: Fri, 18 Dec 2026 15:20:32 GMT
+Allow: GET
+Access-Control-Allow-Methods: OPTIONS, GET, POST, PUT, PATCH, DELETE
+Vary: Origin,User-Agent
+Cache-Control: public, max-age=172800
+Expires: Sun, 03 Jan 2027 14:48:13 GMT
+Strict-Transport-Security: max-age=300;includeSubDomains; preload
+edit: Set-Cookie (.*) "$1;HttpOnly;Secure"
+X-Frame-Options: sameorigin
+setifempty: Referrer-Policy: same-origin
+X-XSS-Protection: 1; mode=block
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+alt-svc: h3=":444"; ma=2592000, h3-29=":444"; ma=2592000
+X-turbo-charged-by: LiteSpeed

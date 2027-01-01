@@ -1,0 +1,33 @@
+# https://www.getmainelobster.com/collections/all/products.json?limit=250
+HTTP 200
+Date: Fri, 01 Jan 2027 14:47:07 GMT
+Content-Type: application/json; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:d72f907851b10f275daf7fe95e554b7d25900e96922a100eeaa89d730934ab83"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+access-control-allow-origin: *
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 67
+shopify-complexity-score-v2: 67
+content-language: en-US
+link: </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=iZf%2FBuCf7kZxTkMX%2FWM8D1dauH5SbrrBYbEeTNfZE0OxzQHyZYtAjfGq2MaC3CNVNpCQ7aFNDbTd6b0OFyLXBAdx9kIK6FQ9jMOJ18WsbdDlMJHVeGr4hP9jo7P6lgqjY5UC8vZFIqaY"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept, Accept-Encoding
+server-timing: processing;dur=68, db;dur=49, asn;desc="701", edge;desc="BOS", country;desc="US", servedBy;desc="7nfm", requestID;desc="6cfc2b7b-7c6a-450b-b0c0-e1b70eca25de-1798814827", _y;desc="f3215a1d-9d27-4c88-a54e-9e6cdc5edcbb", _s;desc="bb3329a5-0334-4ed0-b126-50f4cf87a944", _cmp;desc="3.AMPS_USMA_f_f_Mpksm*SrTzS*UBdze7i-yA", _ye;desc="1830372427", _se;desc="1798816627", compressionLevel;desc="5", compressionTime;dur=8.136
+x-request-id: 6cfc2b7b-7c6a-450b-b0c0-e1b70eca25de-1798814827
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+Server: cloudflare
+Content-Encoding: gzip
+CF-RAY: a73251406daa1714-BOS
+# 3 Set-Cookie header(s) redacted at capture

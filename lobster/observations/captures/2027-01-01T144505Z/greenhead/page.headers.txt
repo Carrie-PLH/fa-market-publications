@@ -1,0 +1,22 @@
+# https://greenheadlobster.com/product/live-lobsters/
+HTTP 200
+Date: Fri, 01 Jan 2027 14:48:07 GMT
+Content-Type: text/html; charset=UTF-8
+Transfer-Encoding: chunked
+Connection: close
+Link: <https://greenheadlobster.com/wp-json/>; rel="https://api.w.org/"
+Link: <https://greenheadlobster.com/wp-json/wp/v2/product/2034>; rel="alternate"; title="JSON"; type="application/json"
+Link: <https://greenheadlobster.com/?p=2034>; rel=shortlink
+Cache-Control: public, max-age=172800
+Expires: Sun, 03 Jan 2027 14:48:07 GMT
+Vary: User-Agent
+Strict-Transport-Security: max-age=300;includeSubDomains; preload
+edit: Set-Cookie (.*) "$1;HttpOnly;Secure"
+X-Frame-Options: sameorigin
+setifempty: Referrer-Policy: same-origin
+X-XSS-Protection: 1; mode=block
+X-Permitted-Cross-Domain-Policies: none
+Referrer-Policy: no-referrer
+X-Content-Type-Options: nosniff
+alt-svc: h3=":444"; ma=2592000, h3-29=":444"; ma=2592000
+X-turbo-charged-by: LiteSpeed

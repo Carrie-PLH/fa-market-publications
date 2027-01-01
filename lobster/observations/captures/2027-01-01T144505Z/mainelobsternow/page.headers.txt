@@ -1,0 +1,35 @@
+# https://www.mainelobsternow.com/collections/live-lobster
+HTTP 200
+Date: Fri, 01 Jan 2027 14:47:28 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+link: <https://cdn.shopify.com>; rel="preconnect", <https://cdn.shopify.com>; rel="preconnect"; crossorigin, <//www.mainelobsternow.com/cdn/shop/t/91/assets/theme.css?v=137473228574911432421794941222>; as="style"; rel="preload", <//www.mainelobsternow.com/cdn/shop/t/91/assets/custom.css?v=6799398378946509991794941222>; as="style"; rel="preload", <https://cdn.shopify.com/extensions/01a24119-80ac-7165-bb9d-869c597f6651/sales-countup-6/assets/app.css>; as="style"; rel="preload", <//www.mainelobsternow.com/cdn/shop/t/91/assets/section-header.css?v=51535540884003263151794941222>; as="style"; rel="preload", <//www.mainelobsternow.com/cdn/shop/t/91/assets/component-product-item.css?v=146664086848307608011794941222>; as="style"; rel="preload", <https://www.mainelobsternow.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css>; as="style"; rel="preload"; crossorigin, <//www.mainelobsternow.com/cdn/shop/t/91/compiled_assets/styles.css?v=177126001108329661351794941584>; as="style"; rel="preload", </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+product-filtering-backend: bitset_roaring
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:8a885d07a719e4cfcc5abed7230181105dd84d312a7ef4f1c4908b29217d82b1:bb37cf1313f7af7fd32db48a5bb28bae"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 193
+shopify-complexity-score-v2: 193
+content-language: en-US
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+Cache-Control: private, max-age=0, must-revalidate
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=gt%2Ff6pAj%2B92RDhZKbAW%2BNKjdITlbi5cRmzeMNcNEDdtr8yGGowRzGleNxCNnOI7uxuR%2FzrV6r6dgBhVXhKScfSe7wJQ0cxdo7VkKP0zvMOCX6xDyxVGBfvM4BVUpc2cRYBpHL%2BLHDlk6QaGmm7T0fVp%2FlqB7"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept, Accept-Encoding
+server-timing: processing;dur=194, db;dur=103, render;dur=70, asn;desc="701", edge;desc="BOS", country;desc="US", theme;desc="190808293619", pageType;desc="collection", servedBy;desc="68v8", requestID;desc="f84d6c03-2d09-4be6-ae9c-b4d40b30b83d-1798814848", _y;desc="2de9d72f-e25f-4773-8a07-f974a5fee452", _s;desc="c51ab604-324a-427b-abba-308d85fc8648", _cmp;desc="3.AMPS_USMA_f_f_XLdVF-w9T3e0vJvjPmSeYg", _ye;desc="1830372448", _se;desc="1798816648", compressionLevel;desc="5", compressionTime;dur=19.097
+Server-Timing: ipv6
+x-request-id: f84d6c03-2d09-4be6-ae9c-b4d40b30b83d-1798814848
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+Server: cloudflare
+Content-Encoding: gzip
+CF-RAY: a73251c2fbca6cae-BOS
+# 6 Set-Cookie header(s) redacted at capture

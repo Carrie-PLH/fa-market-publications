@@ -1,0 +1,48 @@
+{
+ "captured_at": "2027-01-01T14:47:45+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 249725,
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:47:45+00:00",
+   "final_url": "https://shop.cousinsmainelobster.com/collections/live-lobster",
+   "headers_path": "captures/2027-01-01T144505Z/cousins/page.headers.txt",
+   "http_status": 200,
+   "name": "page",
+   "path": "captures/2027-01-01T144505Z/cousins/page.html",
+   "requested_url": "https://shop.cousinsmainelobster.com/collections/live-lobster",
+   "sha256": "29d3623ec1a6572734fc8c52c6af5a9aed22cfe68b3e1d92235f2f87d4e158e0",
+   "status": "OK"
+  },
+  {
+   "bytes": 37180,
+   "content_type": "application/json; charset=utf-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:47:48+00:00",
+   "final_url": "https://shop.cousinsmainelobster.com/collections/live-lobster/products.json?limit=250",
+   "headers_path": "captures/2027-01-01T144505Z/cousins/products.headers.txt",
+   "http_status": 200,
+   "name": "products",
+   "path": "captures/2027-01-01T144505Z/cousins/products.json",
+   "requested_url": "https://shop.cousinsmainelobster.com/collections/live-lobster/products.json?limit=250",
+   "sha256": "a67815e7c5c9a549f4354aefb3e474765c705e4f0f7f5138d436e0bdb62a50ef",
+   "status": "OK"
+  }
+ ],
+ "label": "PUBLIC RETAIL / DIRECT-SHIP PROXY",
+ "render": {
+  "png": {
+   "bytes": 1897644,
+   "note": "",
+   "path": "captures/2027-01-01T144505Z/cousins/page.png",
+   "sha256": "5d09df69ddf761f7d5f2c5f4829ab5ce511adc52e7ef6f60e40a7345c1dad1f3",
+   "status": "OK"
+  }
+ },
+ "run_id": "2027-01-01T144505Z",
+ "source_id": "cousins",
+ "source_name": "Cousins Maine Lobster (online shop)",
+ "status": "OK"
+}

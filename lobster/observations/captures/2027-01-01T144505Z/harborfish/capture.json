@@ -1,0 +1,97 @@
+{
+ "captured_at": "2027-01-01T14:45:29+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 658922,
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:45:29+00:00",
+   "final_url": "https://harborfish.com/product-category/all/lobster/",
+   "headers_path": "captures/2027-01-01T144505Z/harborfish/page.headers.txt",
+   "http_status": 200,
+   "name": "page",
+   "path": "captures/2027-01-01T144505Z/harborfish/page.html",
+   "requested_url": "https://harborfish.com/product-category/all/lobster/",
+   "sha256": "09fceeb022d0f2d0b26f07854cd60bf7a214c78121a45703ddbfd72bcece5b81",
+   "status": "OK"
+  },
+  {
+   "bytes": 82700,
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:45:36+00:00",
+   "final_url": "https://harborfish.com/wp-json/wc/store/v1/products?search=lobster&per_page=100",
+   "headers_path": "captures/2027-01-01T144505Z/harborfish/products.headers.txt",
+   "http_status": 200,
+   "name": "products",
+   "path": "captures/2027-01-01T144505Z/harborfish/products.json",
+   "requested_url": "https://harborfish.com/wp-json/wc/store/v1/products?search=lobster&per_page=100",
+   "sha256": "37db794a330831cc2751f4264418b352fceff676347be39453f3a45a14267b31",
+   "status": "OK"
+  },
+  {
+   "bytes": 9842,
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:45:42+00:00",
+   "final_url": "https://harborfish.com/wp-json/wc/store/v1/products?type=variation&parent=348&per_page=50",
+   "headers_path": "captures/2027-01-01T144505Z/harborfish/var_hard.headers.txt",
+   "http_status": 200,
+   "name": "var_hard",
+   "path": "captures/2027-01-01T144505Z/harborfish/var_hard.json",
+   "requested_url": "https://harborfish.com/wp-json/wc/store/v1/products?type=variation&parent=348&per_page=50",
+   "sha256": "a31d25d4a0c1d066a9970e5f77f6ed732405708b9b6a45cbccc9c591e27f2b6f",
+   "status": "OK"
+  },
+  {
+   "bytes": 10468,
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:45:47+00:00",
+   "final_url": "https://harborfish.com/wp-json/wc/store/v1/products?type=variation&parent=36559&per_page=50",
+   "headers_path": "captures/2027-01-01T144505Z/harborfish/var_soft.headers.txt",
+   "http_status": 200,
+   "name": "var_soft",
+   "path": "captures/2027-01-01T144505Z/harborfish/var_soft.json",
+   "requested_url": "https://harborfish.com/wp-json/wc/store/v1/products?type=variation&parent=36559&per_page=50",
+   "sha256": "5b73c5beda04d2fe079ed11c90b6be5824ac4974281235f03c5bc5944e40fdf2",
+   "status": "OK"
+  },
+  {
+   "bytes": 9691,
+   "content_type": "application/json; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:45:52+00:00",
+   "final_url": "https://harborfish.com/wp-json/wc/store/v1/products?type=variation&parent=25721&per_page=50",
+   "headers_path": "captures/2027-01-01T144505Z/harborfish/var_meat.headers.txt",
+   "http_status": 200,
+   "name": "var_meat",
+   "path": "captures/2027-01-01T144505Z/harborfish/var_meat.json",
+   "requested_url": "https://harborfish.com/wp-json/wc/store/v1/products?type=variation&parent=25721&per_page=50",
+   "sha256": "66a0f49d8fbe093ebc9eb6eb7d804ce835805307d6482d20b4ce6aa6231078dc",
+   "status": "OK"
+  }
+ ],
+ "label": "PUBLIC RETAIL / DIRECT-SHIP PROXY",
+ "render": {
+  "pdf": {
+   "bytes": 2503526,
+   "note": "",
+   "path": "captures/2027-01-01T144505Z/harborfish/page.pdf",
+   "sha256": "e5844312ed48f22cf04d9a13632b191f219994f781e404df0312de578a5cce43",
+   "status": "OK"
+  },
+  "png": {
+   "bytes": 1030585,
+   "note": "",
+   "path": "captures/2027-01-01T144505Z/harborfish/page.png",
+   "sha256": "b967a8e64eca172e00fb55fe2dc8dfd462db481aabeeaad42c9c4269736ac919",
+   "status": "OK"
+  }
+ },
+ "run_id": "2027-01-01T144505Z",
+ "source_id": "harborfish",
+ "source_name": "Harbor Fish Market (Portland, ME)",
+ "status": "OK"
+}

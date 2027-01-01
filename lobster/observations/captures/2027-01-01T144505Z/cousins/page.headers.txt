@@ -1,0 +1,34 @@
+# https://shop.cousinsmainelobster.com/collections/live-lobster
+HTTP 200
+Date: Fri, 01 Jan 2027 14:47:45 GMT
+Content-Type: text/html; charset=utf-8
+Transfer-Encoding: chunked
+Connection: close
+link: <https://cdn.shopify.com>; rel="preconnect", <https://cdn.shopify.com>; rel="preconnect"; crossorigin, <https://cmp.osano.com>; rel="preconnect", <https://cmp.osano.com/wZwvDsjnLI/1b9d26cc-9d75-412d-9ad2-80b9722b9f4b/osano.js>; as="script"; rel="preload", <//shop.cousinsmainelobster.com/cdn/shop/t/8/assets/theme.css?v=116142133120930687021796372730>; as="style"; rel="preload", <//shop.cousinsmainelobster.com/cdn/shop/t/8/assets/custom.css?v=176658007196852951621796371391>; as="style"; rel="preload", <https://cdn.shopify.com/extensions/01a27f6c-75c4-7adf-b9a0-8cdb88ad5aee/klaviyo-email-marketing-92/assets/app.css>; as="style"; rel="preload", <https://shop.cousinsmainelobster.com/cdn/shopifycloud/portable-wallets/latest/accelerated-checkout-backwards-compat.css>; as="style"; rel="preload"; crossorigin, </.well-known/ucp>; rel="ucp"; version="2026-08-25"
+product-filtering-backend: bitset_roaring
+X-Permitted-Cross-Domain-Policies: none
+etag: W/"sfr:computation:v2:069f757a31d97906dfbeb4f0d0c5db421799b1d01c92715e743455030f1a72e4:62b1a0a3e6f38515e1ba729bee211379"
+X-XSS-Protection: 1; mode=block
+x-frame-options: DENY
+content-security-policy: block-all-mixed-content; frame-ancestors 'none'; upgrade-insecure-requests;
+strict-transport-security: max-age=7889238
+shopify-complexity-score: 99
+shopify-complexity-score-v2: 99
+content-language: en-US
+powered-by: Shopify
+alt-svc: h3=":443"; ma=86400
+cf-cache-status: DYNAMIC
+X-Download-Options: noopen
+Report-To: {"group":"cf-nel","max_age":604800,"endpoints":[{"url":"https://a.nel.cloudflare.com/report/v4?s=sbL5VO2hCsj7LMPXbE7yF6zqxPeodslSGcm6fpf8V%2F1MM73f4LgJuxbaiZN%2BUQcu79MM%2Focsf0Il0Gnz256J4QCmFM3Wg0MncC41DZd6y92iFxZRSwoVzqfp9p%2B2XWBuglxdOjUhDJv6tSB4Ad9inKUAPA89BoA%2B4as%3D"}]}
+cdn-cache-control: no-cache, no-store
+vary: Accept, Accept-Encoding
+server-timing: processing;dur=101, db;dur=66, render;dur=24, asn;desc="701", edge;desc="BOS", country;desc="US", theme;desc="126327029808", pageType;desc="collection", servedBy;desc="67t7", requestID;desc="cf188c30-d6a4-4297-9d14-447f36d8d9e6-1798814865", _y;desc="00000000-0000-0000-5000-000000000000", _s;desc="00000000-0000-0000-5000-000000000000", _cmp;desc="3.ampS_USMA_t_f_6ND--ChdRh-EE-2zkMDwXg", _ye;desc="1830372465", _se;desc="1798816665", compressionLevel;desc="5", compressionTime;dur=7.041
+Server-Timing: ipv6
+x-request-id: cf188c30-d6a4-4297-9d14-447f36d8d9e6-1798814865
+X-Content-Type-Options: nosniff
+Nel: {"report_to":"cf-nel","success_fraction":0.01,"max_age":604800}
+x-dc: gcp-us-east1,gcp-us-east1,gcp-us-east1
+Server: cloudflare
+Content-Encoding: gzip
+CF-RAY: a732522dc99f0c1e-BOS
+# 4 Set-Cookie header(s) redacted at capture

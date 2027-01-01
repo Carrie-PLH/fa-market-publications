@@ -1,0 +1,41 @@
+{
+ "captured_at": "2027-01-01T14:45:05+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 55388,
+   "content_type": "text/html; charset=UTF-8",
+   "error": null,
+   "fetched_at": "2027-01-01T14:45:05+00:00",
+   "final_url": "https://taylorlobster.com/",
+   "headers_path": "captures/2027-01-01T144505Z/taylor/page.headers.txt",
+   "http_status": 200,
+   "name": "page",
+   "path": "captures/2027-01-01T144505Z/taylor/page.html",
+   "requested_url": "https://taylorlobster.com/",
+   "sha256": "bd6753858634107b467ede8405dee670ad3753ab2771d07ff3f984538875f2e7",
+   "status": "OK"
+  }
+ ],
+ "label": "PUBLIC RETAIL / DIRECT-SHIP PROXY",
+ "render": {
+  "pdf": {
+   "bytes": 345313,
+   "note": "",
+   "path": "captures/2027-01-01T144505Z/taylor/page.pdf",
+   "sha256": "48ff2a62fcf1427cd778a58e6ae97ea5d996e7fbec1ed87267507f034fdef933",
+   "status": "OK"
+  },
+  "png": {
+   "bytes": 1057844,
+   "note": "",
+   "path": "captures/2027-01-01T144505Z/taylor/page.png",
+   "sha256": "677e762f5e97ddf90f93483ee5d31d1f6a458320ed085b59bbae78d258e29764",
+   "status": "OK"
+  }
+ },
+ "run_id": "2027-01-01T144505Z",
+ "source_id": "taylor",
+ "source_name": "Taylor Lobster (Kittery, ME)",
+ "status": "OK"
+}
