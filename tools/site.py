@@ -263,7 +263,7 @@ def shell(title, body, *, path, description, noindex=False, dateline=None,
     </div>
   </div>
   <div class="sf-bottom">
-    <span>© 2026 Field Assembly LLC · Massachusetts · provisionrecord.com</span>
+    <span>© 2026-2027 Field Assembly LLC · Massachusetts · provisionrecord.com</span>
     <span>Corrections are made on the record.</span>
   </div>
 </footer>
