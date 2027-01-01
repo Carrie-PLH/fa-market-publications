@@ -1,0 +1,17 @@
+# https://www.ams.usda.gov/mnreports/ams_3725.pdf
+HTTP 200
+Content-Type: application/pdf
+Content-Length: 638980
+X-Content-Type-Options: nosniff
+Last-Modified: Thu, 31 Dec 2026 21:02:20 GMT
+ETag: "9c004-663f456d34cf2"
+X-Varnish: 46321712 45771134
+Accept-Ranges: bytes
+Expires: Fri, 01 Jan 2027 23:13:25 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Fri, 01 Jan 2027 23:13:25 GMT
+Connection: close
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.a7132817.1798845205.60cb4aa

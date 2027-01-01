@@ -1,0 +1,17 @@
+# https://www.ams.usda.gov/mnreports/dywdairyproductssales.pdf
+HTTP 200
+Content-Type: application/pdf
+Content-Length: 404828
+X-Content-Type-Options: nosniff
+Last-Modified: Wed, 30 Dec 2026 19:50:15 GMT
+ETag: "62d5c-663df37358e26"
+X-Varnish: 45957350
+Accept-Ranges: bytes
+Expires: Fri, 01 Jan 2027 23:13:30 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Fri, 01 Jan 2027 23:13:30 GMT
+Connection: close
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.a7132817.1798845210.60cbdf6
