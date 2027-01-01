@@ -1,0 +1,56 @@
+{
+ "captured_at": "2027-01-01T23:14:42+00:00",
+ "errors": [
+  "archive_txt: RuntimeError(\"no link containing 're:release-files/.*hgpg(0127|1226|1126|1026)\\\\.txt' in fetch 'landing'\")",
+  "txt: RuntimeError(\"all candidates failed: https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg0127.txt: <HTTPError 404: 'Not Found'> | https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg1226.txt: <HTTPError 404: 'Not Found'> | https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg1126.txt: <HTTPError 404: 'Not Found'> | https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg1026.txt: <HTTPError 404: 'Not Found'>\")"
+ ],
+ "fetches": [
+  {
+   "bytes": 62742,
+   "content_type": "text/html; charset=utf-8",
+   "error": null,
+   "fetched_at": "2027-01-01T23:14:42+00:00",
+   "final_url": "https://esmis.nal.usda.gov/publication/hogs-and-pigs",
+   "headers_path": "pork/captures/2027-01-01T231434Z/nass_hogs_pigs/landing.headers.txt",
+   "http_status": 200,
+   "name": "landing",
+   "path": "pork/captures/2027-01-01T231434Z/nass_hogs_pigs/landing.html",
+   "requested_url": "https://usda.library.cornell.edu/concern/publications/rj430453j?locale=en",
+   "sha256": "5e3e45b5f6087888c38ad5df06fb4d180d0a208ddacd9d9ba86d90a8b8103ade",
+   "status": "OK"
+  },
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "RuntimeError(\"no link containing 're:release-files/.*hgpg(0127|1226|1126|1026)\\\\.txt' in fetch 'landing'\")",
+   "fetched_at": null,
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "archive_txt",
+   "path": null,
+   "requested_url": "FOLLOW:landing:re:release-files/.*hgpg({MMYY}|{MMYY_PREV}|{MMYY_PREV2}|{MMYY_PREV3})\\.txt",
+   "sha256": null,
+   "status": "FAILED"
+  },
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "RuntimeError(\"all candidates failed: https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg0127.txt: <HTTPError 404: 'Not Found'> | https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg1226.txt: <HTTPError 404: 'Not Found'> | https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg1126.txt: <HTTPError 404: 'Not Found'> | https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg1026.txt: <HTTPError 404: 'Not Found'>\")",
+   "fetched_at": "2027-01-01T23:14:47+00:00",
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "txt",
+   "path": null,
+   "requested_url": "TRY:https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg{MMYY}.txt|https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg{MMYY_PREV}.txt|https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg{MMYY_PREV2}.txt|https://www.nass.usda.gov/Publications/Todays_Reports/reports/hgpg{MMYY_PREV3}.txt",
+   "sha256": null,
+   "status": "FAILED"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (supply: hog inventory by class and weight group)",
+ "run_id": "2027-01-01T231434Z",
+ "source_id": "nass_hogs_pigs",
+ "source_name": "USDA NASS: Quarterly Hogs and Pigs (text)",
+ "status": "PARTIAL"
+}

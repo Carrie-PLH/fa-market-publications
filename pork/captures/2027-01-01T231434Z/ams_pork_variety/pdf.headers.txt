@@ -1,0 +1,17 @@
+# https://www.ams.usda.gov/mnreports/ams_2838.pdf
+HTTP 200
+Content-Type: application/pdf
+Content-Length: 241782
+X-Content-Type-Options: nosniff
+Last-Modified: Mon, 28 Dec 2026 15:01:01 GMT
+ETag: "3b076-663b2f12be6e2"
+X-Varnish: 46483261 46483144
+Accept-Ranges: bytes
+Expires: Fri, 01 Jan 2027 23:14:56 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Fri, 01 Jan 2027 23:14:56 GMT
+Connection: close
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.a7132817.1798845296.60d6d55

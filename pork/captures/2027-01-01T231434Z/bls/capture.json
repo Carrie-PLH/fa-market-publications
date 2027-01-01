@@ -1,0 +1,42 @@
+{
+ "captured_at": "2027-01-01T23:14:34+00:00",
+ "errors": [],
+ "fetches": [
+  {
+   "bytes": 32941,
+   "content_type": "application/json",
+   "error": null,
+   "fetched_at": "2027-01-01T23:14:34+00:00",
+   "final_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+   "headers_path": "pork/captures/2027-01-01T231434Z/bls/series.headers.txt",
+   "http_status": 200,
+   "name": "series",
+   "path": "pork/captures/2027-01-01T231434Z/bls/series.json",
+   "request_body": {
+    "endyear": "2027",
+    "registrationkey": "ENV:BLS_API_KEY",
+    "seriesid": [
+     "WPU0132",
+     "WPU02210444",
+     "CUUR0000SEFD",
+     "CUUR0000SEFV",
+     "APU0000FD3101",
+     "APU0000704111"
+    ],
+    "startyear": "2022"
+   },
+   "request_method": "POST",
+   "request_secrets": [
+    "BLS_API_KEY"
+   ],
+   "requested_url": "https://api.bls.gov/publicAPI/v2/timeseries/data/",
+   "sha256": "0bed14533fa8f23d96b372bb99e1cee9efd2d4757f46188bd7fba5198b3677e7",
+   "status": "OK"
+  }
+ ],
+ "label": "FOOD-COST INDICATOR (index) and OFFICIAL STATISTIC (average retail price)",
+ "run_id": "2027-01-01T231434Z",
+ "source_id": "bls",
+ "source_name": "U.S. Bureau of Labor Statistics: PPI, CPI and average price series (public API v2)",
+ "status": "OK"
+}
