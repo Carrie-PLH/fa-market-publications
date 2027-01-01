@@ -1,0 +1,27 @@
+{
+ "captured_at": "2027-01-01T23:13:51+00:00",
+ "errors": [
+  "csv: URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)'))"
+ ],
+ "fetches": [
+  {
+   "bytes": null,
+   "content_type": null,
+   "error": "URLError(SSLCertVerificationError(1, '[SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: self-signed certificate in certificate chain (_ssl.c:1011)'))",
+   "fetched_at": "2027-01-01T23:13:51+00:00",
+   "final_url": null,
+   "headers_path": null,
+   "http_status": null,
+   "name": "csv",
+   "path": null,
+   "requested_url": "https://www.ers.usda.gov/media/5024/retail-prices-for-beef-pork-poultry-cuts-eggs-and-dairy-products.csv",
+   "sha256": null,
+   "status": "FAILED"
+  }
+ ],
+ "label": "OFFICIAL STATISTIC (wholesale and retail broiler composite, cents per lb)",
+ "run_id": "2027-01-01T231344Z",
+ "source_id": "ers_retail_broiler",
+ "source_name": "USDA ERS: Retail prices for beef, pork, poultry cuts, eggs and dairy products (CSV)",
+ "status": "FAILED"
+}

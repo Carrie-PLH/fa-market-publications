@@ -1,0 +1,20 @@
+# https://www.ams.usda.gov/mnreports/nw_py002.txt
+HTTP 200
+Content-Type: text/plain
+Content-Length: 1032
+X-Content-Type-Options: nosniff
+Last-Modified: Thu, 31 Dec 2026 15:30:02 GMT
+ETag: "940-663efb26cceda-gzip"
+Content-Encoding: gzip
+X-Varnish: 45771549 45850997
+Accept-Ranges: bytes
+Expires: Fri, 01 Jan 2027 23:13:49 GMT
+Cache-Control: max-age=0, no-cache, no-store
+Pragma: no-cache
+Date: Fri, 01 Jan 2027 23:13:49 GMT
+Connection: close
+Vary: Accept-Encoding
+Alt-Svc: h3=":443"; ma=93600
+Strict-Transport-Security: max-age=31536000 ; includeSubDomains ; preload
+Akamai-GRN: 0.a7132817.1798845229.60ce4ee
+# 1 Set-Cookie header(s) redacted at capture
